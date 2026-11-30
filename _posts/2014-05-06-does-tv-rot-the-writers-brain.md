@@ -1,5 +1,5 @@
 ---
-title: Does TV Rot the Writer&#39;s Brain?
+title: "Does TV Rot the Writer's Brain?"
 date: 2014-05-06
 image: /assets/images/does-tv-rot-the-writers-brain/television_by_zero_.jpg
 feature: /assets/images/does-tv-rot-the-writers-brain/television_by_zero_.jpg
