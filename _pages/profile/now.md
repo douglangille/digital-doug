@@ -7,7 +7,7 @@ permalink: /now/
 title: "Now"
 ---
 
-*What I'm actively working on as of November 2026.*
+*What I'm actively working on as of December 2026.*
 
 ## Current Projects
 
@@ -18,7 +18,7 @@ I'm mired and engrossed in the operational and strategic work of the College, in
 - The unglamorous part of "AI leader": most of the job is still core systems, procurement, and keeping the lights on
 
 **AI policy and governance at NSCC**
-- Drafting the college's next-generation AI policy
+- Working through the approval process of the college's next-generation AI policy
 - Still testing enterprise AI in all its bureaucratic glory
 
 **Building real tools, not just talking about them**
@@ -37,6 +37,6 @@ I'm mired and engrossed in the operational and strategic work of the College, in
 
 ---
 
-*Updated: November 2026*
+*Updated: December 2026*
 
 For bio and site overview, see [About](/about/).
