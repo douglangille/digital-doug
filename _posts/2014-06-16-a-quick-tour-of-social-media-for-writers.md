@@ -3,12 +3,13 @@ title: A Quick Tour of Social Media for Writers
 date: 2014-06-16
 image: /assets/images/a-quick-tour-of-social-media-for-writers/social-media-explained-for-indie-writers.jpg
 feature: /assets/images/a-quick-tour-of-social-media-for-writers/social-media-explained-for-indie-writers.jpg
-image_alt: "A hand-drawn chart titled \"Social Media Explained for Indie Writers\" listing Twitter, Facebook, Foursquare, Blog, YouTube, Pinterest and more."
-excerpt: "Part of the writing game is marketing (talking about your work) and publicity (getting others to talk about your work)."
+image_alt: A hand-drawn chart titled "Social Media Explained for Indie Writers" listing Twitter, Facebook, Foursquare, Blog, YouTube, Pinterest and more.
+excerpt: Part of the writing game is marketing (talking about your work) and publicity (getting others to talk about your work).
 tags:
   - personal
   - prescriptive
 entities: []
+feature_y: 50.0%
 ---
 # A Quick Tour of Social Media for Writers
 
