@@ -39,7 +39,7 @@
 
 :root {
   @include tokens-light;
-  --font-body: "Libron", "Iowan Old Style", Georgia, serif;
+  --font-body: "Amaron", "Iowan Old Style", Georgia, serif;
   --font-head: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
   --font-ui: var(--font-head);
@@ -49,6 +49,10 @@
 }
 @media (prefers-color-scheme: dark) { :root { @include tokens-dark; } }
 
+@font-face { font-family: "Amaron"; src: url("/assets/fonts/Amaron-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Amaron"; src: url("/assets/fonts/Amaron-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Amaron"; src: url("/assets/fonts/Amaron-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Amaron"; src: url("/assets/fonts/Amaron-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
 @font-face { font-family: "Inter"; src: url("/assets/fonts/Inter.woff2") format("woff2"); font-weight: 400 800; font-display: swap; }
 @font-face { font-family: "Sixtyfour"; src: url("/assets/fonts/Sixtyfour.woff2") format("woff2"); font-display: swap; }
 
