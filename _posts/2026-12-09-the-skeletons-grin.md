@@ -57,7 +57,7 @@ It takes a lot to navigate the whole hiring process to get to the big day when i
 
 When you're sick and up against it and you can't do any more your real priorities are laid bare. There are simply some things that you can't hand off, put off, or slough off. You can ask for help. You should. But you own them. You must.
 
-The skeleton is the human condition laid bare. A skull is always grinning. It can't do anything else but grin and bear.
+**The skeleton is the human condition laid bare. A skull is always grinning. It can't do anything else but grin and bear.**
 
 I'm reminded of Neil Peart of the band Rush and his dedication to the craft of rhythm above all else. 
 
@@ -71,7 +71,7 @@ Everyone admires Goggins but no one wants to actually be him. He takes suffering
 
 Neil Peart was a special kind of human. He had a heaping plate of tragedy in his life and his musical passion likely saved him in many ways, many times. Neil was the poet and spiritual core of Rush and so immersed in his craft, Geddy and Alex enjoyed most of the limelight. Pardon the pun. If Neil paid a price for his art, he kept it to himself. 
 
-It's a funny thing about anchors. Sometimes they hold you back. Sometimes they hold you steadfast against the storm.
+**It's a funny thing about anchors. Sometimes they hold you back. Sometimes they hold you steadfast against the storm.**
 
 I think some days I'm Goggins and some days I'm Peart. 
 
@@ -103,10 +103,10 @@ How do you know if you've actually changed anything? How do you know when things
 
 No one wants to suffer. Everything important and worthwhile can be weighed against how much pain you're willing to accept as the price. You get to choose your pain.
 
-There are more sunsets behind me than sunrises ahead. 
+**There are more sunsets behind me than sunrises ahead.** 
 
 Learn to accept fate and embrace it and all that weight sloughs off. Let it fall away until there is nothing left but a skeleton made of stardust and its eternal grin. When there is nothing left to hide, all that's left is truth. And you're either going to do the thing or you're not. You have to live with that choice. But the most important part is that you live.
 
 I decorated the tree today in the in-betweens while writing this post. There was a certain satisfaction in hanging the last ornament. I chose to pick up the threads of a lost week to keep doing the thing.
 
-*Ama fatum et memento vivere.*
+***Ama fatum et memento vivere.***
