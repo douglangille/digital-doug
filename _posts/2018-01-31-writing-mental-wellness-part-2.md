@@ -8,6 +8,10 @@ excerpt: "The internet is both a terrible and wonderful place."
 tags:
   - personal
 entities: []
+image_type: "art"
+image_status: "inferred"
+image_title: "No More Zero Days poster"
+image_creator: "unknown artist"
 ---
 # Writing & Mental Wellness, Part 2
 

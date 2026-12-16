@@ -8,6 +8,9 @@ excerpt: "Last week, I spent my time with my best gal in Massachusetts."
 tags:
   - personal
 entities: []
+image_type: "own"
+image_status: "verified"
+image_creator: "Doug Langille"
 ---
 # Salem: History and Hysteria
 

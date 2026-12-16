@@ -2,10 +2,11 @@
 title: Technology Self-Help
 date: 2024-05-03 08:00:00 -0400
 excerpt: It’s a strange time we live in.
-image: /assets/images/technology-self-help/1f383809-2ea0-4953-87dc-c9924e4f007a_640x400.jpeg
+image: /assets/images/technology-self-help/feature.jpg
+image_alt: "A black dog looking up from the snow."
 header:
-  teaser: /assets/images/technology-self-help/1f383809-2ea0-4953-87dc-c9924e4f007a_640x400.jpeg
-  overlay_image: /assets/images/technology-self-help/1f383809-2ea0-4953-87dc-c9924e4f007a_640x400.jpeg
+  teaser: /assets/images/technology-self-help/feature.jpg
+  overlay_image: /assets/images/technology-self-help/feature.jpg
 categories:
   - 
 tags:
@@ -13,7 +14,15 @@ tags:
   - prescriptive
 entities: []
 meta: The essay argues that most workers lack formal tech training, causing reliance on trial‑and‑error, and urges structured learning to improve competence.
-feature: /assets/images/technology-self-help/1f383809-2ea0-4953-87dc-c9924e4f007a_640x400.jpeg
+feature: /assets/images/technology-self-help/feature.jpg
+image_type: "photo"
+image_status: "verified"
+image_creator: "PublicDomainPictures"
+image_creator_url: "https://pixabay.com/users/PublicDomainPictures-14/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/dog-portrait-black-snow-face-cute-316598/"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Technology Self-Help
 

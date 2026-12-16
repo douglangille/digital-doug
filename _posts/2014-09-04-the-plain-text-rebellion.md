@@ -9,6 +9,14 @@ tags:
   - personal
   - prescriptive
 entities: []
+image_type: "art"
+image_status: "verified"
+image_creator: "OpenClipart-Vectors"
+image_creator_url: "https://pixabay.com/users/OpenClipart-Vectors-30363/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/vectors/typewriter-antique-old-machine-159878/"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # The Plain Text Rebellion
 

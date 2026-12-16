@@ -1,10 +1,11 @@
 ---
 title: Format Your Style
 date: 2020-02-05 08:00:00 -0400
-image: /assets/images/format-your-style/e35be88a-afa4-4328-ba73-afb8a6cf6e9a_580x386.jpeg
+image: /assets/images/format-your-style/feature.jpg
+image_alt: "An Egyptian-style papyrus painting of three figures."
 header:
-  teaser: /assets/images/format-your-style/e35be88a-afa4-4328-ba73-afb8a6cf6e9a_580x386.jpeg
-  overlay_image: /assets/images/format-your-style/e35be88a-afa4-4328-ba73-afb8a6cf6e9a_580x386.jpeg
+  teaser: /assets/images/format-your-style/feature.jpg
+  overlay_image: /assets/images/format-your-style/feature.jpg
 categories:
   - 
 excerpt: Long live Comic Papyrus
@@ -13,7 +14,15 @@ tags:
   - prescriptive
 entities: []
 meta: The essay argues that adopting plain‑text and markdown, then converting with Pandoc, is a sustainable, efficient workflow for document creation.
-feature: /assets/images/format-your-style/e35be88a-afa4-4328-ba73-afb8a6cf6e9a_580x386.jpeg
+feature: /assets/images/format-your-style/feature.jpg
+image_type: "art"
+image_status: "verified"
+image_creator: "ArtsyBee"
+image_creator_url: "https://pixabay.com/users/ArtsyBee-462611/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/illustrations/egyptian-design-man-woman-priest-1822015/"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Format Your Style
 

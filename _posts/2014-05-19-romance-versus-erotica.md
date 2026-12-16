@@ -9,6 +9,9 @@ tags:
   - personal
   - diagnostic
 entities: []
+image_type: "own"
+image_status: "verified"
+image_creator: "Doug Langille"
 ---
 # Romance Versus Erotica
 

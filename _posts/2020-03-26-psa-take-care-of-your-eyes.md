@@ -1,10 +1,11 @@
 ---
 title: "PSA: Take Care of Your Eyes"
 date: 2020-03-26 08:00:00 -0400
-image: /assets/images/psa-take-care-of-your-eyes/46fa4a12-43a8-4642-bccf-065c2b5afa7d_768x509.png
+image: /assets/images/psa-take-care-of-your-eyes/feature.jpg
+image_alt: "Close-up of a blue-green eye."
 header:
-  teaser: /assets/images/psa-take-care-of-your-eyes/46fa4a12-43a8-4642-bccf-065c2b5afa7d_768x509.png
-  overlay_image: /assets/images/psa-take-care-of-your-eyes/46fa4a12-43a8-4642-bccf-065c2b5afa7d_768x509.png
+  teaser: /assets/images/psa-take-care-of-your-eyes/feature.jpg
+  overlay_image: /assets/images/psa-take-care-of-your-eyes/feature.jpg
 categories:
   - 
 tags:
@@ -12,7 +13,15 @@ tags:
   - prescriptive
 entities: []
 meta: The author advises personal screen users to adopt regular breaks, blinking, hydration, and lens cleaning to reduce eye strain and improve well‑being.
-feature: /assets/images/psa-take-care-of-your-eyes/46fa4a12-43a8-4642-bccf-065c2b5afa7d_768x509.png
+feature: /assets/images/psa-take-care-of-your-eyes/feature.jpg
+image_type: "photo"
+image_status: "verified"
+image_creator: "Engin Akyurt"
+image_creator_url: "https://www.pexels.com/@enginakyurt"
+image_source: "Pexels"
+image_source_url: "https://www.pexels.com/photo/left-human-eye-1458422/"
+image_license: "Pexels License"
+image_license_url: "https://www.pexels.com/license/"
 ---
 # PSA: Take Care of Your Eyes
 

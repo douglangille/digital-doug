@@ -8,6 +8,14 @@ excerpt: "We've all been there: staring at the screen or notebook wondering how 
 tags:
   - foundational
 entities: []
+image_type: "art"
+image_status: "verified"
+image_creator: "kalhh"
+image_creator_url: "https://pixabay.com/users/kalhh-86169/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/illustrations/navigation-cardinal-points-compass-272178/"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Plot, Premise and Story
 

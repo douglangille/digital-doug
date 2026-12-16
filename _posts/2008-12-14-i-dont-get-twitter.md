@@ -9,6 +9,14 @@ tags:
   - personal
   - diagnostic
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_creator: "TheDigitalArtist"
+image_creator_url: "https://pixabay.com/users/TheDigitalArtist-202249/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/twitter-tweet-social-media-icon-2815914/"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # I Don't Get Twitter
 
@@ -20,4 +28,3 @@ Nothing. Nada. Zip. A complete and utter waste of time for me. In fact, I want t
 
 That is all I have to say about that.
 
-<small>Photo by <a href="http://www.flickr.com/photos/24614969@N04/8346162027" target="_blank">clasesdeperiodismo</a> </small>

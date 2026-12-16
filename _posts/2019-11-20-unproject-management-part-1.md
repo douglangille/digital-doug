@@ -1,10 +1,11 @@
 ---
 title: Unproject Management – Part 1
 date: 2019-11-20 08:00:00 -0400
-image: /assets/images/unproject-management-part-1/2e0f9b72-1015-436c-a671-1d331b01264a_1600x1200.png
+image: /assets/images/unproject-management-part-1/feature.jpg
+image_alt: "A close-up of well-used crayons."
 header:
-  teaser: /assets/images/unproject-management-part-1/2e0f9b72-1015-436c-a671-1d331b01264a_1600x1200.png
-  overlay_image: /assets/images/unproject-management-part-1/2e0f9b72-1015-436c-a671-1d331b01264a_1600x1200.png
+  teaser: /assets/images/unproject-management-part-1/feature.jpg
+  overlay_image: /assets/images/unproject-management-part-1/feature.jpg
 categories:
   - 
 tags:
@@ -12,7 +13,15 @@ tags:
   - foundational
 entities: []
 meta: The author criticizes formal project management structures while affirming daily personal project work as authentic, productive practice.
-feature: /assets/images/unproject-management-part-1/2e0f9b72-1015-436c-a671-1d331b01264a_1600x1200.png
+feature: /assets/images/unproject-management-part-1/feature.jpg
+image_type: "photo"
+image_status: "verified"
+image_creator: "Nothing Ahead"
+image_creator_url: "https://www.pexels.com/@ian-panelo"
+image_source: "Pexels"
+image_source_url: "https://www.pexels.com/photo/assorted-crayons-4480173/"
+image_license: "Pexels License"
+image_license_url: "https://www.pexels.com/license/"
 ---
 # Unproject Management – Part 1
 

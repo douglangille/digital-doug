@@ -9,6 +9,14 @@ tags:
   - personal
   - prescriptive
 entities: []
+image_type: "art"
+image_status: "verified"
+image_creator: "Clker-Free-Vector-Images"
+image_creator_url: "https://pixabay.com/users/Clker-Free-Vector-Images-3736/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/vectors/alice-in-wonderland-animals-tale-30130/"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Your Story Needs an Audience
 

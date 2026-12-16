@@ -8,6 +8,14 @@ excerpt: "Christmases were stressful growing up, especially during my teen years
 tags:
   - personal
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_creator: "congerdesign"
+image_creator_url: "https://pixabay.com/users/congerdesign-509903/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/tree-decorations-balls-christmas-3889456/"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Christmas Then and Now
 

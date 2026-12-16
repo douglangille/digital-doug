@@ -1,10 +1,11 @@
 ---
 title: Plain Text Rebellion
 date: 2020-01-22 08:00:00 -0400
-image: /assets/images/plain-text-rebellion/10fe202e-feb9-4b88-8df8-9e12ca146f23_1024x686.png
+image: /assets/images/plain-text-rebellion/feature.jpg
+image_alt: "A vintage typewriter with a sheet of paper in it."
 header:
-  teaser: /assets/images/plain-text-rebellion/10fe202e-feb9-4b88-8df8-9e12ca146f23_1024x686.png
-  overlay_image: /assets/images/plain-text-rebellion/10fe202e-feb9-4b88-8df8-9e12ca146f23_1024x686.png
+  teaser: /assets/images/plain-text-rebellion/feature.jpg
+  overlay_image: /assets/images/plain-text-rebellion/feature.jpg
 categories:
   - 
 tags:
@@ -13,7 +14,15 @@ tags:
 entities:
   - John Gruber
 meta: The essay laments how modern word processors erode authentic, disciplined writing practices, diagnosing technology’s ease as a threat to craft.
-feature: /assets/images/plain-text-rebellion/10fe202e-feb9-4b88-8df8-9e12ca146f23_1024x686.png
+feature: /assets/images/plain-text-rebellion/feature.jpg
+image_type: "photo"
+image_status: "verified"
+image_creator: "ha11ok"
+image_creator_url: "https://pixabay.com/users/ha11ok-1785462/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/typewriter-vintage-old-1248088/"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Plain Text Rebellion
 

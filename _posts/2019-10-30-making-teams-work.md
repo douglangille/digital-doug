@@ -1,10 +1,11 @@
 ---
 title: Making Teams Work
 date: 2019-10-30 08:00:00 -0400
-image: /assets/images/making-teams-work/b97dab68-8070-469c-b255-08823eba97e2_1024x442.png
+image: /assets/images/making-teams-work/feature.png
+image_alt: "Four hands gripping wrists to form a square."
 header:
-  teaser: /assets/images/making-teams-work/b97dab68-8070-469c-b255-08823eba97e2_1024x442.png
-  overlay_image: /assets/images/making-teams-work/b97dab68-8070-469c-b255-08823eba97e2_1024x442.png
+  teaser: /assets/images/making-teams-work/feature.png
+  overlay_image: /assets/images/making-teams-work/feature.png
 categories:
   - 
 excerpt: Hulk is too hulky.
@@ -13,7 +14,15 @@ tags:
   - foundational
 entities: []
 meta: The essay argues that despite claims email is obsolete, institutions must recognize its continued central role for reliable team communication.
-feature: /assets/images/making-teams-work/b97dab68-8070-469c-b255-08823eba97e2_1024x442.png
+feature: /assets/images/making-teams-work/feature.png
+image_type: "photo"
+image_status: "verified"
+image_creator: "truthseeker08"
+image_creator_url: "https://pixabay.com/users/truthseeker08-2411480/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/hands-team-united-together-people-1917895/"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Making Teams Work
 

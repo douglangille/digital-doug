@@ -1,13 +1,21 @@
 ---
 title: Some Words About My Uncle Mort
 date: 2015-09-19
-image: /assets/images/some-words-about-my-uncle-mort/e835b00821f2053ecd0b470de7444e90fe76e6d01db512489df7c0_640_arizona.jpg
-feature: /assets/images/some-words-about-my-uncle-mort/e835b00821f2053ecd0b470de7444e90fe76e6d01db512489df7c0_640_arizona.jpg
-image_alt: "A bright pink cactus flower with a yellow centre."
+image: /assets/images/some-words-about-my-uncle-mort/feature.jpg
+feature: /assets/images/some-words-about-my-uncle-mort/feature.jpg
+image_alt: "A pink cactus flower opening above white spines."
 excerpt: "The thing I'll always remember about Uncle Mort, is his penchant for holding a conversation with anyone about anything."
 tags:
   - personal
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_creator: "ZenAga"
+image_creator_url: "https://pixabay.com/users/ZenAga-25514880/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/cactus-pink-flower-plant-blossom-7760970/"
+image_license: "Pixabay Content License"
+image_license_url: "https://pixabay.com/service/license-summary/"
 ---
 # Some Words About My Uncle Mort
 

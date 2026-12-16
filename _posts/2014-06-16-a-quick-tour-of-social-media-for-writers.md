@@ -1,15 +1,23 @@
 ---
 title: A Quick Tour of Social Media for Writers
 date: 2014-06-16
-image: /assets/images/a-quick-tour-of-social-media-for-writers/social-media-explained-for-indie-writers.jpg
-feature: /assets/images/a-quick-tour-of-social-media-for-writers/social-media-explained-for-indie-writers.jpg
-image_alt: A hand-drawn chart titled "Social Media Explained for Indie Writers" listing Twitter, Facebook, Foursquare, Blog, YouTube, Pinterest and more.
+image: /assets/images/a-quick-tour-of-social-media-for-writers/feature.jpg
+feature: /assets/images/a-quick-tour-of-social-media-for-writers/feature.jpg
+image_alt: "A phone on a wooden table beside letter tiles spelling social media."
 excerpt: Part of the writing game is marketing (talking about your work) and publicity (getting others to talk about your work).
 tags:
   - personal
   - prescriptive
 entities: []
 feature_y: 50.0%
+image_type: "photo"
+image_status: "verified"
+image_creator: "Firmbee"
+image_creator_url: "https://pixabay.com/users/Firmbee-663163/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/social-media-facebook-smartphone-763731/"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # A Quick Tour of Social Media for Writers
 
@@ -51,5 +59,3 @@ Resources and More Reading:
   <li><a href="http://www.reddit.com/r/writing">http://www.reddit.com/r/writing</a></li>
   <li><a href="http://www.reddit.com/r/writingprompts">http://www.reddit.com/r/writingprompts</a></li>
 </ul>
-
-<small>Photo by <a href="http://www.sharonrosemayes.com/social-media-explained-for-indie-writers-indie-amwriting-writer" target="_blank">Sharon Rose Mayes</a></small>

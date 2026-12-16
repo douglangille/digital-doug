@@ -1,13 +1,21 @@
 ---
 title: How I Rebooted My Love of Writing
 date: 2014-04-17
-image: /assets/images/how-i-rebooted-my-love-of-writing/Writing_by_after_the_party.jpg
-feature: /assets/images/how-i-rebooted-my-love-of-writing/Writing_by_after_the_party.jpg
-image_alt: "A hand writing in cursive with a black pen, in black and white."
+image: /assets/images/how-i-rebooted-my-love-of-writing/feature.jpg
+feature: /assets/images/how-i-rebooted-my-love-of-writing/feature.jpg
+image_alt: "A fountain pen resting on a handwritten letter."
 excerpt: "Way back in January of 2013, I made a promise to myself to pick up my quill and start writing creatively again."
 tags:
   - personal
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_creator: "Pexels"
+image_creator_url: "https://pixabay.com/users/Pexels-2286921/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/fountain-pen-notebook-paper-writing-1854169/"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # How I Rebooted My Love of Writing
 
@@ -39,5 +47,3 @@ Currently, I help as part of the admin team with Writer's Carnival, contribute t
   <li>WC Writing Tips --- <a href="http://wcwritingtips.tumblr.com">http://wcwritingtips.tumblr.com</a></li>
   <li>Reader's Carnival --- <a href="http://www.readerscarnival.ca">http://www.readerscarnival.ca</a></li>
 </ul>
-
-<small>Photo by <a href="http://after-the-party.deviantart.com/art/Writing-75333743" target="_blank">after-the-party</a></small>

@@ -1,10 +1,11 @@
 ---
 title: "From Files to Flow: Looping into the Future"
 date: 2025-03-04 08:00:00 -0400
-image: /assets/images/from-files-to-flow-looping-into-the-future/4476010b-3b9c-4042-bd43-aa2a3d4df9e0_1019x631.png
+image: /assets/images/from-files-to-flow-looping-into-the-future/feature.jpg
+image_alt: "A box of folders standing in a row."
 header:
-  teaser: /assets/images/from-files-to-flow-looping-into-the-future/4476010b-3b9c-4042-bd43-aa2a3d4df9e0_1019x631.png
-  overlay_image: /assets/images/from-files-to-flow-looping-into-the-future/4476010b-3b9c-4042-bd43-aa2a3d4df9e0_1019x631.png
+  teaser: /assets/images/from-files-to-flow-looping-into-the-future/feature.jpg
+  overlay_image: /assets/images/from-files-to-flow-looping-into-the-future/feature.jpg
 categories:
   - 
 tags:
@@ -12,7 +13,15 @@ tags:
   - prescriptive
 entities: []
 meta: The essay argues that organizations should replace fragmented file‑based sharing with integrated, flow‑oriented collaboration platforms to eliminate version chaos.
-feature: /assets/images/from-files-to-flow-looping-into-the-future/4476010b-3b9c-4042-bd43-aa2a3d4df9e0_1019x631.png
+feature: /assets/images/from-files-to-flow-looping-into-the-future/feature.jpg
+image_type: "photo"
+image_status: "verified"
+image_creator: "Anete Lusina"
+image_creator_url: "https://www.pexels.com/@anete-lusina"
+image_source: "Pexels"
+image_source_url: "https://www.pexels.com/photo/opened-folder-for-documents-on-table-4792288/"
+image_license: "Pexels License"
+image_license_url: "https://www.pexels.com/license/"
 ---
 # From Files to Flow: Looping into the Future
 

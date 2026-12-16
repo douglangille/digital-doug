@@ -8,6 +8,9 @@ excerpt: "For about 50 years, this was my grandparents' house."
 tags:
   - personal
 entities: []
+image_type: "photo"
+image_status: "inferred"
+image_creator: "Daniel Jankowski"
 ---
 # 20 West Street, Antigonish, NS
 
@@ -24,5 +27,3 @@ It became a <a href="http://people.stfx.ca/lstanley/history/gag.htm">subject of 
 The college finally got around to bulldozing it recently.
 
 It's hard not to be nostalgic and a little sad.
-
-Picture by Daniel Jankowski.

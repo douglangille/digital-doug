@@ -8,6 +8,9 @@ excerpt: "My son Adam, his friend Ben and I had a great time."
 tags:
   - personal
 entities: []
+image_type: "own"
+image_status: "verified"
+image_creator: "Doug Langille"
 ---
 # Concert at the Halifax Forum
 

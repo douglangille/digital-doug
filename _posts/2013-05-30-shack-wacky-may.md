@@ -1,13 +1,21 @@
 ---
 title: Shack Wacky May
 date: 2013-05-30
-image: /assets/images/shack-wacky-may/ec35b20e2bf41c3e81584d04ee44408be273e7d11db4124593f7_640_candy.jpg
-feature: /assets/images/shack-wacky-may/ec35b20e2bf41c3e81584d04ee44408be273e7d11db4124593f7_640_candy.jpg
-image_alt: "A pile of colourful candy-coated chocolates."
+image: /assets/images/shack-wacky-may/feature.jpg
+feature: /assets/images/shack-wacky-may/feature.jpg
+image_alt: "A spread of colourful candy-coated chocolates."
 excerpt: "So, it's a Saturday morning and I have the house to myself."
 tags:
   - personal
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_creator: "Mylene2401"
+image_creator_url: "https://pixabay.com/users/Mylene2401-10328767/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/smarties-colorful-candies-sweets-7449505/"
+image_license: "Pixabay Content License"
+image_license_url: "https://pixabay.com/service/license-summary/"
 ---
 # Shack Wacky May
 

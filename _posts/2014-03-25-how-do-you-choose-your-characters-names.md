@@ -7,6 +7,9 @@ image_alt: "A pile of white dice."
 excerpt: "Do you choose a character's name because it just sounds right or does it have to have meaning?"
 tags: []
 entities: []
+image_type: "own"
+image_status: "verified"
+image_creator: "Doug Langille"
 ---
 # How Do You Choose Your Characters Names?
 

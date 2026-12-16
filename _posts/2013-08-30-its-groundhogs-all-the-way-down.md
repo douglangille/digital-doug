@@ -1,13 +1,21 @@
 ---
 title: It&#39;s Groundhogs All The Way Down
 date: 2013-08-30
-image: /assets/images/its-groundhogs-all-the-way-down/9600010052_80650b2bb5_groundhog.jpg
-feature: /assets/images/its-groundhogs-all-the-way-down/9600010052_80650b2bb5_groundhog.jpg
-image_alt: "A ground squirrel beside its burrow."
+image: /assets/images/its-groundhogs-all-the-way-down/feature.jpg
+feature: /assets/images/its-groundhogs-all-the-way-down/feature.jpg
+image_alt: "A prairie dog eating at the mouth of its burrow."
 excerpt: "September has rolled around again."
 tags:
   - personal
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_creator: "ChiemSeherin"
+image_creator_url: "https://pixabay.com/users/ChiemSeherin-1425977/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/prairie-dog-ground-squirrel-rodent-8573104/"
+image_license: "Pixabay Content License"
+image_license_url: "https://pixabay.com/service/license-summary/"
 ---
 # It's Groundhogs All The Way Down
 
@@ -30,5 +38,3 @@ When I started my <a href="http://blog.douglangille.ca/post/36366700659/my-30-da
 So, here's the plan: I'll score an X for each day I don't have any refined food, including sugary things. That's it. I'll take a picture of my calendar at the end of the month and post it.
 
 I track using <a href="http://www.myfitnesspal.com/realdouglangille">MyFitnessPal</a> and <a href="http://www.endomondo.com/profile/6371883">Endomondo</a> if you're interested in the details.
-
-<small>Photo by <a href="http://www.flickr.com/photos/67015038@N06/9600010052" target="_blank">ShenandoahNPS</a> </small>

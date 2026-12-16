@@ -9,6 +9,14 @@ tags:
   - personal
   - diagnostic
 entities: []
+image_type: "art"
+image_status: "verified"
+image_creator: "CreativeMagic"
+image_creator_url: "https://pixabay.com/users/CreativeMagic-480360/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/illustrations/smiley-emoji-emote-symbol-emoticon-1041796/"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Writing & Mental Wellness, Part 1
 

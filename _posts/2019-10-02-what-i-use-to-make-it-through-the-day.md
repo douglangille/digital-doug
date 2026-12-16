@@ -1,10 +1,11 @@
 ---
 title: What I Use to Make It Through the Day
 date: 2019-10-02 08:00:00 -0400
-image: /assets/images/what-i-use-to-make-it-through-the-day/5394dd5d-5303-4ff9-a9aa-f14c50d36569_756x510.jpeg
+image: /assets/images/what-i-use-to-make-it-through-the-day/feature.jpg
+image_alt: "Well-used wood carving chisels on a cluttered bench."
 header:
-  teaser: /assets/images/what-i-use-to-make-it-through-the-day/5394dd5d-5303-4ff9-a9aa-f14c50d36569_756x510.jpeg
-  overlay_image: /assets/images/what-i-use-to-make-it-through-the-day/5394dd5d-5303-4ff9-a9aa-f14c50d36569_756x510.jpeg
+  teaser: /assets/images/what-i-use-to-make-it-through-the-day/feature.jpg
+  overlay_image: /assets/images/what-i-use-to-make-it-through-the-day/feature.jpg
 categories:
   - 
 excerpt: Whiskey, probably
@@ -13,7 +14,15 @@ tags:
   - prescriptive
 entities: []
 meta: The essay argues that leveraging Outlook, Gmail, and other Office 365 apps across devices boosts personal productivity by eliminating workflow friction.
-feature: /assets/images/what-i-use-to-make-it-through-the-day/5394dd5d-5303-4ff9-a9aa-f14c50d36569_756x510.jpeg
+feature: /assets/images/what-i-use-to-make-it-through-the-day/feature.jpg
+image_type: "photo"
+image_status: "verified"
+image_creator: "RUINS"
+image_creator_url: "https://pixabay.com/users/RUINS-1404384/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/extension-chisel-equipment-master-996004/"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # What I Use to Make It Through the Day
 

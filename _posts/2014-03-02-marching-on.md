@@ -1,13 +1,21 @@
 ---
 title: Marching On
 date: 2014-03-02
-image: /assets/images/marching-on/IMG_00000056.jpg
-feature: /assets/images/marching-on/IMG_00000056.jpg
-image_alt: "The sun low behind bare winter branches in a hazy sky."
+image: /assets/images/marching-on/feature.jpg
+feature: /assets/images/marching-on/feature.jpg
+image_alt: "The low sun glowing through bare winter branches."
 excerpt: "So, what has been going on since I posted here back in January?"
 tags:
   - personal
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_creator: "BREAKS OUT"
+image_creator_url: "https://www.pexels.com/@breaks"
+image_source: "Pexels"
+image_source_url: "https://www.pexels.com/photo/a-sun-glare-behind-the-trees-5806675/"
+image_license: "Pexels License"
+image_license_url: "https://www.pexels.com/license/"
 ---
 # Marching On
 

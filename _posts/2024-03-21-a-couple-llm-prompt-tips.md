@@ -2,10 +2,11 @@
 title: A Couple LLM Prompt Tips…
 date: 2024-03-21 08:00:00 -0400
 excerpt: I’ve been tooling around with some LLMs.
-image: /assets/images/a-couple-llm-prompt-tips/488a81c4-d40b-4800-917b-ec77632ecf0f_1600x900.jpeg
+image: /assets/images/a-couple-llm-prompt-tips/feature.jpg
+image_alt: "A small orange toy robot."
 header:
-  teaser: /assets/images/a-couple-llm-prompt-tips/488a81c4-d40b-4800-917b-ec77632ecf0f_1600x900.jpeg
-  overlay_image: /assets/images/a-couple-llm-prompt-tips/488a81c4-d40b-4800-917b-ec77632ecf0f_1600x900.jpeg
+  teaser: /assets/images/a-couple-llm-prompt-tips/feature.jpg
+  overlay_image: /assets/images/a-couple-llm-prompt-tips/feature.jpg
 categories:
   - 
 tags:
@@ -13,7 +14,15 @@ tags:
   - prescriptive
 entities: []
 meta: Use Microsoft 365 Copilot Enterprise for secure, policy‑compliant AI work while leveraging longer prompt windows in Copilot Notebook for efficient productivity.
-feature: /assets/images/a-couple-llm-prompt-tips/488a81c4-d40b-4800-917b-ec77632ecf0f_1600x900.jpeg
+feature: /assets/images/a-couple-llm-prompt-tips/feature.jpg
+image_type: "photo"
+image_status: "verified"
+image_creator: "Alexey Demidov"
+image_creator_url: "https://www.pexels.com/@alexeydemidov"
+image_source: "Pexels"
+image_source_url: "https://www.pexels.com/photo/orange-mini-toy-on-brown-surface-10482131/"
+image_license: "Pexels License"
+image_license_url: "https://www.pexels.com/license/"
 ---
 # A Couple LLM Prompt Tips…
 

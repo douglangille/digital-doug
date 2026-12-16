@@ -8,6 +8,9 @@ excerpt: "While attending university in Antigonish, I stayed with my grandparent
 tags:
   - personal
 entities: []
+image_type: "own"
+image_status: "verified"
+image_creator: "Doug Langille"
 ---
 # Coffee Week — Tuesday
 

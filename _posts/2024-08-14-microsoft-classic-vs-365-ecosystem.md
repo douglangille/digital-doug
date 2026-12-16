@@ -2,17 +2,26 @@
 title: Microsoft Classic Vs 365 Ecosystem
 date: 2024-08-14 08:00:00 -0400
 excerpt: Change is hard.
-image: /assets/images/microsoft-classic-vs-365-ecosystem/204cc981-6cd2-49c6-a0f6-0340381d4961_960x640.jpeg
+image: /assets/images/microsoft-classic-vs-365-ecosystem/feature.jpg
+image_alt: "A mushroom among fallen autumn leaves."
 header:
-  teaser: /assets/images/microsoft-classic-vs-365-ecosystem/204cc981-6cd2-49c6-a0f6-0340381d4961_960x640.jpeg
-  overlay_image: /assets/images/microsoft-classic-vs-365-ecosystem/204cc981-6cd2-49c6-a0f6-0340381d4961_960x640.jpeg
+  teaser: /assets/images/microsoft-classic-vs-365-ecosystem/feature.jpg
+  overlay_image: /assets/images/microsoft-classic-vs-365-ecosystem/feature.jpg
 categories: []
 tags:
   - institutional
   - diagnostic
 entities: []
 meta: Microsoft’s legacy Outlook architecture hampers innovation, forcing the company to balance backward compatibility with adopting modern Microsoft 365 capabilities.
-feature: /assets/images/microsoft-classic-vs-365-ecosystem/204cc981-6cd2-49c6-a0f6-0340381d4961_960x640.jpeg
+feature: /assets/images/microsoft-classic-vs-365-ecosystem/feature.jpg
+image_type: "photo"
+image_status: "verified"
+image_creator: "manfredrichter"
+image_creator_url: "https://pixabay.com/users/manfredrichter-4055600/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/mushroom-plant-fungal-science-6840850/"
+image_license: "Pixabay Content License"
+image_license_url: "https://pixabay.com/service/license-summary/"
 ---
 # Microsoft Classic Vs 365 Ecosystem
 

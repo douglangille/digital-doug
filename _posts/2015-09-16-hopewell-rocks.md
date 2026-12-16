@@ -8,6 +8,9 @@ excerpt: "My bride and I have been together a long time."
 tags:
   - personal
 entities: []
+image_type: "own"
+image_status: "verified"
+image_creator: "Doug Langille"
 ---
 # Hopewell Rocks
 

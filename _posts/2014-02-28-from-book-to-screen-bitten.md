@@ -7,6 +7,10 @@ image_alt: "A promotional image for the TV series Bitten showing the cast in a d
 excerpt: "When announced that Kelley Armstrong's first book, 'Bitten', was headed for the small screen, fans were pretty darned stoked."
 tags: []
 entities: []
+image_type: "art"
+image_status: "inferred"
+image_title: "Bitten, series promotional art"
+image_creator: "Bell Media"
 ---
 # From Book to Screen: Bitten
 

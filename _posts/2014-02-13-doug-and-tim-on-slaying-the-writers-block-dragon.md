@@ -1,14 +1,22 @@
 ---
 title: Doug and Tim on Slaying the Writers Block Dragon
 date: 2014-02-13
-image: /assets/images/doug-and-tim-on-slaying-the-writers-block-dragon/Writers_Block_by_Silvercharmed.jpg
-feature: /assets/images/doug-and-tim-on-slaying-the-writers-block-dragon/Writers_Block_by_Silvercharmed.jpg
-image_alt: "A fake Windows error dialog reading \"You are experiencing Writer's Block. Please try again later,\" with buttons labelled Suffer and Write."
+image: /assets/images/doug-and-tim-on-slaying-the-writers-block-dragon/feature.jpg
+feature: /assets/images/doug-and-tim-on-slaying-the-writers-block-dragon/feature.jpg
+image_alt: "Crumpled balls of paper beside a blank notepad."
 excerpt: "Your brave knight has journeyed over mountains, fought hordes of orcs and resisted the wiles of a sea-witch."
 tags:
   - personal
   - prescriptive
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_creator: "steve_a_johnson"
+image_creator_url: "https://pixabay.com/users/steve_a_johnson-8206634/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/garbage-trash-litter-recycling-3259455/"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Doug and Tim on Slaying the Writers Block Dragon
 
@@ -43,7 +51,5 @@ Keep in mind that sometimes, it's best to just put it away- all of it. Just put 
 Most importantly, chillax. There's always a good way to slay the beast. Sometimes it just takes a little while finding it.
 
 Good luck and write on!
-
-<small>Photo by <a href="http://silvercharmed.deviantart.com/art/Writers-Block-104803875" target="_blank">Silvercharmed</a></small>
 
 ***NOTE: This post was co-written with Tim Hillebrant and also appears at <a href="http://www.writerscarnival.ca/doug-and-tim-on-slaying-the-writers-block-dragon/">Writer's Carnival</a>.***

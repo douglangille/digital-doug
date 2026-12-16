@@ -1,14 +1,22 @@
 ---
 title: Foodbanks in a Nutshell
 date: 2014-11-30
-image: /assets/images/foodbanks-in-a-nutshell/donation-517123_12801.jpg
-feature: /assets/images/foodbanks-in-a-nutshell/donation-517123_12801.jpg
-image_alt: "The word \"Donate!\" in green 3D letters."
+image: /assets/images/foodbanks-in-a-nutshell/feature.jpg
+feature: /assets/images/foodbanks-in-a-nutshell/feature.jpg
+image_alt: "Volunteers packing a box labelled Donations."
 excerpt: "Hunger and food insecurity in the western world is not a new problem."
 tags:
   - institutional
   - diagnostic
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_creator: "Gustavo Fring"
+image_creator_url: "https://www.pexels.com/@gustavo-fring"
+image_source: "Pexels"
+image_source_url: "https://www.pexels.com/photo/a-person-packing-donations-7156158/"
+image_license: "Pexels License"
+image_license_url: "https://www.pexels.com/license/"
 ---
 # Foodbanks in a Nutshell
 

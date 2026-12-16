@@ -9,6 +9,14 @@ tags:
   - personal
   - prescriptive
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_creator: "stevepb"
+image_creator_url: "https://pixabay.com/users/stevepb-282134/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/dart-target-aim-arrow-goal-point-444201/"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Goal Setting
 

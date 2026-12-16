@@ -8,6 +8,9 @@ excerpt: "Rhonda makes a mean split green pea soup."
 tags:
   - personal
 entities: []
+image_type: "own"
+image_status: "verified"
+image_creator: "Doug Langille"
 ---
 # I love homemade pea soup!
 

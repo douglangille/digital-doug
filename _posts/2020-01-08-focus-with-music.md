@@ -15,6 +15,14 @@ meta: The essay argues that eliminating digital distractions and focusing on a s
 entities:
   - Mihaly Csikszentmihalyi
 feature: /assets/images/focus-with-music/08913387-d82d-4225-add7-52f65f1c429c_960x427.jpeg
+image_type: "art"
+image_status: "verified"
+image_creator: "geralt"
+image_creator_url: "https://pixabay.com/users/geralt-9301/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/illustrations/music-treble-clef-clef-grades-1521122/"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Focus with Music
 

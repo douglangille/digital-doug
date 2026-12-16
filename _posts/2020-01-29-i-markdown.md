@@ -1,10 +1,11 @@
 ---
 title: I ♥ Markdown
 date: 2020-01-29 08:00:00 -0400
-image: /assets/images/i-markdown/3ee94c2a-a2eb-4c58-a2e2-f818dcf7f9a5_640x300.png
+image: /assets/images/i-markdown/feature.png
+image_alt: "The Markdown mark, a letter M and a down arrow in a rounded box."
 header:
-  teaser: /assets/images/i-markdown/3ee94c2a-a2eb-4c58-a2e2-f818dcf7f9a5_640x300.png
-  overlay_image: /assets/images/i-markdown/3ee94c2a-a2eb-4c58-a2e2-f818dcf7f9a5_640x300.png
+  teaser: /assets/images/i-markdown/feature.png
+  overlay_image: /assets/images/i-markdown/feature.png
 categories:
   - 
 tags:
@@ -12,7 +13,15 @@ tags:
   - prescriptive
 entities: []
 meta: The essay reflects on how early low‑tech word processors shaped the writer’s craft, emphasizing the value of physical‑digital separation.
-feature: /assets/images/i-markdown/3ee94c2a-a2eb-4c58-a2e2-f818dcf7f9a5_640x300.png
+feature: /assets/images/i-markdown/feature.png
+image_type: "art"
+image_status: "verified"
+image_title: "Markdown mark"
+image_creator: "Dustin Curtis"
+image_source: "Wikimedia Commons"
+image_source_url: "https://commons.wikimedia.org/wiki/File:Markdown-mark.svg"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # I ♥ Markdown
 

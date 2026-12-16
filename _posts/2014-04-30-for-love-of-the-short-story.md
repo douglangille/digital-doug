@@ -1,13 +1,21 @@
 ---
 title: For Love of the Short Story
 date: 2014-04-30
-image: /assets/images/for-love-of-the-short-story/tumblr_inline_n3u1ewsHr91srt9b2.jpg
-feature: /assets/images/for-love-of-the-short-story/tumblr_inline_n3u1ewsHr91srt9b2.jpg
-image_alt: "A heavy old leather-bound book with gold trim on a dark background."
+image: /assets/images/for-love-of-the-short-story/feature.png
+feature: /assets/images/for-love-of-the-short-story/feature.png
+image_alt: "A thick antique leather-bound book."
 excerpt: "Grok walked into the cave, tired and hungry."
 tags:
   - personal
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_creator: "garten-gg"
+image_creator_url: "https://pixabay.com/users/garten-gg-201217/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/a-book-read-literature-old-1740512/"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # For Love of the Short Story
 

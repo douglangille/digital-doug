@@ -2,16 +2,25 @@
 title: Taming the Chaos
 date: 2024-05-30 08:00:00 -0400
 excerpt: Let’s face it, the digital age has brought a double-edged sword.
-image: /assets/images/taming-the-chaos/8424213b-47b0-4fda-973b-079f92eb91e7_800x450.jpeg
+image: /assets/images/taming-the-chaos/feature.jpg
+image_alt: "A leafy seadragon drifting against dark water."
 header:
-  teaser: /assets/images/taming-the-chaos/8424213b-47b0-4fda-973b-079f92eb91e7_800x450.jpeg
-  overlay_image: /assets/images/taming-the-chaos/8424213b-47b0-4fda-973b-079f92eb91e7_800x450.jpeg
+  teaser: /assets/images/taming-the-chaos/feature.jpg
+  overlay_image: /assets/images/taming-the-chaos/feature.jpg
 tags:
   - personal
   - prescriptive
 entities: []
 meta: The essay argues that adopting a strategic digital calendar and task manager like Outlook and To Do dramatically improves personal productivity and reduces overwhelm.
-feature: /assets/images/taming-the-chaos/8424213b-47b0-4fda-973b-079f92eb91e7_800x450.jpeg
+feature: /assets/images/taming-the-chaos/feature.jpg
+image_type: "photo"
+image_status: "verified"
+image_creator: "gene1970"
+image_creator_url: "https://pixabay.com/users/gene1970-7336744/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/common-seadragon-seadragon-7137475/"
+image_license: "Pixabay Content License"
+image_license_url: "https://pixabay.com/service/license-summary/"
 ---
 # Taming the Chaos
 

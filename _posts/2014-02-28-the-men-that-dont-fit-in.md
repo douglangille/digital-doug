@@ -8,6 +8,9 @@ excerpt: "Some of the best memories of my grandfather are of Robert W. Service."
 tags:
   - personal
 entities: []
+image_type: "own"
+image_status: "verified"
+image_creator: "Doug Langille"
 ---
 # The Men That Don't Fit In
 

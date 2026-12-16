@@ -8,6 +8,9 @@ excerpt: "I'm in planning meetings all day that will probably feature the stereo
 tags:
   - personal
 entities: []
+image_type: "own"
+image_status: "verified"
+image_creator: "Doug Langille"
 ---
 # Coffee Week — Thursday
 

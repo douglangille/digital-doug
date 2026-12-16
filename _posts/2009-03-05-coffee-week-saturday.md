@@ -8,6 +8,9 @@ excerpt: "Blossom is the oldest of my cats at 14 summers."
 tags:
   - personal
 entities: []
+image_type: "own"
+image_status: "verified"
+image_creator: "Doug Langille"
 ---
 # Coffee Week — Saturday
 

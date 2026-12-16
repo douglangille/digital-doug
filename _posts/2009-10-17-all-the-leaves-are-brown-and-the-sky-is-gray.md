@@ -8,6 +8,9 @@ excerpt: "It was a nice day to be outside with my nieces at one of my favourite 
 tags:
   - personal
 entities: []
+image_type: "own"
+image_status: "verified"
+image_creator: "Doug Langille"
 ---
 # All the Leaves are Brown and the Sky is Gray
 

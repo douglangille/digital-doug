@@ -1,12 +1,20 @@
 ---
 title: On Taking Criticism
 date: 2013-07-31
-image: /assets/images/on-taking-criticism/ee34b80e2ff01c3e81584d04ee44408be273e7d71eb8184290f8_640_writer.jpg
-feature: /assets/images/on-taking-criticism/ee34b80e2ff01c3e81584d04ee44408be273e7d71eb8184290f8_640_writer.jpg
-image_alt: "The words \"Once upon a time\" being written in pen on paper."
+image: /assets/images/on-taking-criticism/feature.jpg
+feature: /assets/images/on-taking-criticism/feature.jpg
+image_alt: "A hand writing on the blank page of a notebook."
 excerpt: "A writer's heart is an untamed beast."
 tags: []
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_creator: "Pexels"
+image_creator_url: "https://pixabay.com/users/Pexels-2286921/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/arm-hand-write-planner-planning-1284248/"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # On Taking Criticism
 

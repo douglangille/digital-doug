@@ -1,10 +1,11 @@
 ---
 title: Let’s Get Sticky!
 date: 2019-10-23 08:00:00 -0400
-image: /assets/images/lets-get-sticky/22c585b5-f5d2-410c-bffb-0ce8047bc577_447x393.jpeg
+image: /assets/images/lets-get-sticky/feature.png
+image_alt: "A blank yellow sticky note."
 header:
-  teaser: /assets/images/lets-get-sticky/22c585b5-f5d2-410c-bffb-0ce8047bc577_447x393.jpeg
-  overlay_image: /assets/images/lets-get-sticky/22c585b5-f5d2-410c-bffb-0ce8047bc577_447x393.jpeg
+  teaser: /assets/images/lets-get-sticky/feature.png
+  overlay_image: /assets/images/lets-get-sticky/feature.png
 categories:
   - 
 tags:
@@ -12,7 +13,15 @@ tags:
   - prescriptive
 entities: []
 meta: The essay argues that using a sideways peel prevents sticky notes from curling and outlines where Microsoft’s Sticky Notes are accessible across platforms.
-feature: /assets/images/lets-get-sticky/22c585b5-f5d2-410c-bffb-0ce8047bc577_447x393.jpeg
+feature: /assets/images/lets-get-sticky/feature.png
+image_type: "art"
+image_status: "verified"
+image_creator: "OpenClipart-Vectors"
+image_creator_url: "https://pixabay.com/users/OpenClipart-Vectors-30363/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/vectors/note-reminder-sticky-note-yellow-147951/"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Let’s Get Sticky!
 

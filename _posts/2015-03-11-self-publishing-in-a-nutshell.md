@@ -8,6 +8,14 @@ excerpt: "Okay, you've written a beautiful novel and wish to unleash your wordba
 tags:
   - foundational
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_creator: "StockSnap"
+image_creator_url: "https://pixabay.com/users/StockSnap-894430/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/wood-tools-plyers-iron-axe-2628286/"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Self-publishing in a Nutshell
 

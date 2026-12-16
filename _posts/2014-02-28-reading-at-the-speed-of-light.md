@@ -1,14 +1,22 @@
 ---
 title: Reading at the Speed of Light
 date: 2014-02-28
-image: /assets/images/reading-at-the-speed-of-light/tumblr_inline_n1grve3ymH1srt9b2.jpg
-feature: /assets/images/reading-at-the-speed-of-light/tumblr_inline_n1grve3ymH1srt9b2.jpg
-image_alt: "A printed paragraph with phrases circled in black ink."
+image: /assets/images/reading-at-the-speed-of-light/feature.jpg
+feature: /assets/images/reading-at-the-speed-of-light/feature.jpg
+image_alt: "A hand marking a printed page with a highlighter."
 excerpt: "First up, when reading for pleasure, do it slowly."
 tags:
   - personal
   - prescriptive
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_creator: "kaboompics"
+image_creator_url: "https://www.pexels.com/@karola-g"
+image_source: "Pexels"
+image_source_url: "https://www.pexels.com/photo/person-using-a-blue-highlighter-pen-6958526/"
+image_license: "Pexels License"
+image_license_url: "https://www.pexels.com/license/"
 ---
 # Reading at the Speed of Light
 

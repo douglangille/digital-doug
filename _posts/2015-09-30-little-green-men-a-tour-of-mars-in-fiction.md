@@ -1,12 +1,19 @@
 ---
 title: "Little Green Men: A Tour of Mars in Fiction"
 date: 2015-09-30
-image: /assets/images/little-green-men-a-tour-of-mars-in-fiction/war_of_the_worlds_by_jaime_jones.jpg
-feature: /assets/images/little-green-men-a-tour-of-mars-in-fiction/war_of_the_worlds_by_jaime_jones.jpg
-image_alt: "A sepia illustration of a tripod war machine over a muddy road at sunset."
+image: /assets/images/little-green-men-a-tour-of-mars-in-fiction/feature.jpg
+feature: /assets/images/little-green-men-a-tour-of-mars-in-fiction/feature.jpg
+image_alt: "A vintage illustration of Martian tripods fighting a warship at sea."
 excerpt: "It is named after the Roman god of war. Then again, so is Tuesday."
 tags: []
 entities: []
+image_type: "art"
+image_status: "verified"
+image_title: "Martians vs. Thunder Child"
+image_creator: "Henrique Alvim Corrêa"
+image_source: "Wikimedia Commons"
+image_source_url: "https://commons.wikimedia.org/wiki/File:Correa-Martians_vs._Thunder_Child.jpg"
+image_license: "Public domain"
 ---
 # Little Green Men: A Tour of Mars in Fiction
 
@@ -72,6 +79,5 @@ As we become more and more interested in the Red Planet against the backdrop of 
 	<li><a href="https://en.wikipedia.org/wiki/List_of_films_set_on_Mars">https://en.wikipedia.org/wiki/List_of_films_set_on_Mars</a></li>
 	<li><a href="https://en.wikipedia.org/wiki/The_Martian_(Weir_novel)">https://en.wikipedia.org/wiki/The_Martian_(Weir_novel)</a></li>
 </ul>
-<small>Feature Photo by <a href="http://infinispace.net/2014/11/war-of-the-worlds-by-jaime-jones/">Jaimie Jones</a>.</small>
 
 ***NOTE: Also published at <a href="http://alongstoryshort.net/little-green-men-a-tour-of-mars-in-fiction/">Reader's Carnival</a>.***

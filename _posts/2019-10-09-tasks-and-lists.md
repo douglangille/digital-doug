@@ -1,10 +1,11 @@
 ---
 title: Tasks and Lists
 date: 2019-10-09 08:00:00 -0400
-image: /assets/images/tasks-and-lists/8ef5ddb4-21bf-40a6-861a-d552199057bc_1200x734.jpeg
+image: /assets/images/tasks-and-lists/feature.jpg
+image_alt: "Hands holding a checklist notepad with items crossed off."
 header:
-  teaser: /assets/images/tasks-and-lists/8ef5ddb4-21bf-40a6-861a-d552199057bc_1200x734.jpeg
-  overlay_image: /assets/images/tasks-and-lists/8ef5ddb4-21bf-40a6-861a-d552199057bc_1200x734.jpeg
+  teaser: /assets/images/tasks-and-lists/feature.jpg
+  overlay_image: /assets/images/tasks-and-lists/feature.jpg
 categories:
   - 
 tags:
@@ -13,7 +14,15 @@ tags:
 entities:
   - David Allen
 meta: The essay argues that external disruptions, not lack of will, derail personal productivity, highlighting the need for resilient task‑management systems.
-feature: /assets/images/tasks-and-lists/8ef5ddb4-21bf-40a6-861a-d552199057bc_1200x734.jpeg
+feature: /assets/images/tasks-and-lists/feature.jpg
+image_type: "photo"
+image_status: "verified"
+image_creator: "Tumisu"
+image_creator_url: "https://pixabay.com/users/Tumisu-148124/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/checklist-tasks-notepad-note-items-6203690/"
+image_license: "Pixabay Content License"
+image_license_url: "https://pixabay.com/service/license-summary/"
 ---
 # Tasks and Lists
 

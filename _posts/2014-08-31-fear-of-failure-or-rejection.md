@@ -1,14 +1,22 @@
 ---
 title: Fear of Failure or Rejection?
 date: 2014-08-31
-image: /assets/images/fear-of-failure-or-rejection/d4a0bb19f48dc30f_1280_town-sign-shield.jpg
-feature: /assets/images/fear-of-failure-or-rejection/d4a0bb19f48dc30f_1280_town-sign-shield.jpg
-image_alt: "A yellow road sign reading \"Fear\" against a blue sky."
+image: /assets/images/fear-of-failure-or-rejection/feature.jpg
+feature: /assets/images/fear-of-failure-or-rejection/feature.jpg
+image_alt: "A yellow road sign reading Fear against a blue sky."
 excerpt: "What keeps you from writing the story that's been tumbling in your head forever?"
 tags:
   - personal
   - prescriptive
 entities: []
+image_type: "art"
+image_status: "verified"
+image_creator: "geralt"
+image_creator_url: "https://pixabay.com/users/geralt-9301/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/illustrations/fear-place-name-sign-traffic-signs-198932/"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Fear of Failure or Rejection?
 

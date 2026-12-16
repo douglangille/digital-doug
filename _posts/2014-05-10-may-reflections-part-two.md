@@ -8,6 +8,9 @@ excerpt: "In Part One of my May Reflection series, I played philosopher around p
 tags:
   - personal
 entities: []
+image_type: "own"
+image_status: "verified"
+image_creator: "Doug Langille"
 ---
 # May Reflections — Part Two
 

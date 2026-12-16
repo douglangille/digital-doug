@@ -9,6 +9,14 @@ tags:
   - interpersonal
   - prescriptive
 entities: []
+image_type: "art"
+image_status: "verified"
+image_creator: "insspirito"
+image_creator_url: "https://pixabay.com/users/insspirito-1851261/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/illustrations/fractal-abstract-rendering-idea-1707411/"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # 15 Thoughts on Meeting Deadlines
 

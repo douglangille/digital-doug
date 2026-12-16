@@ -2,10 +2,11 @@
 title: How I Plan My Week
 date: 2024-06-11 08:00:00 -0400
 excerpt: I am messy.
-image: /assets/images/how-i-plan-my-week/8ce6b7d8-3010-48f5-8fa2-e872e24f9e77_1280x853.jpeg
+image: /assets/images/how-i-plan-my-week/feature.jpg
+image_alt: "A notebook and pen beside a laptop on a wooden desk."
 header:
-  teaser: /assets/images/how-i-plan-my-week/8ce6b7d8-3010-48f5-8fa2-e872e24f9e77_1280x853.jpeg
-  overlay_image: /assets/images/how-i-plan-my-week/8ce6b7d8-3010-48f5-8fa2-e872e24f9e77_1280x853.jpeg
+  teaser: /assets/images/how-i-plan-my-week/feature.jpg
+  overlay_image: /assets/images/how-i-plan-my-week/feature.jpg
 categories:
   - 
 tags:
@@ -15,7 +16,15 @@ entities:
   - David Allen
   - Cal Newport
 meta: The author critiques their fragmented planning setup, arguing that combining context‑based reminders across analog and digital tools improves personal productivity.
-feature: /assets/images/how-i-plan-my-week/8ce6b7d8-3010-48f5-8fa2-e872e24f9e77_1280x853.jpeg
+feature: /assets/images/how-i-plan-my-week/feature.jpg
+image_type: "photo"
+image_status: "verified"
+image_creator: "Startup Stock Photos"
+image_creator_url: "https://www.pexels.com/@startup-stock-photos"
+image_source: "Pexels"
+image_source_url: "https://www.pexels.com/photo/white-and-black-laptop-computer-7378/"
+image_license: "Pexels License"
+image_license_url: "https://www.pexels.com/license/"
 ---
 # How I Plan My Week
 

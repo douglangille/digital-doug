@@ -1,14 +1,22 @@
 ---
 title: All I'm Going to Say About the Election
 date: 2016-11-09
-image: /assets/images/all-im-going-to-say-about-the-election/donald-trump-1541036_1920.jpg
-feature: /assets/images/all-im-going-to-say-about-the-election/donald-trump-1541036_1920.jpg
-image_alt: "The word TRUMP in large letters on a glass skyscraper."
+image: /assets/images/all-im-going-to-say-about-the-election/feature.jpg
+feature: /assets/images/all-im-going-to-say-about-the-election/feature.jpg
+image_alt: "A white ballot box marked Vote."
 excerpt: "Populism can be a dangerous thing-- where an informed opinion weighs as much as an uninformed one, where truth becomes subjective, and where the only voices heard are rife with vitriol and fear."
 tags:
   - institutional
   - diagnostic
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_creator: "Sora Shimazaki"
+image_creator_url: "https://www.pexels.com/@sora-shimazaki"
+image_source: "Pexels"
+image_source_url: "https://www.pexels.com/photo/white-ballot-box-on-white-background-5926273/"
+image_license: "Pexels License"
+image_license_url: "https://www.pexels.com/license/"
 ---
 # All I'm Going to Say About the Election
 

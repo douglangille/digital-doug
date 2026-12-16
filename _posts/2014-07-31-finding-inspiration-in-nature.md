@@ -1,13 +1,21 @@
 ---
 title: Finding Inspiration in Nature
 date: 2014-07-31
-image: /assets/images/finding-inspiration-in-nature/tumblr_inline_n9mwd5FDVB1srt9b2.jpg
-feature: /assets/images/finding-inspiration-in-nature/tumblr_inline_n9mwd5FDVB1srt9b2.jpg
+image: /assets/images/finding-inspiration-in-nature/feature.jpg
+feature: /assets/images/finding-inspiration-in-nature/feature.jpg
 image_alt: "A cross-section of a nautilus shell."
 excerpt: "Creating art is a curious and beautiful synthesis of observation and imagination."
 tags:
   - personal
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_creator: "Arndt-Peter Bergfeld"
+image_creator_url: "https://www.pexels.com/@arndt-peter-bergfeld-151632051"
+image_source: "Pexels"
+image_source_url: "https://www.pexels.com/photo/close-up-of-a-seashell-13860281/"
+image_license: "Pexels License"
+image_license_url: "https://www.pexels.com/license/"
 ---
 # Finding Inspiration in Nature
 

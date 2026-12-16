@@ -9,6 +9,14 @@ tags:
   - personal
   - diagnostic
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_creator: "Pixelkult"
+image_creator_url: "https://pixabay.com/users/Pixelkult-631805/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/media-social-media-apps-998990/"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # WordPress, ActivityPub & Mastodon
 

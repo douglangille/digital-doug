@@ -1,14 +1,22 @@
 ---
 title: Writing Rituals
 date: 2014-04-21
-image: /assets/images/writing-rituals/bath_time_rubber_ducky_by_CAPTAIN_VIOLENCE.jpg
-feature: /assets/images/writing-rituals/bath_time_rubber_ducky_by_CAPTAIN_VIOLENCE.jpg
-image_alt: "A yellow cartoon duckling in soap bubbles on a blue background."
+image: /assets/images/writing-rituals/feature.jpg
+feature: /assets/images/writing-rituals/feature.jpg
+image_alt: "A yellow rubber duck in bath foam."
 excerpt: "What are other people's writing rituals?"
 tags:
   - personal
   - diagnostic
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_creator: "ClickerHappy"
+image_creator_url: "https://pixabay.com/users/ClickerHappy-324082/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/yellow-rubber-duck-bath-foam-2344417/"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Writing Rituals
 
@@ -45,7 +53,5 @@ I got such a wonderful variety of responses, that I think I'll just leave them h
 </ul>
 
 The whole sordid conversation can be found here: <a href="http://www.writerscarnival.ca/writing-rituals/">http://www.writerscarnival.ca/writing-rituals</a>. Many thanks to Annalie, Anisa, Rachel, Tara, Tim, Sherry, Cameron, MJ, Carol, Ray, Emmex, Robert, Helen, Shanna and Riss for their colourful input.
-
-<small>Photo by <a href="http://captain-violence.deviantart.com/art/bath-time-rubber-ducky-56415328" target="_blank">CAPTAIN-VIOLENCE</a></small>
 
 ***NOTE: This post also appears at <a href="http://wcwritingtips.tumblr.com/post/83609461543/writing-rituals">WC Writing Tips</a> &amp; <a href="http://e3chalifax.ca/writing-rituals/">East Coast Creative</a>.***

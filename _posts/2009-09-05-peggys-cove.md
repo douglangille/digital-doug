@@ -8,6 +8,9 @@ excerpt: "My sweetheart Rhonda, our friend Johanna and I did a little local tour
 tags:
   - personal
 entities: []
+image_type: "own"
+image_status: "verified"
+image_creator: "Doug Langille"
 ---
 # Peggy’s Cove
 

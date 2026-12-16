@@ -8,6 +8,9 @@ excerpt: "I balance lazy, affordable and tasty when I make coffee."
 tags:
   - personal
 entities: []
+image_type: "own"
+image_status: "verified"
+image_creator: "Doug Langille"
 ---
 # Coffee Week — Sunday
 

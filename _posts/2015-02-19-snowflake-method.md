@@ -1,14 +1,21 @@
 ---
 title: Snowflake Method?
 date: 2015-02-19
-image: /assets/images/snowflake-method/Rubenvent11.jpg
-feature: /assets/images/snowflake-method/Rubenvent11.jpg
-image_alt: "A vintage cartoon of a man at a table connected to a Rube Goldberg machine of pipes, clocks and a rocket."
+image: /assets/images/snowflake-method/feature.png
+feature: /assets/images/snowflake-method/feature.png
+image_alt: "A cartoon of a man at a table wired to a Rube Goldberg napkin machine."
 excerpt: "I love writing scenes and flash pieces from writing prompts."
 tags:
   - personal
   - prescriptive
 entities: []
+image_type: "art"
+image_status: "verified"
+image_title: "Self-Operating Napkin"
+image_creator: "Rube Goldberg"
+image_source: "Wikimedia Commons"
+image_source_url: "https://commons.wikimedia.org/wiki/File:Rube_Goldberg%27s_%22Self-Operating_Napkin%22_(cropped).gif"
+image_license: "Public domain"
 ---
 # Snowflake Method?
 

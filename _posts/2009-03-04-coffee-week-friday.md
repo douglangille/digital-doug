@@ -8,6 +8,9 @@ excerpt: "It set me off my stride today."
 tags:
   - personal
 entities: []
+image_type: "own"
+image_status: "verified"
+image_creator: "Doug Langille"
 ---
 # Coffee Week — Friday
 

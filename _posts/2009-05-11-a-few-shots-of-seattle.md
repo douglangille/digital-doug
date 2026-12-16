@@ -8,6 +8,9 @@ excerpt: "Perhaps not surprisingly, Seattle and area resembles parts of New Brun
 tags:
   - personal
 entities: []
+image_type: "own"
+image_status: "verified"
+image_creator: "Doug Langille"
 ---
 # A Few Shots of Seattle
 

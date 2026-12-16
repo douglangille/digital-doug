@@ -1,14 +1,22 @@
 ---
 title: How to Read for Enjoyment
 date: 2014-01-31
-image: /assets/images/how-to-read-for-enjoyment/tumblr_inline_n08wr00O4J1srt9b2.jpg
-feature: /assets/images/how-to-read-for-enjoyment/tumblr_inline_n08wr00O4J1srt9b2.jpg
-image_alt: "A silhouetted person sitting on a lakeshore reading, framed by willow branches."
+image: /assets/images/how-to-read-for-enjoyment/feature.jpg
+feature: /assets/images/how-to-read-for-enjoyment/feature.jpg
+image_alt: "A person reading on a bench beside a lake."
 excerpt: "The pursuit of happiness is not a fool's errand, but what makes people happy?"
 tags:
   - personal
   - prescriptive
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_creator: "Cara Denison"
+image_creator_url: "https://www.pexels.com/@cara-denison-886614634"
+image_source: "Pexels"
+image_source_url: "https://www.pexels.com/photo/solitary-reading-at-sunset-by-the-lake-35594288/"
+image_license: "Pexels License"
+image_license_url: "https://www.pexels.com/license/"
 ---
 # How to Read for Enjoyment
 

@@ -9,6 +9,10 @@ tags:
   - personal
   - foundational
 entities: []
+image_type: "photo"
+image_status: "inferred"
+image_title: "Misery (1990), film still"
+image_creator: "Castle Rock Entertainment / Columbia Pictures"
 ---
 # Write It Down or Annie Wilkes Will Break Your Legs
 
@@ -25,7 +29,5 @@ Do I write so I don't become crazy or crazier? I'm batshit insane on the inside,
 So, why do I write? I'm just a walking, talking meat-sack robot with a thick hide and a puny brain. Yet, on I write. I have no choice. It's a compulsion. The stories have to be told or I'll lose myself to them. I must quell the rioting mob and hush the crowd. I must give them what they want.
 
 I write because I must.
-
-<small>Photo by <a href="http://imag-cine.blogspot.ca/search?q=misery" target="_blank">imag-cine</a></small>
 
 ***NOTE: This post also appears at <a href="http://e3chalifax.ca/write-it-down-or-annie-wilkes-will-break-your-legs/">East Coast Creative</a>.***

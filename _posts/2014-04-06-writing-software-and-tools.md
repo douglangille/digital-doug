@@ -8,6 +8,9 @@ excerpt: "Writers, like many artisans, love to talk about the tools and techniqu
 tags:
   - personal
 entities: []
+image_type: "own"
+image_status: "verified"
+image_creator: "Doug Langille"
 ---
 # Writing Software and Tools
 

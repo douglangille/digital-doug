@@ -1,10 +1,11 @@
 ---
 title: How Not to Be a Jerk Online
 date: 2020-04-17 08:00:00 -0400
-image: /assets/images/how-not-to-be-a-jerk-online/2fe635c8-8f8f-4e9f-932f-ab4fe92b6eff_1024x768.jpeg
+image: /assets/images/how-not-to-be-a-jerk-online/feature.jpg
+image_alt: "Rows of small birds perched on power lines."
 header:
-  teaser: /assets/images/how-not-to-be-a-jerk-online/2fe635c8-8f8f-4e9f-932f-ab4fe92b6eff_1024x768.jpeg
-  overlay_image: /assets/images/how-not-to-be-a-jerk-online/2fe635c8-8f8f-4e9f-932f-ab4fe92b6eff_1024x768.jpeg
+  teaser: /assets/images/how-not-to-be-a-jerk-online/feature.jpg
+  overlay_image: /assets/images/how-not-to-be-a-jerk-online/feature.jpg
 categories:
   - 
 tags:
@@ -12,8 +13,16 @@ tags:
   - prescriptive
 entities: []
 meta: The essay argues that online interactions require conscious empathy and respectful language to counter anonymity-driven hostility and preserve civil discourse.
-feature: /assets/images/how-not-to-be-a-jerk-online/2fe635c8-8f8f-4e9f-932f-ab4fe92b6eff_1024x768.jpeg
+feature: /assets/images/how-not-to-be-a-jerk-online/feature.jpg
 feature_y: 50.0%
+image_type: "photo"
+image_status: "verified"
+image_creator: "sannc"
+image_creator_url: "https://pixabay.com/users/sannc-16404882/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/sparrows-birds-animal-passerine-5144897/"
+image_license: "Pixabay Content License"
+image_license_url: "https://pixabay.com/service/license-summary/"
 ---
 # How Not to Be a Jerk Online
 

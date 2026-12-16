@@ -1,12 +1,20 @@
 ---
 title: On Heroes and Villains
 date: 2014-07-31
-image: /assets/images/on-heroes-and-villains/922864_10151667671914602_1694026713_n_1.jpg
-feature: /assets/images/on-heroes-and-villains/922864_10151667671914602_1694026713_n_1.jpg
-image_alt: "A cartoon villain in a top hat twirling his moustache, on a red poster."
+image: /assets/images/on-heroes-and-villains/feature.png
+feature: /assets/images/on-heroes-and-villains/feature.png
+image_alt: "A black silhouette of a bowler hat and curled moustache."
 excerpt: "When I was in Grade Ten, I performed in a one act play."
 tags: []
 entities: []
+image_type: "art"
+image_status: "verified"
+image_creator: "OpenClipart-Vectors"
+image_creator_url: "https://pixabay.com/users/OpenClipart-Vectors-30363/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/vectors/bowler-handlebar-hat-hats-and-such-1295700/"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # On Heroes and Villains
 
@@ -35,7 +43,5 @@ Now, there are many kinds of Heroes and many kinds of Villains, each with their 
 </ul>
 
 So, with a MWAH-HA-HA and an UP, UP, AND AWAY, I challenge you to spend more time making your heroes less than perfect and your villains more redeemable.
-
-<small>Photo by <a href="http://trampt.com/art-prints/70781/snidely-whiplash-screenprint-tim-jordan" target="_blank">Tim Jordan</a></small>
 
 ***NOTE: This post also appears at <a href="http://wcwritingtips.wordpress.com/2014/08/01/on-heroes-and-villains">WC Writing Tips</a>.***

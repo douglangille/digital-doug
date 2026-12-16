@@ -9,6 +9,9 @@ tags:
   - personal
   - prescriptive
 entities: []
+image_type: "own"
+image_status: "verified"
+image_creator: "Doug Langille"
 ---
 # Words to Kill
 

@@ -9,6 +9,14 @@ tags:
   - personal
   - prescriptive
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_creator: "Felix-Mittermeier"
+image_creator_url: "https://pixabay.com/users/Felix-Mittermeier-4397258/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/bokeh-blur-background-blurred-2595838/"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Focus Your Muse with Music
 

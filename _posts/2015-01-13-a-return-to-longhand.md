@@ -8,6 +8,14 @@ excerpt: "I spend a lot of time reflecting on my process: what works, what doesn
 tags:
   - personal
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_creator: "Andrys"
+image_creator_url: "https://pixabay.com/users/Andrys-439428/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/stack-of-letters-letter-handwriting-447579/"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # A Return to Longhand?
 

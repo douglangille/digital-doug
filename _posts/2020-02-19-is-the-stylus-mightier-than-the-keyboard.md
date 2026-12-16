@@ -1,10 +1,11 @@
 ---
 title: Is the Stylus Mightier than the Keyboard?
 date: 2020-02-19 08:00:00 -0400
-image: /assets/images/is-the-stylus-mightier-than-the-keyboard/dfff8d4a-ed69-419b-8914-e8e98c2db7ca_1200x745.jpeg
+image: /assets/images/is-the-stylus-mightier-than-the-keyboard/feature.png
+image_alt: "A yellow pencil on a white background."
 header:
-  teaser: /assets/images/is-the-stylus-mightier-than-the-keyboard/dfff8d4a-ed69-419b-8914-e8e98c2db7ca_1200x745.jpeg
-  overlay_image: /assets/images/is-the-stylus-mightier-than-the-keyboard/dfff8d4a-ed69-419b-8914-e8e98c2db7ca_1200x745.jpeg
+  teaser: /assets/images/is-the-stylus-mightier-than-the-keyboard/feature.png
+  overlay_image: /assets/images/is-the-stylus-mightier-than-the-keyboard/feature.png
 categories:
   - 
 tags:
@@ -12,7 +13,15 @@ tags:
   - foundational
 entities: []
 meta: The author argues that heavy, heat‑producing laptops hinder sustained work, so lightweight touch‑and‑stylus devices are a more efficient personal computing solution.
-feature: /assets/images/is-the-stylus-mightier-than-the-keyboard/dfff8d4a-ed69-419b-8914-e8e98c2db7ca_1200x745.jpeg
+feature: /assets/images/is-the-stylus-mightier-than-the-keyboard/feature.png
+image_type: "art"
+image_status: "verified"
+image_creator: "Clker-Free-Vector-Images"
+image_creator_url: "https://pixabay.com/users/Clker-Free-Vector-Images-3736/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/vectors/pencil-writing-write-33824/"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Is the Stylus Mightier than the Keyboard?
 

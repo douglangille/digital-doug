@@ -8,6 +8,14 @@ excerpt: "I'm a little late getting this update out."
 tags:
   - personal
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_creator: "kahawkinson"
+image_creator_url: "https://pixabay.com/users/kahawkinson-2264799/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/bags-paper-shopping-grocery-3336684/"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # February — A Mixed Bag of Booyah
 

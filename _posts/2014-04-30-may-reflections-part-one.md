@@ -8,6 +8,9 @@ excerpt: "I attended the annual PD Summit in downtown Halifax this week with a s
 tags:
   - personal
 entities: []
+image_type: "own"
+image_status: "verified"
+image_creator: "Doug Langille"
 ---
 # May Reflections — Part One
 

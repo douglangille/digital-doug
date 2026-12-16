@@ -1,10 +1,11 @@
 ---
 title: Plan the Planny Plan in Planner
 date: 2019-12-04 08:00:00 -0400
-image: /assets/images/plan-the-planny-plan-in-planner/688c4853-b251-4496-8ddc-028d8bf71652_1200x803.jpeg
+image: /assets/images/plan-the-planny-plan-in-planner/feature.jpg
+image_alt: "A pile of colourful toy building bricks."
 header:
-  teaser: /assets/images/plan-the-planny-plan-in-planner/688c4853-b251-4496-8ddc-028d8bf71652_1200x803.jpeg
-  overlay_image: /assets/images/plan-the-planny-plan-in-planner/688c4853-b251-4496-8ddc-028d8bf71652_1200x803.jpeg
+  teaser: /assets/images/plan-the-planny-plan-in-planner/feature.jpg
+  overlay_image: /assets/images/plan-the-planny-plan-in-planner/feature.jpg
 categories:
   - 
 tags:
@@ -12,7 +13,15 @@ tags:
   - prescriptive
 entities: []
 meta: The essay argues that Microsoft Project is overly complex for most users, requiring extensive knowledge, while simpler tools like To‑Do better fit everyday task management.
-feature: /assets/images/plan-the-planny-plan-in-planner/688c4853-b251-4496-8ddc-028d8bf71652_1200x803.jpeg
+feature: /assets/images/plan-the-planny-plan-in-planner/feature.jpg
+image_type: "photo"
+image_status: "verified"
+image_creator: "Semevent"
+image_creator_url: "https://pixabay.com/users/Semevent-4278751/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/lego-blocks-duplo-lego-2458575/"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Plan the Planny Plan in Planner
 

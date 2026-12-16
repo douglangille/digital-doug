@@ -1,13 +1,21 @@
 ---
 title: How Important is Plot Anyway?
 date: 2014-03-17
-image: /assets/images/how-important-is-plot-anyway/Freytags_pyramid.svg_.jpg
-feature: /assets/images/how-important-is-plot-anyway/Freytags_pyramid.svg_.jpg
-image_alt: "A plot diagram showing exposition, rising action, climax, falling action and denouement."
+image: /assets/images/how-important-is-plot-anyway/feature.png
+feature: /assets/images/how-important-is-plot-anyway/feature.png
+image_alt: "A hand-drawn pyramid of plot stages from introduction through climax to the ending."
 excerpt: "A plot is the event or events that are used to insure that you get your story and characters from point A to point Z."
 tags:
   - foundational
 entities: []
+image_type: "art"
+image_status: "verified"
+image_title: "Freytag Pyramid"
+image_creator: "Kubrapika"
+image_source: "Wikimedia Commons"
+image_source_url: "https://commons.wikimedia.org/wiki/File:Freytag_Pyramid.png"
+image_license: "CC BY-SA 4.0"
+image_license_url: "https://creativecommons.org/licenses/by-sa/4.0"
 ---
 # How Important is Plot Anyway?
 

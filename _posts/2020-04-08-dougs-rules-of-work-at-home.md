@@ -1,10 +1,11 @@
 ---
 title: Doug’s Rules of Work (At Home)
 date: 2020-04-08 08:00:00 -0400
-image: /assets/images/dougs-rules-of-work-at-home/7115f2e6-4387-4800-a334-94f72bf6cf86_803x499.jpeg
+image: /assets/images/dougs-rules-of-work-at-home/feature.jpg
+image_alt: "A man with his face buried in his hand."
 header:
-  teaser: /assets/images/dougs-rules-of-work-at-home/7115f2e6-4387-4800-a334-94f72bf6cf86_803x499.jpeg
-  overlay_image: /assets/images/dougs-rules-of-work-at-home/7115f2e6-4387-4800-a334-94f72bf6cf86_803x499.jpeg
+  teaser: /assets/images/dougs-rules-of-work-at-home/feature.jpg
+  overlay_image: /assets/images/dougs-rules-of-work-at-home/feature.jpg
 categories:
   - 
 tags:
@@ -13,7 +14,15 @@ tags:
 entities:
   - Stephen Covey
 meta: Doug argues employees must maintain professional habits at home by designating a work space, dressing appropriately, and honoring commitments.
-feature: /assets/images/dougs-rules-of-work-at-home/7115f2e6-4387-4800-a334-94f72bf6cf86_803x499.jpeg
+feature: /assets/images/dougs-rules-of-work-at-home/feature.jpg
+image_type: "photo"
+image_status: "verified"
+image_creator: "StockSnap"
+image_creator_url: "https://pixabay.com/users/StockSnap-894430/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/guy-man-people-dark-shadow-hands-2617866/"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Doug’s Rules of Work (At Home)
 

@@ -9,6 +9,14 @@ tags:
   - personal
   - diagnostic
 entities: []
+image_type: "art"
+image_status: "verified"
+image_creator: "geralt"
+image_creator_url: "https://pixabay.com/users/geralt-9301/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/illustrations/burnout-depression-depressed-lonely-90345/"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Social Media Overload
 

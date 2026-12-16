@@ -1,12 +1,20 @@
 ---
 title: (Not So) Definitive Guide to Romance Novels
 date: 2014-01-31
-image: /assets/images/not-so-definitive-guide-to-romance-novels/tumblr_inline_n063y7BEVe1srt9b2.jpg
-feature: /assets/images/not-so-definitive-guide-to-romance-novels/tumblr_inline_n063y7BEVe1srt9b2.jpg
-image_alt: "A white daisy resting on a closed red book."
+image: /assets/images/not-so-definitive-guide-to-romance-novels/feature.jpg
+feature: /assets/images/not-so-definitive-guide-to-romance-novels/feature.jpg
+image_alt: "A white daisy lying on an open book."
 excerpt: "So, when I opted to write this article on romance novels, my first thought was that I had to ask for help."
 tags: []
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_creator: "suju-foto"
+image_creator_url: "https://pixabay.com/users/suju-foto-165106/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/key-old-flower-nostalgic-vintage-5105878/"
+image_license: "Pixabay Content License"
+image_license_url: "https://pixabay.com/service/license-summary/"
 ---
 # (Not So) Definitive Guide to Romance Novels
 

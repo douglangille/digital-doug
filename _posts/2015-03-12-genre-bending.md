@@ -8,6 +8,14 @@ excerpt: "I don’t have a favourite genre. Not to read. Not to write."
 tags:
   - personal
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_creator: "PDPics"
+image_creator_url: "https://pixabay.com/users/PDPics-44804/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/letters-dices-cubes-game-390186/"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Genre Bending
 

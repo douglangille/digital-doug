@@ -1,10 +1,11 @@
 ---
 title: Your Inbox Is Thine Enemy
 date: 2019-12-18 08:00:00 -0400
-image: /assets/images/your-inbox-is-thine-enemy/f3a807cf-26c3-41e4-bb26-84752601d003_960x540.jpeg
+image: /assets/images/your-inbox-is-thine-enemy/feature.jpg
+image_alt: "A line of rural mailboxes beside a fence with hills behind."
 header:
-  teaser: /assets/images/your-inbox-is-thine-enemy/f3a807cf-26c3-41e4-bb26-84752601d003_960x540.jpeg
-  overlay_image: /assets/images/your-inbox-is-thine-enemy/f3a807cf-26c3-41e4-bb26-84752601d003_960x540.jpeg
+  teaser: /assets/images/your-inbox-is-thine-enemy/feature.jpg
+  overlay_image: /assets/images/your-inbox-is-thine-enemy/feature.jpg
 categories:
   - 
 tags:
@@ -12,7 +13,15 @@ tags:
   - diagnostic
 entities: []
 meta: Email has become a toxic institutional habit that erodes productivity and requires reshaping how organizations govern digital communication practices.
-feature: /assets/images/your-inbox-is-thine-enemy/f3a807cf-26c3-41e4-bb26-84752601d003_960x540.jpeg
+feature: /assets/images/your-inbox-is-thine-enemy/feature.jpg
+image_type: "photo"
+image_status: "verified"
+image_creator: "Brett Sayles"
+image_creator_url: "https://www.pexels.com/@brett-sayles"
+image_source: "Pexels"
+image_source_url: "https://www.pexels.com/photo/metal-mailboxes-in-countryside-6954293/"
+image_license: "Pexels License"
+image_license_url: "https://www.pexels.com/license/"
 ---
 # Your Inbox Is Thine Enemy
 

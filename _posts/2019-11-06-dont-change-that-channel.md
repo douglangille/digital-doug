@@ -1,10 +1,11 @@
 ---
 title: Don’t Change That Channel
 date: 2019-11-06 08:00:00 -0400
-image: /assets/images/dont-change-that-channel/6e6737b2-d946-4860-b282-7945fbec5f27_1920x1271.jpeg
+image: /assets/images/dont-change-that-channel/feature.jpg
+image_alt: "A heap of old mobile phones."
 header:
-  teaser: /assets/images/dont-change-that-channel/6e6737b2-d946-4860-b282-7945fbec5f27_1920x1271.jpeg
-  overlay_image: /assets/images/dont-change-that-channel/6e6737b2-d946-4860-b282-7945fbec5f27_1920x1271.jpeg
+  teaser: /assets/images/dont-change-that-channel/feature.jpg
+  overlay_image: /assets/images/dont-change-that-channel/feature.jpg
 categories:
   - 
 tags:
@@ -12,7 +13,15 @@ tags:
   - prescriptive
 entities: []
 meta: The essay argues that Microsoft Teams, while not revolutionary, is a reliable, slick solution for group communication and collaboration across devices.
-feature: /assets/images/dont-change-that-channel/6e6737b2-d946-4860-b282-7945fbec5f27_1920x1271.jpeg
+feature: /assets/images/dont-change-that-channel/feature.jpg
+image_type: "photo"
+image_status: "verified"
+image_creator: "Gylfi Gylfason"
+image_creator_url: "https://www.pexels.com/@just-icelandic"
+image_source: "Pexels"
+image_source_url: "https://www.pexels.com/photo/stack-of-obsolete-phones-16388464/"
+image_license: "Pexels License"
+image_license_url: "https://www.pexels.com/license/"
 ---
 # Don’t Change That Channel
 

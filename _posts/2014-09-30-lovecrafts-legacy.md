@@ -1,12 +1,20 @@
 ---
 title: Lovecraft&#8217;s Legacy
 date: 2014-09-30
-image: /assets/images/lovecrafts-legacy/necronomicon_2_nook_cover_finished_by_dogzillalives-d5ogcnb.jpg
-feature: /assets/images/lovecrafts-legacy/necronomicon_2_nook_cover_finished_by_dogzillalives-d5ogcnb.jpg
-image_alt: "A rubbery monster face on the cover of a leather-bound book."
+image: /assets/images/lovecrafts-legacy/feature.jpg
+feature: /assets/images/lovecrafts-legacy/feature.jpg
+image_alt: "An old black leather book on a wooden table."
 excerpt: "The impact of H.P. Lovecraft on modern genre fiction is astounding."
 tags: []
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_creator: "RDNE Stock project"
+image_creator_url: "https://www.pexels.com/@rdne"
+image_source: "Pexels"
+image_source_url: "https://www.pexels.com/photo/close-up-shot-of-a-spell-book-and-a-wand-7978237/"
+image_license: "Pexels License"
+image_license_url: "https://www.pexels.com/license/"
 ---
 # Lovecraft’s Legacy
 

@@ -8,6 +8,9 @@ excerpt: "I turned 42 and supposedly have the answer. I'm here to tell you that 
 tags:
   - personal
 entities: []
+image_type: "own"
+image_status: "verified"
+image_creator: "Doug Langille"
 ---
 # May Reflections — Part Three
 

@@ -1,14 +1,22 @@
 ---
 title: This Came Up in Workplace Conversation Today&#8230;
 date: 2009-05-28
-image: /assets/images/this-came-up-in-workplace-conversation-today/14543473745_0ef2091b46_b_hannibal-lecter.jpg
-feature: /assets/images/this-came-up-in-workplace-conversation-today/14543473745_0ef2091b46_b_hannibal-lecter.jpg
-image_alt: "A long wooden table in a rustic loft meeting room under a hanging lamp."
+image: /assets/images/this-came-up-in-workplace-conversation-today/feature.jpg
+feature: /assets/images/this-came-up-in-workplace-conversation-today/feature.jpg
+image_alt: "A long wooden table in a panelled room with tall windows."
 excerpt: "Read Marcus Aurelius. Of each particular thing ask: what is it in itself?"
 tags:
   - personal
   - foundational
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_creator: "Japanese girl  in europe"
+image_creator_url: "https://www.pexels.com/@japanese-girl-in-europe-1054693504"
+image_source: "Pexels"
+image_source_url: "https://www.pexels.com/photo/elegant-wooden-dining-room-with-scenic-view-29109694/"
+image_license: "Pexels License"
+image_license_url: "https://www.pexels.com/license/"
 ---
 # This Came Up in Workplace Conversation Today…
 
@@ -25,5 +33,3 @@ entities: []
 **Clarice Starling:** No. We just...
 
 **Hannibal Lecter:** No. We begin by coveting what we see every day. Don't you feel eyes moving over your body, Clarice? And don't your eyes seek out the things you want?
-
-<small>Photo by <a href="http://www.flickr.com/photos/25737645@N08/14543473745" target="_blank">Freddy Agurto Parra</a> </small>

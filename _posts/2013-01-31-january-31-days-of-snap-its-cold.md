@@ -8,6 +8,14 @@ excerpt: "That's a loss of 5 lbs and a net gain of 2\" resulting in a +1.25% in 
 tags:
   - personal
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_creator: "NickyPe"
+image_creator_url: "https://pixabay.com/users/NickyPe-10327513/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/winter-tree-frost-snow-cold-7624034/"
+image_license: "Pixabay Content License"
+image_license_url: "https://pixabay.com/service/license-summary/"
 ---
 # January — 31 Days Of Snap Its Cold
 

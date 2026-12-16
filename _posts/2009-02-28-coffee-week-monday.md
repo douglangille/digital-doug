@@ -8,6 +8,9 @@ excerpt: "Today was a Tim's morning."
 tags:
   - personal
 entities: []
+image_type: "own"
+image_status: "verified"
+image_creator: "Doug Langille"
 ---
 # Coffee Week — Monday
 

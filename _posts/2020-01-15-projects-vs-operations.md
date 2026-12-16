@@ -1,10 +1,11 @@
 ---
 title: Projects Vs Operations
 date: 2020-01-15 08:00:00 -0400
-image: /assets/images/projects-vs-operations/08efca77-7cb6-4a06-8e41-cef5d401f5ee_1280x1024.png
+image: /assets/images/projects-vs-operations/feature.jpg
+image_alt: "Columns of green code on a black screen."
 header:
-  teaser: /assets/images/projects-vs-operations/08efca77-7cb6-4a06-8e41-cef5d401f5ee_1280x1024.png
-  overlay_image: /assets/images/projects-vs-operations/08efca77-7cb6-4a06-8e41-cef5d401f5ee_1280x1024.png
+  teaser: /assets/images/projects-vs-operations/feature.jpg
+  overlay_image: /assets/images/projects-vs-operations/feature.jpg
 categories:
   - 
 excerpt: Knock knock, Neo
@@ -14,7 +15,15 @@ tags:
 entities:
   - Stephen Covey
 meta: The essay argues that employees must balance project work and operational tasks by using a productivity rubric to make work time worthwhile.
-feature: /assets/images/projects-vs-operations/08efca77-7cb6-4a06-8e41-cef5d401f5ee_1280x1024.png
+feature: /assets/images/projects-vs-operations/feature.jpg
+image_type: "art"
+image_status: "verified"
+image_creator: "51581"
+image_creator_url: "https://pixabay.com/users/51581-51581/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/illustrations/matrix-code-computer-pc-data-356024/"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Projects Vs Operations
 

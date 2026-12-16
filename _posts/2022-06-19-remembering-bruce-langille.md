@@ -1,13 +1,21 @@
 ---
 title: Remembering Bruce Langille
 date: 2022-06-19
-image: /assets/images/remembering-bruce-langille/race-ge6b21f045_1920.jpg
-feature: /assets/images/remembering-bruce-langille/race-ge6b21f045_1920.jpg
-image_alt: "Several stock cars racing close together on a track."
+image: /assets/images/remembering-bruce-langille/feature.jpg
+feature: /assets/images/remembering-bruce-langille/feature.jpg
+image_alt: "Stock cars bunched together on a race track."
 excerpt: "Today is Father's Day. Dad passed on Mother's Day."
 tags:
   - personal
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_creator: "Diego Martinez"
+image_creator_url: "https://www.pexels.com/@diego-martinez-1522505274"
+image_source: "Pexels"
+image_source_url: "https://www.pexels.com/photo/exciting-nascar-race-start-in-mexico-city-29321028/"
+image_license: "Pexels License"
+image_license_url: "https://www.pexels.com/license/"
 ---
 # Remembering Bruce Langille
 

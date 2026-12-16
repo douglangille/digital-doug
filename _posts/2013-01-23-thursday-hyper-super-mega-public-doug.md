@@ -8,6 +8,14 @@ excerpt: "I probably didn't need the pepperoni but, hell, I could have made wors
 tags:
   - personal
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_creator: "hudsoncrafted"
+image_creator_url: "https://pixabay.com/users/hudsoncrafted-5201554/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/planner-march-calendar-schedule-4884740/"
+image_license: "Pixabay Content License"
+image_license_url: "https://pixabay.com/service/license-summary/"
 ---
 # Thursday Hyper Super Mega Public Doug
 

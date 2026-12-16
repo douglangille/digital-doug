@@ -7,6 +7,11 @@ image_alt: "A painted illustration of two armoured knights talking in front of a
 excerpt: "Do you love historical adventure sagas that span the centuries?"
 tags: []
 entities: []
+image_type: "art"
+image_status: "inferred"
+image_title: "Illustration for The Boy's King Arthur (1917)"
+image_creator: "N. C. Wyeth"
+image_license: "Public domain"
 ---
 # Essential Jack Whyte
 
@@ -81,7 +86,5 @@ Sources and more information:
   <li><a href="http://templartrilogy.com/">http://templartrilogy.com</a></li>
   <li><a href="http://www.guardianstrilogy.ca/">http://www.guardianstrilogy.ca</a></li>
 </ul>
-
-<small>Photo by <a href="http://www.flickr.com/photos/99051133@N00/1929922013" target="_blank">freeparking ðŸ˜</a></small>
 
 ***NOTE: This post also appears in <a href="http://alongstoryshort.net/essential-jack-whyte/">Reader's Carnival</a>.***

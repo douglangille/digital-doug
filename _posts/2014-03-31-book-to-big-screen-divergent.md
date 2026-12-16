@@ -7,6 +7,10 @@ image_alt: "A silhouetted figure on a dark city skyline with five faction emblem
 excerpt: "I've always been a fan of dystopian fiction."
 tags: []
 entities: []
+image_type: "art"
+image_status: "inferred"
+image_title: "Divergent artwork"
+image_creator: "unknown artist"
 ---
 # Book to Big Screen: Divergent
 

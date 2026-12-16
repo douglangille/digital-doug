@@ -8,6 +8,14 @@ excerpt: "Here it is, late August 2014, and it's a busy time as always."
 tags:
   - personal
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_creator: "Edar"
+image_creator_url: "https://pixabay.com/users/Edar-609103/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/diary-ipad-write-blog-workplace-968592/"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # A Very Brief Update
 

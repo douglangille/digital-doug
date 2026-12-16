@@ -1,10 +1,11 @@
 ---
 title: Down the Infographic Rabbit Hole
 date: 2020-02-26 08:00:00 -0400
-image: /assets/images/down-the-infographic-rabbit-hole/f75491cc-08d5-488a-84de-fcd2bcf1a029_1920x1271.jpeg
+image: /assets/images/down-the-infographic-rabbit-hole/feature.jpg
+image_alt: "A wild rabbit sitting among small flowers."
 header:
-  teaser: /assets/images/down-the-infographic-rabbit-hole/f75491cc-08d5-488a-84de-fcd2bcf1a029_1920x1271.jpeg
-  overlay_image: /assets/images/down-the-infographic-rabbit-hole/f75491cc-08d5-488a-84de-fcd2bcf1a029_1920x1271.jpeg
+  teaser: /assets/images/down-the-infographic-rabbit-hole/feature.jpg
+  overlay_image: /assets/images/down-the-infographic-rabbit-hole/feature.jpg
 categories:
   - 
 tags:
@@ -12,7 +13,15 @@ tags:
   - prescriptive
 entities: []
 meta: The essay argues that deploying Microsoft Teams transforms institutional productivity but creates chaos unless clear guidance on tool selection is established.
-feature: /assets/images/down-the-infographic-rabbit-hole/f75491cc-08d5-488a-84de-fcd2bcf1a029_1920x1271.jpeg
+feature: /assets/images/down-the-infographic-rabbit-hole/feature.jpg
+image_type: "photo"
+image_status: "verified"
+image_creator: "Trek_Jason"
+image_creator_url: "https://pixabay.com/users/Trek_Jason-18696359/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/rabbit-ears-spring-grass-fur-wild-10309697/"
+image_license: "Pixabay Content License"
+image_license_url: "https://pixabay.com/service/license-summary/"
 ---
 # Down the Infographic Rabbit Hole
 

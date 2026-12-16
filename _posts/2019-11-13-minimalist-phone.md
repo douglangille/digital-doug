@@ -1,10 +1,11 @@
 ---
 title: Minimalist Phone
 date: 2019-11-13 08:00:00 -0400
-image: /assets/images/minimalist-phone/c4066259-604d-493b-9129-49bb294aa7e4_6016x4000.jpeg
+image: /assets/images/minimalist-phone/feature.jpg
+image_alt: "A hand holding a smartphone showing app icons."
 header:
-  teaser: /assets/images/minimalist-phone/c4066259-604d-493b-9129-49bb294aa7e4_6016x4000.jpeg
-  overlay_image: /assets/images/minimalist-phone/c4066259-604d-493b-9129-49bb294aa7e4_6016x4000.jpeg
+  teaser: /assets/images/minimalist-phone/feature.jpg
+  overlay_image: /assets/images/minimalist-phone/feature.jpg
 categories:
   - 
 excerpt: Rage against the Machine
@@ -14,7 +15,15 @@ tags:
 entities:
   - Cal Newport
 meta: The essay argues that adopting a minimalist phone habit, limiting app distractions, restores authentic focus and personal productivity.
-feature: /assets/images/minimalist-phone/c4066259-604d-493b-9129-49bb294aa7e4_6016x4000.jpeg
+feature: /assets/images/minimalist-phone/feature.jpg
+image_type: "photo"
+image_status: "verified"
+image_creator: "JESHOOTS-com"
+image_creator_url: "https://pixabay.com/users/JESHOOTS-com-264599/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/iphone-hand-screen-smartphone-apps-410311/"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Minimalist Phone
 

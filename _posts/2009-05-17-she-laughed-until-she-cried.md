@@ -8,6 +8,9 @@ excerpt: "So, I had an hour between coming home from work and taking Adam to gui
 tags:
   - personal
 entities: []
+image_type: "own"
+image_status: "verified"
+image_creator: "Doug Langille"
 ---
 # She Laughed Until She Cried…
 

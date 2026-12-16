@@ -1,14 +1,22 @@
 ---
 title: All About Using Images
 date: 2014-03-10
-image: /assets/images/all-about-using-images/beef_steak_by_past1978-d4ptw25.jpg
-feature: /assets/images/all-about-using-images/beef_steak_by_past1978-d4ptw25.jpg
-image_alt: "A grilled steak with roasted potatoes, tomato and a fried egg on a plate."
+image: /assets/images/all-about-using-images/feature.jpg
+feature: /assets/images/all-about-using-images/feature.jpg
+image_alt: "A plate of beef in sauce with roasted potatoes and vegetables."
 excerpt: "So, you've lovingly tapped out 'The End' at the bottom of your masterpiece."
 tags:
   - personal
   - prescriptive
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_creator: "Nicu Cobasnean"
+image_creator_url: "https://www.pexels.com/@nicu-cobasnean-860727842"
+image_source: "Pexels"
+image_source_url: "https://www.pexels.com/photo/gourmet-meal-with-meat-in-sauce-19606038/"
+image_license: "Pexels License"
+image_license_url: "https://www.pexels.com/license/"
 ---
 # All About Using Images
 
@@ -95,7 +103,5 @@ Here's some places where you can find some properly licensed art and photography
   <li>You can search all of Google:  
  <a href="https://www.google.com/imghp?tbm=isch&amp;tbs=sur:fc" target="_blank">https://www.google.com/imghp?tbm=isch&amp;tbs=sur:fc</a></li>
 </ul>
-
-<small>Photo by <a href="http://www.deviantart.com/art/Beef-Steak-285249677" target="_blank">PaSt1978</a></small>
 
 ***NOTE: This post also appears at <a href="http://wcwritingtips.tumblr.com/post/79367263619/all-about-using-images">WC Writing Tips</a>, <a href="http://writershelpingwriters.net/2014/05/fair-image-usage">Writers Helping Writers</a> &amp; <a href="http://e3chalifax.ca/all-about-using-images/">East Coast Creative</a>.***

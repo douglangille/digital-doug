@@ -8,6 +8,9 @@ excerpt: "We moved to Milford, Nova Scotia on March 2nd, 2020– two weeks befor
 tags:
   - personal
 entities: []
+image_type: "own"
+image_status: "verified"
+image_creator: "Doug Langille"
 ---
 # Our Funny Farm
 

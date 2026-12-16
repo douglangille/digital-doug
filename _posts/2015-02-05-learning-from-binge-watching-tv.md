@@ -9,6 +9,10 @@ tags:
   - personal
   - diagnostic
 entities: []
+image_type: "art"
+image_status: "inferred"
+image_title: "Grimm, season 2 promotional art"
+image_creator: "NBCUniversal"
 ---
 # Learning from Binge Watching TV
 
@@ -133,5 +137,3 @@ Oh yeah! That's what I'm talking about! Bedrock has some foul-times a-coming. Yo
 I think, that by doing this for my stories, I'll be able to weave in character development and subplots more subtly and up my game in authenticity. I'll probably be able to write past any 'blank-page-itis' that plagues me in the middle part of my tales.
 
 What do you think? Is this off-base? Do you have any tricks to share in story building?
-
-<small>Photo by <a href="http://seriable.com/grimm-season-2-new-poster/" target="_blank">Seriable</a></small>

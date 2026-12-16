@@ -13,6 +13,14 @@ tags:
 entities: []
 meta: The essay prescribes using a simple three‑column board and epic user stories in Microsoft Planner to improve project tracking and execution.
 feature: /assets/images/unproject-management-part-2/6e0757fc-9ac2-40b0-b859-175ad17c1140_768x512.jpeg
+image_type: "photo"
+image_status: "verified"
+image_creator: "Pixabay"
+image_creator_url: "https://www.pexels.com/@pixabay"
+image_source: "Pexels"
+image_source_url: "https://www.pexels.com/photo/multicolored-paper-clip-67581/"
+image_license: "Pexels License"
+image_license_url: "https://www.pexels.com/license/"
 ---
 # Unproject Management – Part 2
 

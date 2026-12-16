@@ -1,10 +1,11 @@
 ---
 title: How to Break Up with Adobe
 date: 2020-09-01 08:00:00 -0400
-image: /assets/images/how-to-break-up-with-adobe/ad6ce082-092c-48c1-a501-d50f79abe3fe_2048x1365.jpeg
+image: /assets/images/how-to-break-up-with-adobe/feature.jpg
+image_alt: "A tabby kitten peeking over a ledge."
 header:
-  teaser: /assets/images/how-to-break-up-with-adobe/ad6ce082-092c-48c1-a501-d50f79abe3fe_2048x1365.jpeg
-  overlay_image: /assets/images/how-to-break-up-with-adobe/ad6ce082-092c-48c1-a501-d50f79abe3fe_2048x1365.jpeg
+  teaser: /assets/images/how-to-break-up-with-adobe/feature.jpg
+  overlay_image: /assets/images/how-to-break-up-with-adobe/feature.jpg
 categories:
   - 
 tags:
@@ -12,7 +13,15 @@ tags:
   - diagnostic
 entities: []
 meta: Institutions should abandon Adobe’s monopolistic licensing by choosing alternative tools, reducing revenue reliance and protecting students from predatory practices.
-feature: /assets/images/how-to-break-up-with-adobe/ad6ce082-092c-48c1-a501-d50f79abe3fe_2048x1365.jpeg
+feature: /assets/images/how-to-break-up-with-adobe/feature.jpg
+image_type: "photo"
+image_status: "verified"
+image_creator: "Diana ✨"
+image_creator_url: "https://www.pexels.com/@didsss"
+image_source: "Pexels"
+image_source_url: "https://www.pexels.com/photo/curious-lurking-cat-16578407/"
+image_license: "Pexels License"
+image_license_url: "https://www.pexels.com/license/"
 ---
 # How to Break Up with Adobe
 

@@ -8,6 +8,9 @@ excerpt: "One of the reasons I love my wife is in daring to fly without any safe
 tags:
   - personal
 entities: []
+image_type: "own"
+image_status: "verified"
+image_creator: "Doug Langille"
 ---
 # One Of The Reasons I Love My Wife
 

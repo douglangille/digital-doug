@@ -9,6 +9,14 @@ tags:
   - institutional
   - diagnostic
 entities: []
+image_type: "art"
+image_status: "verified"
+image_creator: "ractapopulous"
+image_creator_url: "https://pixabay.com/users/ractapopulous-24766/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/illustrations/dinosaur-skeleton-background-2106811/"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Disrupting Disruption - Keystone Thoughts
 

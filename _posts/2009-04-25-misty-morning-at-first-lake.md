@@ -8,6 +8,9 @@ excerpt: "It was a nice fresh morning and I was up early as usual so I took Sheb
 tags:
   - personal
 entities: []
+image_type: "own"
+image_status: "verified"
+image_creator: "Doug Langille"
 ---
 # Misty Morning at First Lake
 

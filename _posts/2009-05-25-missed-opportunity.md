@@ -7,6 +7,9 @@ image_alt: "A black-and-white cat sprawled on its back on a patterned rug."
 excerpt: "Meeko would lobby to have Extreme Sleeping as an exhibition sport for the next Olympics, but she just can't seem to get motivated."
 tags: []
 entities: []
+image_type: "own"
+image_status: "verified"
+image_creator: "Doug Langille"
 ---
 # Missed Opportunity
 

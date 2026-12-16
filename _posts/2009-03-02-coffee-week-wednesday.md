@@ -8,6 +8,9 @@ excerpt: "To be honest, I'll ingest coffee in any form by the middle of the week
 tags:
   - personal
 entities: []
+image_type: "own"
+image_status: "verified"
+image_creator: "Doug Langille"
 ---
 # Coffee Week — Wednesday
 

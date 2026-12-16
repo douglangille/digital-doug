@@ -1,12 +1,20 @@
 ---
 title: Sea Shanties, Nautical Verse and Maritime Ballads
 date: 2015-04-30
-image: /assets/images/sea-shanties-nautical-verse-and-maritime-ballads/Halyards.jpg
-feature: /assets/images/sea-shanties-nautical-verse-and-maritime-ballads/Halyards.jpg
-image_alt: "A black-and-white photo of sailors hauling ropes on the deck of a sailing ship."
+image: /assets/images/sea-shanties-nautical-verse-and-maritime-ballads/feature.jpg
+feature: /assets/images/sea-shanties-nautical-verse-and-maritime-ballads/feature.jpg
+image_alt: "A black-and-white view of a sailor working in a ship's rigging."
 excerpt: "I live in Nova Scotia and have most of my life."
 tags: []
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_creator: "Jean-Paul Wettstein"
+image_creator_url: "https://www.pexels.com/@jean-paul-wettstein-677916508"
+image_source: "Pexels"
+image_source_url: "https://www.pexels.com/photo/sailing-ship-crew-member-navigating-ropes-36207220/"
+image_license: "Pexels License"
+image_license_url: "https://www.pexels.com/license/"
 ---
 # Sea Shanties, Nautical Verse and Maritime Ballads
 

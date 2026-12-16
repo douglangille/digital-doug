@@ -1,13 +1,21 @@
 ---
 title: 5 Things I Learned During the 3 Day Novel Contest
 date: 2014-09-18
-image: /assets/images/5-things-i-learned-during-the-3-day-novel-contest/skittles1.jpg
-feature: /assets/images/5-things-i-learned-during-the-3-day-novel-contest/skittles1.jpg
-image_alt: "A pile of candy under the words \"Keep calm and eat Skittles\"."
+image: /assets/images/5-things-i-learned-during-the-3-day-novel-contest/feature.jpg
+feature: /assets/images/5-things-i-learned-during-the-3-day-novel-contest/feature.jpg
+image_alt: "A bag and glasses of Skittles on a black background."
 excerpt: "My friend Anisa hinted, prodded, poked, goaded and shamed me into entering the 3 Day Novel Contest back on Labour Day weekend."
 tags:
   - personal
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_creator: "2092512"
+image_creator_url: "https://pixabay.com/users/2092512-2092512/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/skittles-lollies-sweets-candy-food-1220647/"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # 5 Things I Learned During the 3 Day Novel Contest
 

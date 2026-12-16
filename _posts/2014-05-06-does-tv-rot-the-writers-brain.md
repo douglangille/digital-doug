@@ -1,14 +1,22 @@
 ---
 title: "Does TV Rot the Writer's Brain?"
 date: 2014-05-06
-image: /assets/images/does-tv-rot-the-writers-brain/television_by_zero_.jpg
-feature: /assets/images/does-tv-rot-the-writers-brain/television_by_zero_.jpg
-image_alt: "An old television set on the floor of a bare concrete room."
+image: /assets/images/does-tv-rot-the-writers-brain/feature.jpg
+feature: /assets/images/does-tv-rot-the-writers-brain/feature.jpg
+image_alt: "An old television on the floor of a worn, empty room."
 excerpt: "We're often told that to be great writers, we must read voraciously."
 tags:
   - personal
   - diagnostic
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_creator: "Ahsen"
+image_creator_url: "https://www.pexels.com/@ahsenilist"
+image_source: "Pexels"
+image_source_url: "https://www.pexels.com/photo/an-old-television-on-a-dirty-floor-near-a-door-13279669/"
+image_license: "Pexels License"
+image_license_url: "https://www.pexels.com/license/"
 ---
 # Does TV Rot the Writer's Brain?
 
@@ -53,5 +61,3 @@ This really hits home to me given my mother-in-law's advancing vascular dementia
 Anyway, Mark Twain said to keep 'all things in moderation, including moderation'. TV too, I guess. Oh, and remember: if you're watching TV, you're not writing.
 
 Many, many thanks to Riss-Ryker, Shanna, Emmex, Lindsey, Delores, Julia, Rachel, Cameron, Matt, Craig, Tracey, Robert, Tim, Anisa, Karen, Carol, and Bookworm4more for <a href="http://www.writerscarnival.ca/watching-tv-film-hurt-help-writing/">the interesting discussion on this post</a>.
-
-<small>Photo by <a href="http://zero-.deviantart.com/art/television-40381937" target="_blank">zero-</a></small>

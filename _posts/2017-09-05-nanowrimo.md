@@ -1,14 +1,22 @@
 ---
 title: NaNoWriMo
 date: 2017-09-05
-image: /assets/images/nanowrimo/typewriter-1245894_1920.jpg
-feature: /assets/images/nanowrimo/typewriter-1245894_1920.jpg
+image: /assets/images/nanowrimo/feature.jpg
+feature: /assets/images/nanowrimo/feature.jpg
 image_alt: "Close-up of the type bars of an old typewriter."
 excerpt: "One piece of oft-spoken writing advice is to write every day."
 tags:
   - personal
   - prescriptive
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_creator: "Dariusz Maksimik"
+image_creator_url: "https://www.pexels.com/@dariusz-maksimik-121962777"
+image_source: "Pexels"
+image_source_url: "https://www.pexels.com/photo/close-up-shot-of-typebar-of-a-typewriter-9904469/"
+image_license: "Pexels License"
+image_license_url: "https://www.pexels.com/license/"
 ---
 # NaNoWriMo
 

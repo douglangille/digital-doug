@@ -1,10 +1,11 @@
 ---
 title: When to Use What with Office 365
 date: 2020-03-11 08:00:00 -0400
-image: /assets/images/when-to-use-what-with-office-365/0cdb123a-0adb-4612-a450-d79da12a2f72_1024x675.jpeg
+image: /assets/images/when-to-use-what-with-office-365/feature.jpg
+image_alt: "A kitten raising both paws."
 header:
-  teaser: /assets/images/when-to-use-what-with-office-365/0cdb123a-0adb-4612-a450-d79da12a2f72_1024x675.jpeg
-  overlay_image: /assets/images/when-to-use-what-with-office-365/0cdb123a-0adb-4612-a450-d79da12a2f72_1024x675.jpeg
+  teaser: /assets/images/when-to-use-what-with-office-365/feature.jpg
+  overlay_image: /assets/images/when-to-use-what-with-office-365/feature.jpg
 categories:
   - 
 tags:
@@ -12,7 +13,15 @@ tags:
   - prescriptive
 entities: []
 meta: The author advises personally using Office 365 PowerPoint to create infographics, emphasizing practicality over printing to preserve resources.
-feature: /assets/images/when-to-use-what-with-office-365/0cdb123a-0adb-4612-a450-d79da12a2f72_1024x675.jpeg
+feature: /assets/images/when-to-use-what-with-office-365/feature.jpg
+image_type: "photo"
+image_status: "verified"
+image_creator: "Brian Ramirez"
+image_creator_url: "https://www.pexels.com/@brianzosky"
+image_source: "Pexels"
+image_source_url: "https://www.pexels.com/photo/playful-calico-cat-with-raised-paws-indoors-34026607/"
+image_license: "Pexels License"
+image_license_url: "https://www.pexels.com/license/"
 ---
 # When to Use What with Office 365
 

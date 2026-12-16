@@ -8,6 +8,10 @@ excerpt: "I met Wilson in the summer of 1998."
 tags:
   - personal
 entities: []
+image_type: "art"
+image_status: "inferred"
+image_title: "Wilson K. Verge, a meme of Sam the Eagle from The Muppets"
+image_creator: "unknown maker"
 ---
 # Remembering Wilson Verge
 
