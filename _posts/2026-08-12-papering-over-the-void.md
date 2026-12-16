@@ -13,6 +13,8 @@ entities:
   - Mark Manson
 meta: Doug diagnoses his own compulsive phone-scrolling as a coping adaptation, not a discipline problem, using Mark Manson's traits/adaptations/behaviors framework.
 feature: /assets/images/papering-over-the-void/feature.png
+image_type: "ai"
+image_status: "inferred"
 ---
 # Papering Over the Void
 

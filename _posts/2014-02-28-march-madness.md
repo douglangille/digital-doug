@@ -7,11 +7,17 @@ image_alt: "A boiled lobster on ice beside a lemon, grapes and a red pepper."
 excerpt: "Three great days in March / Fourteen, Sixteen, Seventeen / Pi, John and Patrick"
 tags: []
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_creator: "ksbaeg"
+image_creator_url: "https://pixabay.com/users/ksbaeg-2419035/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/lobster-food-ide-1527602/"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # March Madness
 
 Three great days in March
  Fourteen, Sixteen, Seventeen  
  Pi, John and Patrick
-
-<small>Photo by <a href="http://www.flickr.com/photos/126377022@N07/14766263401">Internet Archive Book Images</a></small>

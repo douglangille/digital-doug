@@ -8,6 +8,14 @@ excerpt: "It seems like I'll never get to the 100 pound loss mark let alone any 
 tags:
   - personal
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_creator: "arielrobin"
+image_creator_url: "https://pixabay.com/users/arielrobin-2483349/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/measure-yardstick-tape-ruler-1509707/"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Gobsmacked
 
@@ -50,5 +58,3 @@ This month's challenge is related. I'll use the same sequence for crunches as I 
 So today, it's 10 burpees, 4 crunches, 10 burpees, 10 burpees. On Christmas morning, it'll be 10 burpees, 10 crunches, 10 burpees, 10 crunches, 10 burpees, 5 crunches. Then I'll eat an entire turkey.
 
 All other <a href="http://www.marksdailyapple.com/primal-blueprint-101">Primal Blueprint tenets</a> still apply.
-
-<small>Photo by <a href="http://www.flickr.com/photos/12920961@N02/3230227830" target="_blank">lissalou66</a> </small>

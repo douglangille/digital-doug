@@ -12,6 +12,8 @@ tags:
 entities: []
 meta: Doug argues that amid organizational upheaval and personal loss, the only real practice is doing good work, staying kind, and letting the gears keep turning.
 feature: /assets/images/be-a-useful-cog/feature.png
+image_type: "ai"
+image_status: "inferred"
 ---
 # Be a Useful Cog
 

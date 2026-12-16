@@ -8,6 +8,14 @@ excerpt: "I made a goulash for the family this evening and put some meat and veg
 tags:
   - personal
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_creator: "Ralf1403"
+image_creator_url: "https://pixabay.com/users/Ralf1403-21380246/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/calendar-meeting-planning-10045176/"
+image_license: "Pixabay Content License"
+image_license_url: "https://pixabay.com/service/license-summary/"
 ---
 # Wednesday Hyper Super Mega Public Doug
 

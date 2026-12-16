@@ -8,6 +8,14 @@ excerpt: "I made the salad while the eggs were boiling."
 tags:
   - personal
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_creator: "cocoparisienne"
+image_creator_url: "https://pixabay.com/users/cocoparisienne-127419/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/coffee-coffee-cup-cup-drink-beans-2714970/"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Monday Hyper Super Mega Public Doug
 

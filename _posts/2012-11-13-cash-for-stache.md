@@ -8,6 +8,14 @@ excerpt: "Cash for 'stache? Keeping it simple folks."
 tags:
   - personal
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_creator: "RyanMcGuire"
+image_creator_url: "https://pixabay.com/users/RyanMcGuire-123690/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/cigar-smoking-cigar-cigarette-362183/"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Cash For Stache
 

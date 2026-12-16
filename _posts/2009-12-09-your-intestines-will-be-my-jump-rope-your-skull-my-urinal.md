@@ -51,5 +51,3 @@ Ok. Fine.
 I asked, very politely, to whom I would register my complaint concerning Bell Mobility's customer service. The clerk said I would have to call...
 
 ... #321
-
-<small>Photo by <a href="http://www.flickr.com/photos/8070429@N06/4916784656" target="_blank">ollesvensson</a> </small>

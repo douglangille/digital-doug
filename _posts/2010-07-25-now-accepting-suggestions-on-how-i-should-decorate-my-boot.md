@@ -8,6 +8,14 @@ excerpt: "So, I slipped on the metal threshold of my front door while taking the
 tags:
   - personal
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_creator: "kalhh"
+image_creator_url: "https://pixabay.com/users/kalhh-86169/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/boots-leather-boot-leg-shoes-old-2622091/"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Now Accepting Suggestions On How I Should Decorate My Boot
 

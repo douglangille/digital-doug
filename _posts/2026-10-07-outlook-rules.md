@@ -14,6 +14,9 @@ entities:
   - Scott Hanselman
 meta: Doug sorts email with seven Outlook rules based on sender type, not content, so his inbox holds only people trying to reach him directly.
 feature: /assets/images/outlook-rules/feature.png
+image_type: "ai"
+image_status: "verified"
+image_source: "OpenAI"
 ---
 
 # Outlook Rules

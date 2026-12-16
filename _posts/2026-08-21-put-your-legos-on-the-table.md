@@ -13,6 +13,8 @@ entities:
   - Arved Sandstrom
 meta: Doug builds an internal Power App prototype in a week using Claude as a collaborator, landing on generalist-career value and an abundance mindset toward AI.
 feature: /assets/images/put-your-legos-on-the-table/feature.png
+image_type: "ai"
+image_status: "inferred"
 ---
 # Put Your Legos on the Table
 

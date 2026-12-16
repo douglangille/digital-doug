@@ -8,6 +8,14 @@ excerpt: "I'm not a religious man; spiritual, yes, but religious, no."
 tags:
   - personal
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_creator: "Myriams-Fotos"
+image_creator_url: "https://pixabay.com/users/Myriams-Fotos-1627417/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/advent-2-advent-advent-season-1883820/"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Christmas Eve
 

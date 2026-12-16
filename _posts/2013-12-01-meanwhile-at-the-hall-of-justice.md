@@ -8,6 +8,14 @@ excerpt: "So, it's been two months since my last post."
 tags:
   - personal
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_creator: "djedj"
+image_creator_url: "https://pixabay.com/users/djedj-59194/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/building-architecture-modern-3339646/"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Meanwhile, at the Hall of Justice
 
@@ -30,5 +38,3 @@ On the home front, Meghan is expecting her second, making me a grandfather again
 My bride got herself medically hypnotized to aid in her struggle to quit smoking. I was extremely skeptical, but so far so good. The process is quite intriguing given that it is, at its core, advanced and purposeful meditation. Of course, the doctor neglected to advise that you can't hypnotize away the physical effects of nicotine withdrawal. Bastard. Those first three days were, um, interesting. She suffered but just doesn't smoke any more. That's that, I guess.
 
 Let's have a happy and safe holidays everyone. Keep your stick on the ice.
-
-<small>Photo by <a href="http://www.flickr.com/photos/41322510@N00/8119953873" target="_blank">eilonwy77</a> </small>

@@ -10,6 +10,8 @@ tags:
 entities: []
 meta: The essay argues that Canadian AI-sovereignty anxiety conflates fear of the technology with fear of American jurisdiction, and that corporate structure, not server location, is what actually determines sovereignty.
 feature: /assets/images/elbows-up-and-ai/feature.png
+image_type: "ai"
+image_status: "inferred"
 ---
 # Elbows Up and AI
 

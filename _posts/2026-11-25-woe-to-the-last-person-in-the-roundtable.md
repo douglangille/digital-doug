@@ -10,6 +10,8 @@ tags:
   - prescriptive
 entities: []
 meta: "Meeting versus email is a heuristic, not a vibe: choose the medium for the outcome you want, then shape the meeting to match."
+image_type: "ai"
+image_status: "inferred"
 ---
 # Woe to the Last Person in the Roundtable
 

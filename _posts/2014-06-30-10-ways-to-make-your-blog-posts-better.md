@@ -9,6 +9,14 @@ tags:
   - personal
   - prescriptive
 entities: []
+image_type: "art"
+image_status: "verified"
+image_creator: "geralt"
+image_creator_url: "https://pixabay.com/users/geralt-9301/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/illustrations/blog-to-blog-write-communication-327073/"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # 10 Ways to Make Your Blog Posts Better
 

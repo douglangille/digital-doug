@@ -10,6 +10,8 @@ tags:
 entities: []
 meta: Office formats aren't broken. You're drafting in the wrong layer. Here's what changes once you stop asking a printer to also be your desk.
 feature: /assets/images/dr-strangebot/feature.png
+image_type: "ai"
+image_status: "inferred"
 ---
 # Dr. Strangebot
 

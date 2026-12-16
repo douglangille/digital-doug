@@ -10,6 +10,9 @@ tags:
   - diagnostic
 entities: []
 meta: Sorting your task list doesn't get things done. Someone who can notice you failed does, and the things that matter most usually have nobody watching.
+image_type: "ai"
+image_status: "verified"
+image_source: "OpenAI"
 ---
 # Quadrant Two Is a Heaping Pile of Guilt
 

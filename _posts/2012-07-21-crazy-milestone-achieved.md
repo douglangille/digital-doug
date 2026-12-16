@@ -8,6 +8,14 @@ excerpt: "It's official. I've lost 50 pounds since April 1st, 75 pounds in total
 tags:
   - personal
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_creator: "vloveland"
+image_creator_url: "https://pixabay.com/users/vloveland-4834409/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/graduation-scroll-cap-university-2148715/"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Crazy milestone achieved.
 

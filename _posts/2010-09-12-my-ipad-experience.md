@@ -9,6 +9,14 @@ tags:
   - institutional
   - diagnostic
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_creator: "fancycrave1"
+image_creator_url: "https://pixabay.com/users/fancycrave1-1115284/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/hands-ipad-tablet-technology-820272/"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # My iPad Experience
 

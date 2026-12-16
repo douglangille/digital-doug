@@ -9,6 +9,14 @@ tags:
   - institutional
   - diagnostic
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_creator: "planet_fox"
+image_creator_url: "https://pixabay.com/users/planet_fox-4691618/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/ballot-box-democracy-politics-poll-4933481/"
+image_license: "Pixabay Content License"
+image_license_url: "https://pixabay.com/service/license-summary/"
 ---
 # Brain Dump on my Post-Election Thoughts (so I can move on with life)
 

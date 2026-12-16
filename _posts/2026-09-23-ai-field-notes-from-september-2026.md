@@ -13,6 +13,8 @@ entities:
   - Cal Newport
 meta: Testing a Canadian sovereign AI tool and Meta's new consumer agent, Doug finds the same open-source engine running underneath both, with very different dashboards.
 feature: /assets/images/ai-field-notes-from-september-2026/feature.png
+image_type: "ai"
+image_status: "inferred"
 ---
 
 # AI Field Notes from September 2026

@@ -8,6 +8,14 @@ excerpt: "That's down 67 pounds and 10 pant sizes since April."
 tags:
   - personal
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_creator: "congerdesign"
+image_creator_url: "https://pixabay.com/users/congerdesign-509903/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/sandpit-childrens-playground-sand-1345728/"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Time to Let Go and Play
 

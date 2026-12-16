@@ -15,6 +15,8 @@ linkedin_lure: |-
   Sometimes it isn't until there's pain that you know.
   No one wants to suffer.
   You get to choose your pain.
+image_type: "ai"
+image_status: "inferred"
 ---
 
 # The Skeleton's Grin

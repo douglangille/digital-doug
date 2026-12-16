@@ -8,6 +8,14 @@ excerpt: "Walked to work across the bridge today. Brrrr!"
 tags:
   - personal
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_creator: "Roy_Inove"
+image_creator_url: "https://pixabay.com/users/Roy_Inove-24540362/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/pen-jobs-notepad-red-date-6882385/"
+image_license: "Pixabay Content License"
+image_license_url: "https://pixabay.com/service/license-summary/"
 ---
 # Tuesday Hyper Super Mega Public Doug
 

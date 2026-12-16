@@ -14,6 +14,8 @@ tags:
 entities: []
 meta: The essay argues that algorithm-driven short-form content erodes deep reading, urging personal disengagement to restore authentic literary practice.
 feature: /assets/images/slaying-the-algorithm-dragon/aea9b245-a285-4add-892f-900d9d1b793e_1536x1024.png
+image_type: "ai"
+image_status: "inferred"
 ---
 # Slaying the Algorithm Dragon
 

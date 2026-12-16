@@ -12,6 +12,8 @@ tags:
 entities: []
 meta: A flat percentage cut lands on a fictional college IT department and reveals exactly which costs never make it onto a budget slide.
 feature: /assets/images/equity-through-uniformity/feature.png
+image_type: "ai"
+image_status: "inferred"
 ---
 # Equity Through Uniformity
 

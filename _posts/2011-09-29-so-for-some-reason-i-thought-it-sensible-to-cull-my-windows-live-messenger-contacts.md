@@ -8,6 +8,14 @@ excerpt: "I got mired up in the Windows Live platform import/export goofiness an
 tags:
   - personal
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_creator: "Tumisu"
+image_creator_url: "https://pixabay.com/users/Tumisu-148124/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/contact-us-contact-call-us-phone-4193523/"
+image_license: "Pixabay Content License"
+image_license_url: "https://pixabay.com/service/license-summary/"
 ---
 # So, for some reason, I thought it sensible to cull my Windows Live Messenger contacts.
 

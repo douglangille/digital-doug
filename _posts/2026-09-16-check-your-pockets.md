@@ -13,6 +13,8 @@ entities: []
 meta: A broken egg in a pocket becomes a look at why a busy mind needs calibrated distraction to keep from losing the thread.
 feature: /assets/images/checking-your-pockets/feature.png
 feature_y: 50.0%
+image_type: "ai"
+image_status: "inferred"
 ---
 # Check Your Pockets
 

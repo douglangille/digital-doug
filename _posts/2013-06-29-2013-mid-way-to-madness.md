@@ -8,6 +8,14 @@ excerpt: "Happy Canada Day! May bacon and coffee keep and protect you in these t
 tags:
   - personal
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_creator: "Design_Miss_C"
+image_creator_url: "https://pixabay.com/users/Design_Miss_C-3811984/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/fall-leaf-maple-canada-maple-leaves-2809845/"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # 2013 Mid-way to Madness
 

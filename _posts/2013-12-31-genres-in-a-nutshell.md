@@ -8,6 +8,14 @@ excerpt: "Walk in to any bookstore or library and we are confronted by the 'Genr
 tags:
   - foundational
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_creator: "StockSnap"
+image_creator_url: "https://pixabay.com/users/StockSnap-894430/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/book-pages-sheet-novel-letters-2574236/"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Genres in a Nutshell
 

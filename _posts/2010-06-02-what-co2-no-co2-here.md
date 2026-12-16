@@ -9,6 +9,14 @@ tags:
   - institutional
   - diagnostic
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_creator: "marcinjozwiak"
+image_creator_url: "https://pixabay.com/users/marcinjozwiak-12652484/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/pollution-environment-drone-aerial-4796858/"
+image_license: "Pixabay Content License"
+image_license_url: "https://pixabay.com/service/license-summary/"
 ---
 # What CO2? No CO2 here!
 

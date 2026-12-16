@@ -13,6 +13,8 @@ header:
   teaser: /assets/images/make-it-so-make-it-stop/feature.png
   overlay_image: /assets/images/make-it-so-make-it-stop/feature.png
 feature: /assets/images/make-it-so-make-it-stop/feature.png
+image_type: "ai"
+image_status: "inferred"
 ---
 # Make It So. Make It Stop.
 

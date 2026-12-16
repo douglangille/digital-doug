@@ -8,6 +8,14 @@ excerpt: "The clock is running. Make the most of today."
 tags:
   - personal
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_creator: "JESHOOTS-com"
+image_creator_url: "https://pixabay.com/users/JESHOOTS-com-264599/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/time-alarm-clock-clock-watch-hours-2980690/"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # The Clock Is Running
 

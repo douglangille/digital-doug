@@ -14,6 +14,8 @@ tags:
 entities: []
 meta: The essay argues that authentic digital craftsmanship emerges when individuals deliberately integrate AI collaboration into personal work practices.
 feature: /assets/images/digital-craftsmanship/dbbe7209-3169-4abc-b119-7b627223cde1_1536x1024.png
+image_type: "ai"
+image_status: "inferred"
 ---
 # Digital Craftsmanship
 

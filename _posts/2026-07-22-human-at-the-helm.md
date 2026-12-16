@@ -12,6 +12,8 @@ entities:
   - Bill Oliver
 meta: A legislator reads a raw ChatGPT preamble into the record; a private HITL failure teaches the same lesson about staying at the helm.
 feature: /assets/images/human-at-the-helm/feature.png
+image_type: "ai"
+image_status: "inferred"
 ---
 # Human at the Helm
 

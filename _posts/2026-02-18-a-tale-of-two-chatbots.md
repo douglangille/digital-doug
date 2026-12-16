@@ -12,6 +12,8 @@ tags:
 entities: []
 meta: Using separate chatbot configurations prevents context contamination, enhancing productivity and collaboration across personal and institutional tasks.
 feature: /assets/images/a-tale-of-two-chatbots/80421e81-eeb7-4e7e-9656-0d7aa9eae465.png
+image_type: "ai"
+image_status: "inferred"
 ---
 # A Tale of Two Chatbots
 

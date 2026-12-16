@@ -15,6 +15,8 @@ entities:
   - Liam Cain
 meta: Doug argues plain text and markdown outlast every app built on them, and walks through setting up Obsidian to prove it.
 feature: /assets/images/app-apocalypse-starter-kit/feature.png
+image_type: "ai"
+image_status: "inferred"
 ---
 
 # The App Apocalypse Starter Kit

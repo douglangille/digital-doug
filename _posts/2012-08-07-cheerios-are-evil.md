@@ -8,6 +8,14 @@ excerpt: "So my grandson was visiting with us on the weekend."
 tags:
   - personal
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_creator: "Pexels"
+image_creator_url: "https://pixabay.com/users/Pexels-2286921/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/oatmeal-cereals-strawberries-1839515/"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Cheerios Are Evil
 
@@ -30,5 +38,3 @@ Within a couple of meals of eating primal proper, my healthy gut returned.
 It was a good reminder.
 
 As a side note, my blood work came back with some great news. My blood sugar (diabetes runs in my family), triglycerides (so does heart disease), liver enzymes (these were high previously) and uric acid (had a bout of gout a few years ago) numbers are all back in the normal range. My thyroid (metabolism) is healthy. I still have some challenges with cholesterol (<a href="http://www.marksdailyapple.com/cholesterol" target="_blank">stopped taking the statin drugs</a>) and low bio-available testosterone, but the doctor encouraged me to continue to pursue a wellness approach before taking medication. The upside is that my primal fitness goals align well with <a href="http://www.marksdailyapple.com/how-to-increase-testosterone-naturally" target="_blank">addressing these concerns</a>. I just have to get on the right side this ankle sprain and I'm good to go.
-
-<small>Photo by <a href="http://www.flickr.com/photos/33459161@N06/5065176678" target="_blank">Live4Soccer(L4S)</a> </small>

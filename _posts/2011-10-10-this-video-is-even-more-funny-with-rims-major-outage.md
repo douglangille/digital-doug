@@ -8,6 +8,14 @@ excerpt: "My Blackberry is pretty much toast now."
 tags:
   - personal
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_creator: "rmartinr"
+image_creator_url: "https://pixabay.com/users/rmartinr-3755375/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/phone-iphone-mobile-green-8594571/"
+image_license: "Pixabay Content License"
+image_license_url: "https://pixabay.com/service/license-summary/"
 ---
 # This Video Is Even More Funny With Rim's Major Outage
 

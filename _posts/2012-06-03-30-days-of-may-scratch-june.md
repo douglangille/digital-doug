@@ -8,6 +8,14 @@ excerpt: "I'm a little disappointed with the results of my May challenge: mornin
 tags:
   - personal
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_creator: "DomPixabay"
+image_creator_url: "https://pixabay.com/users/DomPixabay-5302478/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/baked-breads-basket-bread-basket-2313462/"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # 30 Days of May *scratch* June…
 

@@ -8,6 +8,14 @@ excerpt: "I'm home sick today, cold sweats, eyes stinging, bones aching and head
 tags:
   - personal
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_creator: "westphotoandvideo"
+image_creator_url: "https://pixabay.com/users/westphotoandvideo-14504782/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/band-music-live-music-concert-4671748/"
+image_license: "Pixabay Content License"
+image_license_url: "https://pixabay.com/service/license-summary/"
 ---
 # Rocktober! Show me your horns!
 
@@ -51,5 +59,3 @@ Family:
 </ul>
 
 See ya all on the flipside!
-
-<small>Photo by <a href="http://www.flickr.com/photos/32907326@N00/9532690497" target="_blank">goatling</a> </small>

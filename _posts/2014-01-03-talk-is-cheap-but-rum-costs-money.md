@@ -8,6 +8,14 @@ excerpt: "Today is the last day of my vacation."
 tags:
   - personal
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_creator: "Alexas_Fotos"
+image_creator_url: "https://pixabay.com/users/Alexas_Fotos-686414/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/rum-alcohol-drink-glasses-beverage-3898745/"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Talk Is Cheap But Rum Costs Money
 

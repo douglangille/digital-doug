@@ -8,6 +8,14 @@ excerpt: "Another month down, another 10 pounds shed."
 tags:
   - personal
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_creator: "Momentmal"
+image_creator_url: "https://pixabay.com/users/Momentmal-5324081/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/libra-weight-scale-old-weigh-out-2640211/"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # A Personal Experiment for September
 

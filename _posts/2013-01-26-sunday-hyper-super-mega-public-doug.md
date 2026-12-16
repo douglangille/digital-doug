@@ -8,6 +8,14 @@ excerpt: "The red wine was a nice treat."
 tags:
   - personal
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_creator: "pasja1000"
+image_creator_url: "https://pixabay.com/users/pasja1000-6355831/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/couple-together-picnic-benches-4146007/"
+image_license: "Pixabay Content License"
+image_license_url: "https://pixabay.com/service/license-summary/"
 ---
 # Sunday Hyper Super Mega Public Doug
 

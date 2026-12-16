@@ -8,6 +8,14 @@ excerpt: "Hot food on a cold day FTW!"
 tags:
   - personal
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_creator: "422737"
+image_creator_url: "https://pixabay.com/users/422737-422737/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/friday-weekday-brand-outlook-819778/"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Friday Hyper Super Mega Public Doug
 

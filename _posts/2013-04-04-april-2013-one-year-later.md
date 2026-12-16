@@ -8,6 +8,14 @@ excerpt: "So this morning, I weigh 231 pounds."
 tags:
   - personal
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_creator: "Hans"
+image_creator_url: "https://pixabay.com/users/Hans-2/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/cave-cave-tour-neanderthals-58772/"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # April 2013 — One Year Later
 
@@ -42,5 +50,3 @@ I'm still working on my pull-ups. I have the bar mounted in the entrance to my l
 I've also registered for the 10k <a href="http://bluenosemarathon.com/">Bluenose Run</a> on Victoria Day weekend. If I can stop rolling my ankle, it should be a fun event.
 
 Oh, one more thing. I'm still doing my <a href="http://www.writersdigest.com/prompts">weekly writing</a> thing in preparation for my <a href="http://www.nanowrimo.org/">novel-crafting effort this coming November</a>. If you're interested in reading my short-fiction training efforts, <a href="http://blog.douglangille.ca/tagged/writing">you can find them here</a>.
-
-<small>Photo by <a href="http://www.flickr.com/photos/25028863@N00/2245362817" target="_blank">Lord Jim</a> </small>

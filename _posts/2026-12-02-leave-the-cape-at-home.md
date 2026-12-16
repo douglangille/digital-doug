@@ -10,6 +10,8 @@ tags:
   - prescriptive
 entities: []
 meta: "A good no is a renegotiation: find the real need, say yes to that, and let stakeholders choose the sequence."
+image_type: "ai"
+image_status: "inferred"
 ---
 # Leave the Cape at Home
 
