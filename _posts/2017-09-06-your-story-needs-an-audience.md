@@ -52,7 +52,7 @@ Diary and journal keepers who pour their soul into pages that no one will ever r
 
 Stories are how we learn and grow. How we share experiences.
 
-![](/assets/images/your-story-needs-an-audience/fire-2560427_1920.jpg)
+![A campfire throwing sparks into the dusk](/assets/images/your-story-needs-an-audience/fire-2560427_1920.jpg)
 
 When Gronk first went back to the cave to share his spoils of the hunt, he told the tale of chases, escapes, failures and victory. His tribesmen, enjoying the greasy meat glistened by firelight, were held rapt by his tale. And the next time they hunted, they were better skilled.
 

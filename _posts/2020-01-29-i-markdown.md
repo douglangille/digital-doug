@@ -27,37 +27,37 @@ image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 
 Back in high school, many moons ago, we had a single computer lab full of Commodore PCs. We’d boot them up with an MS-DOS 2.11 diskette then load up the word processor off another diskette.
 
-![](/assets/images/i-markdown/a3c32e5c-a923-478a-b35b-c0adb72cc43c_300x225.jpeg)
+![A beige desktop computer with a monitor and keyboard from the DOS era](/assets/images/i-markdown/a3c32e5c-a923-478a-b35b-c0adb72cc43c_300x225.jpeg)
 
 The one we used then was called pfs:FirstChoice and that was my first exposure to writing digitally. I always wrote first drafts in pen. This transcription process between drafts was a great place to do a first-pass edit with a forced separation between writing and editing.
 
-![](/assets/images/i-markdown/d6d4ed8a-48d3-407b-9f08-35917deaee88_640x400.png)
+![A blue DOS word processor screen with a letter in PFS First Choice](/assets/images/i-markdown/d6d4ed8a-48d3-407b-9f08-35917deaee88_640x400.png)
 
 I’d be remiss in not admitting that the Kobayashi Alternative was a great game that I also played on those PCs.
 
-![](/assets/images/i-markdown/bb78e232-4c8e-4ea1-95d7-97058ee2ef29_640x400.png)
+![A text adventure game on the bridge of the Enterprise](/assets/images/i-markdown/bb78e232-4c8e-4ea1-95d7-97058ee2ef29_640x400.png)
 
 In university, the first software I ever purchased for my Compaq Turbo XT was QuickBasic 4.5 and Spinnaker’s Better Working Eight-in-One. Horrible name, but a fantastically popular low-end office productivity suite. I’d re-do all my Modula-2 assignments in QB and write all my papers in 8n1.
 
-![](/assets/images/i-markdown/ccb4ab89-ec95-4ebf-a7aa-02023e928d68_642x302.png)
+![The blue QuickBASIC editor with a program open](/assets/images/i-markdown/ccb4ab89-ec95-4ebf-a7aa-02023e928d68_642x302.png)
 
-![](/assets/images/i-markdown/e02d9723-6a49-440d-b836-9cb6b2d06a6b_720x400.png)
+![A blue DOS word processor screen with an essay about Hemingway](/assets/images/i-markdown/e02d9723-6a49-440d-b836-9cb6b2d06a6b_720x400.png)
 
 Eventually, I moved to WordPerfect 5.1 and Lotus 123. And then on Windows 3.1, I switched to MS Works (because WP6 sucked hard).
 
-![](/assets/images/i-markdown/ce0e949b-eef9-4eac-a6eb-4efc6ac4882f_641x402.png)
+![A blue WordPerfect screen full of text about nostalgia for it](/assets/images/i-markdown/ce0e949b-eef9-4eac-a6eb-4efc6ac4882f_641x402.png)
 
-![](/assets/images/i-markdown/f6b80981-3274-4bd2-8b9f-acad5971339f_640x480.gif)
+![A newsletter called The Daily Blues laid out in WordPerfect for DOS](/assets/images/i-markdown/f6b80981-3274-4bd2-8b9f-acad5971339f_640x480.gif)
 
-![](/assets/images/i-markdown/8682b450-aeb3-4db1-beb9-dae77216f261_640x480.png)
+![Microsoft Works on Windows 3.1 with the Edit menu and Cue Cards help open](/assets/images/i-markdown/8682b450-aeb3-4db1-beb9-dae77216f261_640x480.png)
 
 There’s a big problem with all that history though. Aside from having crap on a stack of floppies that always seemed to attract cat fur and feathers (don’t ask), the real quandary was in keeping my documents converted to a format that I could open in newer software.
 
 **Eventually all roads led to Microsoft Office.**
 
-![](/assets/images/i-markdown/d65549a7-e6b5-4eb8-aafc-2ec124f33ba8_464x356.gif)
+![A man on stage in front of Windows logos, with the word YES](/assets/images/i-markdown/d65549a7-e6b5-4eb8-aafc-2ec124f33ba8_464x356.gif)
 
-![](/assets/images/i-markdown/27581c19-0369-4aec-9ea1-751689d94bcf_629x480.gif)
+![Clippy in a wizard hat conjuring the Office logo](/assets/images/i-markdown/27581c19-0369-4aec-9ea1-751689d94bcf_629x480.gif)
 
 And that’s one of the big reasons I talk about plain text as a preferred format for long-term storage.
 
@@ -136,7 +136,7 @@ I grabbed this text from [RikerIpsum](http://www.rikeripsum.com) because... reas
 
 **You’ll note a couple things:**
 
-![3499ed58-8fdf-41b3-a55f-9803e21d16c9](/assets/images/i-markdown/91b9cc26-9774-4def-a0b3-4a50d81bae14_481x824.png "3499ed58-8fdf-41b3-a55f-9803e21d16c9")
+![Rendered Markdown with headings, bold and italic text, bulleted and numbered lists, a divider and a block quote](/assets/images/i-markdown/91b9cc26-9774-4def-a0b3-4a50d81bae14_481x824.png "3499ed58-8fdf-41b3-a55f-9803e21d16c9")
 
 - The number of # marks determines the depth of the document structure.
 
@@ -157,7 +157,7 @@ I grabbed this text from [RikerIpsum](http://www.rikeripsum.com) because... reas
 
 There are more things you can do with Markdown for images, tables, footnotes and other fancy pants stuff. To be honest, I rarely use them. You can make Markdown more complicated if you like, but the KISS principle is best applied here.
 
-![3539a410-9ef6-4ee9-b6af-eea6628c2e99](/assets/images/i-markdown/f572d1de-2e2f-44c5-b447-4b69f250e10d_800x535.png "3539a410-9ef6-4ee9-b6af-eea6628c2e99")
+![Curious George sits on a stack of books, turning the pages of another](/assets/images/i-markdown/f572d1de-2e2f-44c5-b447-4b69f250e10d_800x535.png "3539a410-9ef6-4ee9-b6af-eea6628c2e99")
 
 **Next week…**
 

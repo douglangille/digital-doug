@@ -30,7 +30,7 @@ I’m generally quite terrible at getting stuff done. I have to work at it. *Con
 
 It’s about life getting in the way.
 
-![f2c386b8-16b5-4772-83f2-55e1de92c981](/assets/images/tasks-and-lists/0748f391-00fa-4797-a4d6-a63425f4aadc_960x640.png "f2c386b8-16b5-4772-83f2-55e1de92c981")
+![A man at a desk holds up a Hurricane Dorian forecast map with an extra loop drawn over the cone](/assets/images/tasks-and-lists/0748f391-00fa-4797-a4d6-a63425f4aadc_960x640.png "f2c386b8-16b5-4772-83f2-55e1de92c981")
 
 **\* Sharpie not included.**
 

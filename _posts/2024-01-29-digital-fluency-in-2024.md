@@ -32,7 +32,7 @@ Digital fluency has three main components: digital literacy, digital currency an
   - **digital hygiene**: protecting privacy, data and devices from cyber threats.
   - **digital balance**: managing screen time, online stress, and mental wellness.
 
-![](/assets/images/digital-fluency-in-2024/c1110cce-2ae8-452f-8965-6b4eee1a3df1_300x300.gif)
+![A Stream Deck controller with lit buttons and dials](/assets/images/digital-fluency-in-2024/c1110cce-2ae8-452f-8965-6b4eee1a3df1_300x300.gif)
 
 These three components of digital fluency are essential to thrive in the digital age. This can resonate for all learners, staff and faculty. As teachers and learners, we need to use technology to enhance outcomes. We need to keep up with trends and innovations in our fields. And we must maintain our social, mental and physical health in the face of constant stimuli.
 

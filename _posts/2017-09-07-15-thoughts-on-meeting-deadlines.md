@@ -46,7 +46,7 @@ I’ve been managing work and people for 20 years. These are things I’ve learn
 
 Then you can do the things one step at a time. If you’re competitive, crossing stuff off is quite satisfying.
 
-![](/assets/images/15-thoughts-on-meeting-deadlines/20170907_153441854_iOS.jpg)
+![Spirals of clock faces drifting through dark space](/assets/images/15-thoughts-on-meeting-deadlines/20170907_153441854_iOS.jpg)
 
 ***Personal story time!***My bride makes a ridiculous number of cat toys for a rescue. If she’s making a hundred catnip fish bones, she’ll break the task down: heads, spines, ribs, stuffing and assembly. And then she’ll do them in batches of five-to-seven for each phase of work. She plots out her daily production targets in her calendar. The checkmarks keep her rolling.
 

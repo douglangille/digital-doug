@@ -31,7 +31,7 @@ The real ones more than the digital kind.
 
 Here’s a tip to prevent them from curling as much when you take ‘em off the stack: peel sideways instead of up. Try it. Totally works. You’re welcome.
 
-![baf3d8a9-8af7-4612-b56e-dfa0446221a5](/assets/images/lets-get-sticky/76590e40-7529-4b3f-b661-78d06fe7122f_400x400.gif "baf3d8a9-8af7-4612-b56e-dfa0446221a5")
+![Animated folding instructions from an origami sticky note pad, showing a cat, piano, cup and hat](/assets/images/lets-get-sticky/76590e40-7529-4b3f-b661-78d06fe7122f_400x400.gif "baf3d8a9-8af7-4612-b56e-dfa0446221a5")
 
 I like the electronic stickies too– been using them since the old Blackberry days.
 
@@ -55,7 +55,7 @@ Oh, and like iOS Reminders, iOS Notes can also be wired to Office 365. Your note
 
 > “Hey Siri. Take a note. This is my computer. There are many like it but this one is mine. My computer is my best friend. It is my life. I must master it as I master my life. My computer, without me is useless. Without my computer, I am useless.”
 
-![06323937-1e73-4957-982e-0de8b4e251bb](/assets/images/lets-get-sticky/bb5f4d1c-7130-41fd-9be6-73b17ed4083f_576x1024.png "06323937-1e73-4957-982e-0de8b4e251bb")
+![The Sticky Notes screen in OneNote on an iPhone, with Doug's Rules of Work and other notes](/assets/images/lets-get-sticky/bb5f4d1c-7130-41fd-9be6-73b17ed4083f_576x1024.png "06323937-1e73-4957-982e-0de8b4e251bb")
 
 **Here’s the thing tho:**
 

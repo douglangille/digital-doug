@@ -66,7 +66,7 @@ You’ll know you’re knee-deep in workslop when:
 - You roll your eyes at the chatbot.
 - You quietly stop trusting a tool that promised to save you time.
 
-![](/assets/images/confidently-wrong/423904f1-3ad5-4595-b396-3caa350058d5_1536x1024.png)
+![Vintage-style illustration of people playing cards, with buzzwords chalked behind them](/assets/images/confidently-wrong/423904f1-3ad5-4595-b396-3caa350058d5_1536x1024.png)
 
 ---
 

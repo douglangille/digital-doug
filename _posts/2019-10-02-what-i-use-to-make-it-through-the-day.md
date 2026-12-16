@@ -30,7 +30,7 @@ image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 
 Welcome to Digital Doug. Glad you could make it. So what’s this about? Well, in this blog series, I’ll layout how I use digital tools to get work done. Since we’re a Microsoft Office 365 shop, I’ll spend time on each of the tools in the suite that I use. It’ll be more than just knobs-and-dials though– that’s a Google-able thing. What I’m aiming for is how to actually leverage these tools to remove friction from your work life.
 
-![022b73b2-a0bd-492f-840f-ed084e38af78](/assets/images/what-i-use-to-make-it-through-the-day/5ae58017-4728-47a4-9986-d6971b84c910_601x400.jpeg "022b73b2-a0bd-492f-840f-ed084e38af78")
+![Stones balanced like a seesaw on a rock beside the sea](/assets/images/what-i-use-to-make-it-through-the-day/5ae58017-4728-47a4-9986-d6971b84c910_601x400.jpeg "022b73b2-a0bd-492f-840f-ed084e38af78")
 
 In short, it’s about Getting Stuff Done.
 

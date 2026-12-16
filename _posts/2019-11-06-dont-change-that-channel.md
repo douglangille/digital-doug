@@ -37,7 +37,7 @@ As I mentioned last week, most of the tool is very familiar. You got all the bas
 
 To be honest, these things aren’t by themselves particularly innovative or even all that interesting. I mean, we have iMessage, FaceTime, Facebook Messenger, WhatsApp, Zoom, PolyCom and, yes, even Skype for Business.
 
-![](/assets/images/dont-change-that-channel/76aeffe6-802a-491b-b616-87e08beb4913_245x145.gif)
+![A masked man in black clings to a giant's back with an arm around his neck](/assets/images/dont-change-that-channel/76aeffe6-802a-491b-b616-87e08beb4913_245x145.gif)
 
 Well, I haven’t fought one person for so long. I’ve been specialized in groups, battling gangs for local charities, that kind of thing […] You use different moves when you’re fighting half a dozen people, than when you only have to be worried about one.
 
@@ -82,7 +82,7 @@ It’s actually quite a bit of infrastructure that’s provisioned when you make
 - Teams are discoverable in that you can search for a Team and request membership from the Owner.
 - There is no deeper level of granularity.
 
-![df4786b3-b3ec-4ac5-ac31-67c6c09a292e](/assets/images/dont-change-that-channel/c07fd889-51e4-4de4-bb6e-c943bb7cee05_960x510.png "df4786b3-b3ec-4ac5-ac31-67c6c09a292e")
+![A Microsoft Teams channel called Ask Me Anything, with a threaded conversation and a GIF reply](/assets/images/dont-change-that-channel/c07fd889-51e4-4de4-bb6e-c943bb7cee05_960x510.png "df4786b3-b3ec-4ac5-ac31-67c6c09a292e")
 
 **Here’s How Channels Work**
 
@@ -106,9 +106,9 @@ This is where the SharePoint-y bits start to show up. In every Channel, you’ll
 
 What’s cool about this is that you can collaborate on a document right within the Teams Channel.
 
-![](/assets/images/dont-change-that-channel/795b9912-74fa-4116-8b89-465df1ccc6a6_1024x544.png)
+![A SharePoint document library for the DI and Tech team site](/assets/images/dont-change-that-channel/795b9912-74fa-4116-8b89-465df1ccc6a6_1024x544.png)
 
-![](/assets/images/dont-change-that-channel/ec33fef0-6926-446a-a915-cc5f3999ad0c_1920x1020.png)
+![A shared OneNote notebook open to a page on change management](/assets/images/dont-change-that-channel/ec33fef0-6926-446a-a915-cc5f3999ad0c_1920x1020.png)
 
 **Remember**
 

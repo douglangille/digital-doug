@@ -28,7 +28,7 @@ What makes Goblin Tools so special, you ask? In short, it’s bringing the power
 
 The team behind Goblin Tools has done an amazing job of creating a suite of tiny applications that are not only incredibly useful, but also genuinely fun to use. Take their Magic ToDo tool, for example. I’ve tried just about every to-do list app under the sun. But Magic ToDo is something kinda special. When I’m overwhelmed and have to brain-dump my tasks to get them out of my head so I can think, this fits the bill.
 
-![](/assets/images/some-goblins-are-kinda-cute/34f2811c-ecdb-45b7-a971-12e376fb41fa_1024x994.png)
+![The Magic ToDo tool breaking world peace down into subtasks](/assets/images/some-goblins-are-kinda-cute/34f2811c-ecdb-45b7-a971-12e376fb41fa_1024x994.png)
 
 Rather than forcing me to meticulously organize my tasks, the AI-powered assistant actually helps me to articulate my thoughts and priorities. Crank them in using natural language and drill down as often as needed. The end result? I’m able to get a clear picture of what I need to accomplish, without the frustration of trying to fit my brain into a rigid system.
 

@@ -33,7 +33,7 @@ I doubled again and decided to use PowerPoint.
 
 I’m pretty satisfied with the result with the caveat that crafting this kind of thing is definitely not in my wheelhouse.
 
-![a8d0778d-3aeb-4d2b-bcfe-bc11d6b65ac6](/assets/images/when-to-use-what-with-office-365/d2156198-6f15-4052-8a0b-14ea41968a2c_580x313.jpeg "a8d0778d-3aeb-4d2b-bcfe-bc11d6b65ac6")
+![A kitten runs from two Domo monsters, with the text every time you print, God kills a kitten](/assets/images/when-to-use-what-with-office-365/d2156198-6f15-4052-8a0b-14ea41968a2c_580x313.jpeg "a8d0778d-3aeb-4d2b-bcfe-bc11d6b65ac6")
 
 Below is the result. Also in PDF. It’s sized for 11×17 so if you print it, you’ll have to adjust your print settings accordingly. [Download it here.](https://douglangille.ca/assets/images/W2UW_43491.pdf)
 

@@ -25,22 +25,22 @@ We enjoyed all four acts --- time well spent and worth every penny.
 	<li>Disturbed (<a href="http://www.disturbed1.com/">www.disturbed1.com</a>)</li>
 </ul>
 
-![](/assets/images/concert-at-the-halifax-forum/20090528-concert-01-art-of-dying.jpg)
+![Art of Dying on stage under red lights in front of a standing crowd](/assets/images/concert-at-the-halifax-forum/20090528-concert-01-art-of-dying.jpg)
 
-![](/assets/images/concert-at-the-halifax-forum/20090528-concert-02-crowd-lights.jpg)
+![The crowd holds up lights while Art of Dying plays](/assets/images/concert-at-the-halifax-forum/20090528-concert-02-crowd-lights.jpg)
 
-![](/assets/images/concert-at-the-halifax-forum/20090528-concert-03-stage-colorful.jpg)
+![The stage washed in orange light above a packed floor](/assets/images/concert-at-the-halifax-forum/20090528-concert-03-stage-colorful.jpg)
 
-![](/assets/images/concert-at-the-halifax-forum/20090528-concert-04-hands-up.jpg)
+![Fans raise their hands toward the band on stage](/assets/images/concert-at-the-halifax-forum/20090528-concert-04-hands-up.jpg)
 
-![](/assets/images/concert-at-the-halifax-forum/20090528-concert-05-headliner-spotlight.jpg)
+![A singer in a spotlight under blue and purple lights](/assets/images/concert-at-the-halifax-forum/20090528-concert-05-headliner-spotlight.jpg)
 
-![](/assets/images/concert-at-the-halifax-forum/20090528-concert-06-headliner-singer.jpg)
+![A singer silhouetted against bright blue stage lights](/assets/images/concert-at-the-halifax-forum/20090528-concert-06-headliner-singer.jpg)
 
-![](/assets/images/concert-at-the-halifax-forum/20090528-concert-07-stage-stairs.jpg)
+![The full stage with white light beams, a drum riser and walls of speakers](/assets/images/concert-at-the-halifax-forum/20090528-concert-07-stage-stairs.jpg)
 
-![](/assets/images/concert-at-the-halifax-forum/20090528-concert-08-guys.jpg)
+![Young men in their seats at the concert](/assets/images/concert-at-the-halifax-forum/20090528-concert-08-guys.jpg)
 
-![](/assets/images/concert-at-the-halifax-forum/20090528-concert-09-crowd-wide.jpg)
+![The arena crowd seen from behind a pillar](/assets/images/concert-at-the-halifax-forum/20090528-concert-09-crowd-wide.jpg)
 
-![](/assets/images/concert-at-the-halifax-forum/20090528-concert-10-pre-show.jpg)
+![Bright lights over the crowd and a curtained stage before the show](/assets/images/concert-at-the-halifax-forum/20090528-concert-10-pre-show.jpg)

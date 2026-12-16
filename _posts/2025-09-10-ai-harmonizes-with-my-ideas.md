@@ -86,7 +86,7 @@ Fence instructions from content with XML. This helps more than you think. I have
 
 Add an extra ending instruction: `Think hard about this` for deep dives, `Quick answer only` for brevity. This is a GPT-5 thing.
 
-![](/assets/images/ai-harmonizes-with-my-ideas/1d3c7538-0dce-42c1-bdc1-13d3b6bb0fb1_1536x1024.png)
+![A toggle switch between think hard and quick answer, set toward quick answer](/assets/images/ai-harmonizes-with-my-ideas/1d3c7538-0dce-42c1-bdc1-13d3b6bb0fb1_1536x1024.png)
 
 The only setting that matters.
 
@@ -149,7 +149,7 @@ Output:
 
 **Over-Polish.** Too many beta-reader rounds and the writing gets worse, not better. Trust your own judgement. Seriously. The phrase "turd-polishing" came from somewhere.
 
-![](/assets/images/ai-harmonizes-with-my-ideas/db8510ec-b3c3-4718-9b08-68f42d2524fa_1536x1024.png)
+![A cartoon figure running after shiny gold orbs](/assets/images/ai-harmonizes-with-my-ideas/db8510ec-b3c3-4718-9b08-68f42d2524fa_1536x1024.png)
 
 Me, every Monday morning.
 
@@ -205,7 +205,7 @@ So, for anyone who writes long-form, you know that writing is not nearly as roma
 
 By fractaling outward (think of it like expanding a [snowflake into a blizzard of detail](https://www.advancedfictionwriting.com/articles/snowflake-method/)), I get scaffolding that’s expansive but not overwhelming. Still my story, just better organized.
 
-![](/assets/images/ai-harmonizes-with-my-ideas/f140379a-a109-4d9b-8e8c-f9ccb47813f5_1536x1024.png)
+![A fractal snowflake made of branching lines](/assets/images/ai-harmonizes-with-my-ideas/f140379a-a109-4d9b-8e8c-f9ccb47813f5_1536x1024.png)
 
 One idea, infinite echoes.
 
@@ -243,7 +243,7 @@ Steps:
 
 I wrote a piece of flash fiction a decade ago called [Mitzy and the Butterfly](https://douglangille.ca/mitzy-and-the-butterfly/). I've always wanted to expand upon it but had no idea where to go. I did some assessment and rubric-generated brainstorming with it and found something that kinda-sorta worked. Then ran a prompt to brainstorm [Save the Cat beatsheets](https://en.wikipedia.org/wiki/Save_the_Cat%21). I totally hated it. Too Hollywood. This isn't the MCU. So I asked for alternatives. The model surfaced storytelling frameworks I’d never considered, and suddenly the draft came alive again. I'm really excited to revisit this piece. I now have a plan.
 
-![](/assets/images/ai-harmonizes-with-my-ideas/9c05b2ee-3ebb-45f9-9e44-fd836cb8b43b_1536x1024.png)
+![A phoenix rising from a burning stack of paper](/assets/images/ai-harmonizes-with-my-ideas/9c05b2ee-3ebb-45f9-9e44-fd836cb8b43b_1536x1024.png)
 
 Drafts never really die.
 
@@ -320,7 +320,7 @@ What’s changed most isn’t the tools. It’s me.
 
 **What still worries me:** **Equity of access.** The UN is already close to declaring internet access a human right. AI may be next. If premium versions stay locked behind fees, the gap widens. We’ve got a chance to democratize access instead of gatekeeping it. Let’s not blow it. If AI becomes a human right, how do we make sure everyone actually benefits?
 
-![](/assets/images/ai-harmonizes-with-my-ideas/2a93531d-054f-45f4-a0da-8f513506cb4e_1536x1024.png)
+![Illustration of a diverse group using phones and laptops under a web of connections](/assets/images/ai-harmonizes-with-my-ideas/2a93531d-054f-45f4-a0da-8f513506cb4e_1536x1024.png)
 
 Access isn’t optional.
 

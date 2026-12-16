@@ -20,7 +20,7 @@ After a busy summer all about everyone else but ourselves, we jumped at the invi
 
 One of our stops was to the Fundy shore in New Brunswick. Every time there is a television advertisement or brochure for that province, it's about the Hopewell Rocks. We'd never been there, so it was quite an exciting prospect.
 
-![](/assets/images/hopewell-rocks/20150906_150538453_iOS.jpg)
+![A tide warning sign showing opening hours and the time to return to the stairs](/assets/images/hopewell-rocks/20150906_150538453_iOS.jpg)
 
 Now, the Bay of Fundy is noted for its dramatic tides--- up to fifty feet in some spots. We arrived at the park in time for peak low tide. I looked at her face and saw pure excitement. We'd get the full effect.
 
@@ -28,7 +28,7 @@ After a winding walk under the cover of trees in the hot late morning sun, we ar
 
 It was nothing short of spectacular.
 
-![](/assets/images/hopewell-rocks/20150906_150827962_iOS-e1447561947910.jpg)
+![A couple posing on the ocean floor in front of the Hopewell Rocks](/assets/images/hopewell-rocks/20150906_150827962_iOS-e1447561947910.jpg)
 
 We walked among the tall rocks with trees growing atop high above us. We climbed in some sea caves and took some selfies. Then we walked across the muddy seabed to the ocean's edge, only nearly losing our footwear to the sandy muck.
 
@@ -40,7 +40,7 @@ Something caught my wife's eye and she crouched down at the edge of a pool.
 
 "What'd you find?"
 
-![](/assets/images/hopewell-rocks/20150906_152839020_iOS.jpg)
+![People walking on the ocean floor around the Hopewell Rocks at low tide](/assets/images/hopewell-rocks/20150906_152839020_iOS.jpg)
 
 "A hermit crab. I gotta grab my phone and take a pic."
 
@@ -54,7 +54,7 @@ She laughed. "Maybe they can hear us." I love her sense of humour. Perfectly ben
 
 We each whipped out our phones and took pictures of the dozens---no, hundreds---of crabs. Within each muddy tide pool, an entire tribe of hermits struggled to survive. To await the incoming tide. To be reunited with their crabby loved ones in a distant far off pool. How much time would it seem to them between tides? How long would families be separated?
 
-![](/assets/images/hopewell-rocks/20150906_152349711_iOS.jpg)
+![Two women posing on the beach among the tall rock formations](/assets/images/hopewell-rocks/20150906_152349711_iOS.jpg)
 
 It was staggering to think about.
 

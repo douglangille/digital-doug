@@ -29,7 +29,7 @@ image_license_url: "https://www.pexels.com/license/"
 
 The company has created a wonderful set of applications that are considered the gold standard in business and creative industries.
 
-![99c37383-852f-4418-ac37-b729be07e334](/assets/images/how-to-break-up-with-adobe/eadd4797-d010-46ae-8490-5d2a32e52966_500x500.gif "99c37383-852f-4418-ac37-b729be07e334")
+![A hand rolls the dice in an old Monopoly video game](/assets/images/how-to-break-up-with-adobe/eadd4797-d010-46ae-8490-5d2a32e52966_500x500.gif "99c37383-852f-4418-ac37-b729be07e334")
 
 So much so, that Photoshop is a verb-substitute for “image editing”.
 
@@ -58,7 +58,7 @@ Even though we’ll pay the bill and ensure that learners have access to the ver
 
 **Here are some products you can use instead of supporting Adobe:**
 
-![3b5ca261-6a8c-42f9-b0e5-b3728ac9027b](/assets/images/how-to-break-up-with-adobe/c4469b6c-0df7-41cc-a82b-f481cdb88110_400x901.jpeg "3b5ca261-6a8c-42f9-b0e5-b3728ac9027b")
+![Poster listing free and open source software by creative task, such as Blender for 3D, GIMP for photos, Audacity for audio and Inkscape for vector art](/assets/images/how-to-break-up-with-adobe/c4469b6c-0df7-41cc-a82b-f481cdb88110_400x901.jpeg "3b5ca261-6a8c-42f9-b0e5-b3728ac9027b")
 
 - For raster-image editing, alternatives to Photoshop:
 
