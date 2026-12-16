@@ -29,7 +29,7 @@ I’m the Office 365 guy. I don’t twist all the knobs, turn the dials and pull
 
 Some of the technology is truly game-changing in the productivity sense.
 
-![The Microsoft Office setup screen saying We're getting things ready](/assets/images/down-the-infographic-rabbit-hole/ce368b0d-5a2e-4c21-9ed8-ee2580980ede_394x236.gif "52a1da77-15e1-4ae2-8c8f-a4ffa2831950")
+![The Microsoft Office setup screen saying We're getting things ready](/assets/images/down-the-infographic-rabbit-hole/ce368b0d-5a2e-4c21-9ed8-ee2580980ede_394x236.gif)
 
 For example, we’ve launched Microsoft Teams for faculty and staff. We’re on the cusp of lighting it up for students. Teams is new to the organization. We haven’t used technology like this in this capacity before.
 
@@ -39,7 +39,7 @@ We’ve rolled out web-based collaboration as the default experience for everyon
 
 Mull on that for a moment. That’s huge.
 
-![A man holding a World's Best Boss mug says, that pretty much sums it up](/assets/images/down-the-infographic-rabbit-hole/6b81ca50-ae24-4396-a810-9b8677e77107_500x282.gif "72a926ec-4f6f-4ceb-b20a-801c5a7ab944")
+![A man holding a World's Best Boss mug says, that pretty much sums it up](/assets/images/down-the-infographic-rabbit-hole/6b81ca50-ae24-4396-a810-9b8677e77107_500x282.gif)
 
 **With new tools, comes the relative chaos of change.**
 
@@ -51,7 +51,7 @@ And that’s what this post is about. Not the infographic itself, but how to mak
 
 You’ll have to wait until next week for When-To-Use-What. 
 
-![A cat reads a book titled The Art of Military Strategy](/assets/images/down-the-infographic-rabbit-hole/0c260fc0-7c95-4e46-a86a-ed3c2d527bb6_500x281.gif "a54e2dac-aec4-4cd7-8082-44193b30e4d1")
+![A cat reads a book titled The Art of Military Strategy](/assets/images/down-the-infographic-rabbit-hole/0c260fc0-7c95-4e46-a86a-ed3c2d527bb6_500x281.gif)
 
 The web has a bevvy of applications that can help you make an infographic. And I looked at a bunch and got a feel for how they all work. Making an infographic requires planning, so start there. I don’t think whacking away at the tool will produce a suitable professional result. But hey, you do you.
 
@@ -71,7 +71,7 @@ Every once in a while, I fire up Publisher to make something and am always, alwa
 
 Oh, and it’s a Windows-only desktop application. I kinda want to uninstall it just to remove the temptation to try it again. It’s that bad.
 
-![44338Annotation 2020-02-26 122115](/assets/images/down-the-infographic-rabbit-hole/66c80c3b-0237-4f9b-8115-9eda0973ce47_1928x1048.png "44338Annotation 2020-02-26 122115")
+![The new document template screen in Microsoft Publisher](/assets/images/down-the-infographic-rabbit-hole/66c80c3b-0237-4f9b-8115-9eda0973ce47_1928x1048.png)
 
 **Because Stencils: Microsoft Visio**
 
@@ -79,7 +79,7 @@ The screenshot tells the tale. This is not an infographic tool. Now, I rarely us
 
 I won’t uninstall it because I need it from time to time. Also it’s a Windows-only desktop application. There’s a web viewer in Office 365, so maybe I don’t even need this installed either.
 
-![77985Annotation 2020-02-26 122210](/assets/images/down-the-infographic-rabbit-hole/5aa620ab-4fe1-4f15-a8d9-da05f3ba75b5_1928x1048.png "77985Annotation 2020-02-26 122210")
+![The new diagram template screen in Microsoft Visio](/assets/images/down-the-infographic-rabbit-hole/5aa620ab-4fe1-4f15-a8d9-da05f3ba75b5_1928x1048.png)
 
 **The Next Most Obvious Candidate: Microsoft Word**
 
@@ -89,13 +89,13 @@ To be honest, it’s a better desktop publishing software than Publisher in pret
 
 By default, you insert in the stream of text, but you can fix position these things on a page. But it’s not an open canvas like the web apps. You have to do a lot of bendy things to make this work to make an infographic easily. Verdict: nope.
 
-![97788Annotation 2020-02-26 122428](/assets/images/down-the-infographic-rabbit-hole/662294e1-81dc-4c30-93a8-882f88f3f8e1_1928x1048.png "97788Annotation 2020-02-26 122428")
+![A brochure template open in Microsoft Word](/assets/images/down-the-infographic-rabbit-hole/662294e1-81dc-4c30-93a8-882f88f3f8e1_1928x1048.png)
 
 **Because, Why Not: Microsoft Excel**
 
 Excel can be very visual and to my delight, it has pretty much all the objects as Word.
 
-![20601giphy](/assets/images/down-the-infographic-rabbit-hole/865ee0b6-3ecf-4bfb-a87e-9559c8453846_500x247.gif "20601giphy")
+![Two men on a talk show set, captioned just jokin around](/assets/images/down-the-infographic-rabbit-hole/865ee0b6-3ecf-4bfb-a87e-9559c8453846_500x247.gif)
 
 If I had a bucket load of numerical data to work with, then… maybe?
 
@@ -117,7 +117,7 @@ And here’s where things get weird.
 
 Huh. Who knew?
 
-![68009Annotation 2020-02-26 123129](/assets/images/down-the-infographic-rabbit-hole/e02222a2-026a-4224-857a-8aeea4d1b8d8_1928x1048.png "68009Annotation 2020-02-26 123129")
+![The Shapes menu open in PowerPoint](/assets/images/down-the-infographic-rabbit-hole/e02222a2-026a-4224-857a-8aeea4d1b8d8_1928x1048.png)
 
 **Apparently, Microsoft knew this needed to be a thing, because “infographics” is now a template type.**
 
@@ -125,6 +125,6 @@ Huh. Who knew?
 
 You know: Maslow’s Golden Hammer where everything looks like a nail. But the reverse is true too. We can fall into tool *blindness*– where we assume only a single use case for a tool without considering other utility.
 
-![A pixel art dancer in baggy orange pants slides back and forth in front of backup dancers](/assets/images/down-the-infographic-rabbit-hole/de7d383a-e33a-4074-9b79-1b7543b53067_500x281.gif "cc066044-8165-4e6a-bb5f-47cbb4520176")
+![A pixel art dancer in baggy orange pants slides back and forth in front of backup dancers](/assets/images/down-the-infographic-rabbit-hole/de7d383a-e33a-4074-9b79-1b7543b53067_500x281.gif)
 
 Anyway. BRB. I gotta finish my fancy-pants infographic now.

@@ -136,7 +136,7 @@ I grabbed this text from [RikerIpsum](http://www.rikeripsum.com) because... reas
 
 **You’ll note a couple things:**
 
-![Rendered Markdown with headings, bold and italic text, bulleted and numbered lists, a divider and a block quote](/assets/images/i-markdown/91b9cc26-9774-4def-a0b3-4a50d81bae14_481x824.png "3499ed58-8fdf-41b3-a55f-9803e21d16c9")
+![Rendered Markdown with headings, bold and italic text, bulleted and numbered lists, a divider and a block quote](/assets/images/i-markdown/91b9cc26-9774-4def-a0b3-4a50d81bae14_481x824.png)
 
 - The number of # marks determines the depth of the document structure.
 
@@ -157,7 +157,7 @@ I grabbed this text from [RikerIpsum](http://www.rikeripsum.com) because... reas
 
 There are more things you can do with Markdown for images, tables, footnotes and other fancy pants stuff. To be honest, I rarely use them. You can make Markdown more complicated if you like, but the KISS principle is best applied here.
 
-![Curious George sits on a stack of books, turning the pages of another](/assets/images/i-markdown/f572d1de-2e2f-44c5-b447-4b69f250e10d_800x535.png "3539a410-9ef6-4ee9-b6af-eea6628c2e99")
+![Curious George sits on a stack of books, turning the pages of another](/assets/images/i-markdown/f572d1de-2e2f-44c5-b447-4b69f250e10d_800x535.png)
 
 **Next week…**
 

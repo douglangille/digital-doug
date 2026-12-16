@@ -82,7 +82,7 @@ It’s actually quite a bit of infrastructure that’s provisioned when you make
 - Teams are discoverable in that you can search for a Team and request membership from the Owner.
 - There is no deeper level of granularity.
 
-![A Microsoft Teams channel called Ask Me Anything, with a threaded conversation and a GIF reply](/assets/images/dont-change-that-channel/c07fd889-51e4-4de4-bb6e-c943bb7cee05_960x510.png "df4786b3-b3ec-4ac5-ac31-67c6c09a292e")
+![A Microsoft Teams channel called Ask Me Anything, with a threaded conversation and a GIF reply](/assets/images/dont-change-that-channel/c07fd889-51e4-4de4-bb6e-c943bb7cee05_960x510.png)
 
 **Here’s How Channels Work**
 

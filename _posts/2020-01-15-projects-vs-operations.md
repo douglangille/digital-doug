@@ -37,7 +37,7 @@ So would you.
 >
 > ~ Abraham Lincoln
 
-![1989-giphy--9-](/assets/images/projects-vs-operations/1291c194-fde7-49eb-8d6f-ab90ecdc298c_326x480.gif "1989-giphy--9-")
+![A cat clock swinging its tail and shifting its eyes](/assets/images/projects-vs-operations/1291c194-fde7-49eb-8d6f-ab90ecdc298c_326x480.gif)
 
 If there’s a personal reason behind workplace productivity, it’s that. Make the most of the time you’re allotted on this mortal coil. And that means making the time you spend at work worth it.
 
@@ -49,7 +49,7 @@ In a service group like ours, we are constantly feeling torn between operations 
 
 Enough metaphors. You get it. Balance.
 
-[![content (4)](/assets/images/projects-vs-operations/4bb0c1b0-d524-42dc-b4d7-025b163018c8_630x315.png "content (4)")](https://substackcdn.com/image/fetch/$s_!QIdC!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4bb0c1b0-d524-42dc-b4d7-025b163018c8_630x315.png)
+[![Goethe quote: things which matter most must never be at the mercy of things which matter least](/assets/images/projects-vs-operations/4bb0c1b0-d524-42dc-b4d7-025b163018c8_630x315.png)](https://substackcdn.com/image/fetch/$s_!QIdC!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4bb0c1b0-d524-42dc-b4d7-025b163018c8_630x315.png)
 
 **Doing things right and doing the right things.**
 
@@ -61,11 +61,11 @@ Take for example the Eisenhower Matrix or the Stephen Covey Quadrants. They’re
 >
 > ~ Dwight Eisenhower
 
-[![content (3)](/assets/images/projects-vs-operations/d6ad73ab-f557-4d2a-921e-e570c53c711e_960x480.jpeg "content (3)")](https://substackcdn.com/image/fetch/$s_!Ke_o!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd6ad73ab-f557-4d2a-921e-e570c53c711e_960x480.jpeg)
+[![The Eisenhower matrix: do, plan, delegate and eliminate](/assets/images/projects-vs-operations/d6ad73ab-f557-4d2a-921e-e570c53c711e_960x480.jpeg)](https://substackcdn.com/image/fetch/$s_!Ke_o!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd6ad73ab-f557-4d2a-921e-e570c53c711e_960x480.jpeg)
 
 **Stephen Covey’s version lays it out a bit more:**
 
-[![content (2)](/assets/images/projects-vs-operations/d35f580f-3162-4ae0-a8c5-16599c224b03_685x505.jpeg "content (2)")](https://substackcdn.com/image/fetch/$s_!i-BV!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd35f580f-3162-4ae0-a8c5-16599c224b03_685x505.jpeg)
+[![Stephen Covey's time management matrix, with being organized highlighted in the important, not urgent quadrant](/assets/images/projects-vs-operations/d35f580f-3162-4ae0-a8c5-16599c224b03_685x505.jpeg)](https://substackcdn.com/image/fetch/$s_!i-BV!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd35f580f-3162-4ae0-a8c5-16599c224b03_685x505.jpeg)
 
 - Quadrant I is for the immediate and important deadlines.
 - Quadrant II is for long-term strategizing and development.
@@ -78,7 +78,7 @@ If you think about it, Risk Management Analysis looks the same if you equate Pro
 
 **It’s all the same grid.**
 
-![17491-giphy--11-](/assets/images/projects-vs-operations/2701aad2-9815-40cc-8a78-ff0432ad2f91_500x266.gif "17491-giphy--11-")
+![A man plays with toy dinosaurs at a spaceship console](/assets/images/projects-vs-operations/2701aad2-9815-40cc-8a78-ff0432ad2f91_500x266.gif)
 
 You can even use this approach to evaluate how you communicate, consume media and spend your time. What quadrant do Facebook and Netflix live in? Do you spend a lot of time in your life doing quadrant 4 stuff?
 
@@ -90,7 +90,7 @@ Yeah, that chair just got a little more uncomfortable. No one is saying that tho
 
 **Anyway, back to my colleague’s question.**
 
-[![content (3)](/assets/images/projects-vs-operations/2364f230-25bc-410e-a694-86febc962901_600x350.png "content (3)")](https://substackcdn.com/image/fetch/$s_!x7l6!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2364f230-25bc-410e-a694-86febc962901_600x350.png)
+[![A priority grid scoring impact against urgency from 1 to 5](/assets/images/projects-vs-operations/2364f230-25bc-410e-a694-86febc962901_600x350.png)](https://substackcdn.com/image/fetch/$s_!x7l6!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2364f230-25bc-410e-a694-86febc962901_600x350.png)
 
 Projects are about Importance and Operations are about Urgency. Generally speaking.
 
@@ -98,7 +98,7 @@ Looking at a heap of work? Do the Important and Urgent stuff first. Then work on
 
 I find the 2×2 a little too limiting. Numerical scoring like we do for risk management works, but seems overkill for evaluating your todo list and ticket queue. So I use the venerable 3×3: Low, Medium, High approach. It’s easy to apply and evaluate in your head. And you get to decide the threshold for what to do when dealing with the Mediums.
 
-[![content (2)](/assets/images/projects-vs-operations/af8b4bf1-ba2f-4c66-8ff6-ea82608479c9_650x420.png "content (2)")](https://substackcdn.com/image/fetch/$s_!rXHz!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Faf8b4bf1-ba2f-4c66-8ff6-ea82608479c9_650x420.png)
+[![Hand-drawn version of Stephen Covey's time management matrix, numbered in order of priority](/assets/images/projects-vs-operations/af8b4bf1-ba2f-4c66-8ff6-ea82608479c9_650x420.png)](https://substackcdn.com/image/fetch/$s_!rXHz!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Faf8b4bf1-ba2f-4c66-8ff6-ea82608479c9_650x420.png)
 
 **To sum up:**
 

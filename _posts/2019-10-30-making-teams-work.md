@@ -43,7 +43,7 @@ If you disagree, feel free to fight me after school. I’ll be waiting by the bi
 >
 > Me-e-e
 
-![Hands stack up in a team huddle, and a cat's paw lands on top](/assets/images/making-teams-work/153ac212-8294-4742-8620-80d9d49c68c5_480x270.gif "3a104626-4414-45ba-939a-5eba4d1d0d22")
+![Hands stack up in a team huddle, and a cat's paw lands on top](/assets/images/making-teams-work/153ac212-8294-4742-8620-80d9d49c68c5_480x270.gif)
 
 Anyway, the truth is that communication is changing and there is a world beyond email. What’s funny is that the thing that’s being touted as the new-fangled usurper of the crown isn’t all that new at all.
 
@@ -53,7 +53,7 @@ We used to have this thing called [Internet Relay Chat (IRC)](https://en.wikiped
 
 Also, there was [USENET](https://en.wikipedia.org/wiki/Usenet) or newsgroups, which resembled email in a lot of ways but was more public and the threaded conversations could be archived and searched. Most of this is sitting in [Google Groups](https://groups.google.com/).
 
-![Cartoon superheroes, Superman, Batman, Robin, Wonder Woman and Aquaman, laughing together](/assets/images/making-teams-work/5c823699-e639-42bd-a320-e6da2f6d771d_500x418.gif "a2f7f2e8-d686-4f2a-8cca-43789806ac56")
+![Cartoon superheroes, Superman, Batman, Robin, Wonder Woman and Aquaman, laughing together](/assets/images/making-teams-work/5c823699-e639-42bd-a320-e6da2f6d771d_500x418.gif)
 
 Cultures grew up in both these universes and while wildly popular in their communities, there was always a vacuum. Like we wanted something more.
 
@@ -84,7 +84,7 @@ So, a couple of observations:
 1. You can see where Microsoft is headed in replacing Skype for Business with Teams. Chat/Calendar/Calls are all functional alternatives to their Skype equivalents. The integrations show up in Outlook for the desktop and in parts of Outlook on the web and mobile. This will continue and will only get better.
 2. The Microsoft Teams app is positioned as a hub to DO ALL THE THINGS. Converse, collaborate, work and share files.
 
-![Microsoft Teams with a meeting in progress, the activity feed and a chat sharing a chart of rising Wi-Fi use](/assets/images/making-teams-work/de299bf5-0103-43aa-8544-72dc5b64abae_960x521.png "8b366f45-5675-43b4-866b-dd4c3805eac8")
+![Microsoft Teams with a meeting in progress, the activity feed and a chat sharing a chart of rising Wi-Fi use](/assets/images/making-teams-work/de299bf5-0103-43aa-8544-72dc5b64abae_960x521.png)
 
 **The only thing you can’t do in Teams is email.**
 

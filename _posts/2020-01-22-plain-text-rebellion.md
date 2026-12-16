@@ -36,7 +36,7 @@ It could be worse: I could have regaled you with the brief fascination with dais
 
 *Why are you staring at me? I did it again. Damn.*
 
-![content](/assets/images/plain-text-rebellion/eff0b020-028b-4e97-8d77-11f88e7a46d3_960x540.jpeg "content")
+![Close-up of a daisy wheel printer printing a sample of characters](/assets/images/plain-text-rebellion/eff0b020-028b-4e97-8d77-11f88e7a46d3_960x540.jpeg)
 
 **Anyhoooo.**
 
@@ -74,7 +74,7 @@ You can cheat a little. You can format a widdle bit using plain text using a lit
 
 It’s called Markdown, [codified by John Gruber](https://daringfireball.net/projects/markdown/) and an option in nearly every web editor and blogging engine on the planet worth its keystrokes. The full documentation is online, but the easiest way is to dive in. If you want to noodle around a bit, try a web app like [Dillinger](https://dillinger.io/).
 
-![content](/assets/images/plain-text-rebellion/d8f40b4f-fce7-4f13-badb-d174a8e77029_960x602.png "content")
+![A Markdown editor showing source text beside the formatted preview](/assets/images/plain-text-rebellion/d8f40b4f-fce7-4f13-badb-d174a8e77029_960x602.png)
 
 The whole point though is that you can just use Notepad.
 

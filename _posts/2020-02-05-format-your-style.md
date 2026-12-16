@@ -28,7 +28,7 @@ image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 
 Okay. So the last two weeks, we’ve been on a plain text kick and then did the markdown thing. This week, I’m going to wrap this topic up.
 
-![The ruined Statue of Liberty half buried on a beach, from Planet of the Apes](/assets/images/format-your-style/c7755316-1331-42cc-86ca-3bacc2893f57_500x211.gif "05c78b3b-6ab1-459d-869e-0dd937fc85ba")
+![The ruined Statue of Liberty half buried on a beach, from Planet of the Apes](/assets/images/format-your-style/c7755316-1331-42cc-86ca-3bacc2893f57_500x211.gif)
 
 We’ve already established that plain text is a great sustainable, future-proof and portable document format and that markdown provides enough text formatting to convey the semantic meaning of document structure beyond the words themselves.
 
@@ -36,7 +36,7 @@ It’s a great way to manage the “source code” of your creative works.
 
 **Of course, life isn’t lived in black-and-white and plain text isn’t the final presentation.**
 
-![A woman standing behind a speaker at a podium tears up a stack of papers](/assets/images/format-your-style/1fe4cd78-9875-4f0f-a571-b19ce0c38ccb_480x278.gif "f54d2013-4cf6-46bb-b34a-1312160a5a13")
+![A woman standing behind a speaker at a podium tears up a stack of papers](/assets/images/format-your-style/1fe4cd78-9875-4f0f-a571-b19ce0c38ccb_480x278.gif)
 
 There are many tools that are used to convert markdown-formatted plain text to other formats. Most of the apps out there use Pandoc in the background to do the heavy lifting. [Pandoc](https://pandoc.org/) is free.
 
@@ -90,7 +90,7 @@ Here’s how pandoc converts it to HTML:
 </ul>
 ```
 
-![A rendered HTML page with a title, a chapter heading, italic and bold text, an indented line and a bulleted list](/assets/images/format-your-style/a7b2c4aa-c79d-4ade-8608-69cd5f7e1814_350x400.png "b142139a-1eee-4624-a77e-17b629415b07")
+![A rendered HTML page with a title, a chapter heading, italic and bold text, an indented line and a bulleted list](/assets/images/format-your-style/a7b2c4aa-c79d-4ade-8608-69cd5f7e1814_350x400.png)
 
 You’ll quickly notice how much more readable markdown is as source-code over HTML. Which is the whole reason markdown was created in the first place– a one-to-one element conversion to HTML.
 

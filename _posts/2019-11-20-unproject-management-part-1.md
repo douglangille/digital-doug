@@ -33,7 +33,7 @@ All that said, I do project management every darn day. And I love it.
 
 Yes, I am rife with contradiction, but I’m a pretty nice guy if you get to know me. Most of the time.
 
-![Agile Safari comic: a chicken proposes a Ham and Eggs restaurant, and the pig declines because they would be committed while the chicken would only be involved](/assets/images/unproject-management-part-1/4a11a598-df48-4fdb-b2c0-3055dcd86b3b_960x374.png "d570cd13-eff6-4a5e-959b-68ec28a1b95a")
+![Agile Safari comic: a chicken proposes a Ham and Eggs restaurant, and the pig declines because they would be committed while the chicken would only be involved](/assets/images/unproject-management-part-1/4a11a598-df48-4fdb-b2c0-3055dcd86b3b_960x374.png)
 
 **Here’s how project management sits with me:**
 
@@ -49,7 +49,7 @@ There are better definitions, but let’s go with this one.
 
 There are all kinds of important things to consider when working on projects. The big one for me and where I see projects tank is a failure to gain consensus on a definition of done.This starts with good requirements gathering, continues with iterative review and refinement, and ends with an outcome everyone can live with.
 
-![Agile Safari comic: the chicken offers to commit too with a Wings-n-Ribs lunch place, and the pig is in](/assets/images/unproject-management-part-1/2f495454-28d1-4b17-a101-fcda2c3630e9_960x377.png "f9316f92-cb5c-4e0d-a603-80baa5b019fd")
+![Agile Safari comic: the chicken offers to commit too with a Wings-n-Ribs lunch place, and the pig is in](/assets/images/unproject-management-part-1/2f495454-28d1-4b17-a101-fcda2c3630e9_960x377.png)
 
 The next big thing for project success is defining exactly who ‘everyone’ is. Who are the pigs and who are the chickens? Get that RACI diagram doped out ASAP.
 
@@ -65,7 +65,7 @@ For stuff that’s bigger than a service request and smaller than a bona fide pr
 >
 > Sorry. Blame it on the coffee.
 
-![The tree swing cartoon, showing how each project role understands the same request differently, ending with the tire swing the customer really needed](/assets/images/unproject-management-part-1/fbc6c1cd-3e64-4ff1-aeae-f8fb3c385912_800x600.jpeg "33ecf303-2239-43a6-84b9-22a25b9b1b6e")
+![The tree swing cartoon, showing how each project role understands the same request differently, ending with the tire swing the customer really needed](/assets/images/unproject-management-part-1/fbc6c1cd-3e64-4ff1-aeae-f8fb3c385912_800x600.jpeg)
 
 **Anyhoo…** This is where the agile project methodologies come in.
 
@@ -85,7 +85,7 @@ Once you’ve detected that you have an ‘operationally-resourced project’, y
 
 Take the time with your proto-project team to do this before you do any actual work. This is basic **Idea Assessment** work and you’d have to do it before pushing this forward to the Project Management Office. But it’s good practice anyway.
 
-![Dilbert comic: Dilbert meets a new project manager who will punish him whether he does a bad job or a good one](/assets/images/unproject-management-part-1/423bcc07-cb91-4e35-b6ca-34615c7a766d_640x287.gif "3a6b610b-d13e-4dba-ba41-01ec93f9a2e1")
+![Dilbert comic: Dilbert meets a new project manager who will punish him whether he does a bad job or a good one](/assets/images/unproject-management-part-1/423bcc07-cb91-4e35-b6ca-34615c7a766d_640x287.gif)
 
 **Do you still have a ‘little-p’ project?**
 

@@ -43,7 +43,7 @@ But that’s not where we’re at, is it? Enter Microsoft’s newer entry into t
 
 **Microsoft Planner**
 
-![The Microsoft Planner hub listing all of Doug's plans](/assets/images/plan-the-planny-plan-in-planner/e1e2d607-8445-4a98-8639-2255d8e53c9a_960x502.png "9d1f1a21-b3af-4efa-a3ee-440ea6399c05")
+![The Microsoft Planner hub listing all of Doug's plans](/assets/images/plan-the-planny-plan-in-planner/e1e2d607-8445-4a98-8639-2255d8e53c9a_960x502.png)
 
 If you caught last week’s post on Kanban boards, then you’ll recognize that’s what Planner is in a nutshell.
 
@@ -52,7 +52,7 @@ There are a couple ways to get a Plan up and running.
 - Go to the Planner tile in the Waffle menu or app-list in Office 365. Click New Plan. Daz it.
 - Go to any SharePoint Team Site (not Communication site). Click the New menu and then Plan. Daz also it.
 
-![The New menu on a SharePoint team site, with Plan highlighted](/assets/images/plan-the-planny-plan-in-planner/b14d8318-a861-4930-942f-f9ac37df6697_960x502.png "f5a3af89-3579-4c29-bf87-5b94d4a114f1")
+![The New menu on a SharePoint team site, with Plan highlighted](/assets/images/plan-the-planny-plan-in-planner/b14d8318-a861-4930-942f-f9ac37df6697_960x502.png)
 
 Here’s what happens:
 
@@ -68,7 +68,7 @@ Here’s what I recommend:
 
 **Behold! A Plan**
 
-![A new Planner board called Planny Plan, with sandwich-making tasks sorted into buckets](/assets/images/plan-the-planny-plan-in-planner/bf07b138-0ded-42d1-b5a0-8ca048bd48c9_960x502.png "408c834c-8fda-4d7e-972c-170eae9fbd0f")
+![A new Planner board called Planny Plan, with sandwich-making tasks sorted into buckets](/assets/images/plan-the-planny-plan-in-planner/bf07b138-0ded-42d1-b5a0-8ca048bd48c9_960x502.png)
 
 It’s all about the Kanban board. If you need to go back and read the previous post, you should do that now. Don’t worry. I’ll wait.
 
@@ -78,7 +78,7 @@ There are several ways of viewing the board. You can view the cards by Bucket, P
 
 Click ‘Add task’ to, well, add a task.
 
-![The same Planner board grouped by progress: Not started, In progress and Completed](/assets/images/plan-the-planny-plan-in-planner/2bc4c832-cfa0-4e27-aaf6-7e32d35b706d_960x502.png "785d29da-ee85-4346-9f1b-e76372a24fb5")
+![The same Planner board grouped by progress: Not started, In progress and Completed](/assets/images/plan-the-planny-plan-in-planner/2bc4c832-cfa0-4e27-aaf6-7e32d35b706d_960x502.png)
 
 You can drag a card from one column to another and depending on the view, it changes that card’s property.
 
@@ -92,7 +92,7 @@ Remember, with Kanban:
 
 **Pick a Card, Any Card…**
 
-![A Planner card for Make Sandwich, with fields for bucket, progress, priority, dates, notes and a checklist](/assets/images/plan-the-planny-plan-in-planner/810823eb-13ef-4e1b-a28b-3c43cf79c970_960x502.png "a3395994-634c-4d2e-af38-53cb95677c12")
+![A Planner card for Make Sandwich, with fields for bucket, progress, priority, dates, notes and a checklist](/assets/images/plan-the-planny-plan-in-planner/810823eb-13ef-4e1b-a28b-3c43cf79c970_960x502.png)
 
 Pretty much all of these fields are standard tasks/project management fields:
 
@@ -104,7 +104,7 @@ What I like is that for certain cards, you can have checklists for subtasks. It�
 
 When you attach files to a card, they show up in the Document Library of the associated Team Site, so…. very handy.
 
-![The Planner Charts view, showing task status and tasks per bucket](/assets/images/plan-the-planny-plan-in-planner/95428c80-bbbc-40af-87cf-d6db434b46c3_960x502.png "ce458d28-948c-4ed2-86ec-b49a25413758")
+![The Planner Charts view, showing task status and tasks per bucket](/assets/images/plan-the-planny-plan-in-planner/95428c80-bbbc-40af-87cf-d6db434b46c3_960x502.png)
 
 The Charts view is pretty handy for getting a birds-eye view of progress. This is especially true for creative projects that are a wee bit organic in nature.
 
