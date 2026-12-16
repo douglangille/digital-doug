@@ -106,3 +106,6 @@ defaults:
     values: { layout: "page" }
   - scope: { path: "", type: "posts" }
     values: { layout: "post" }
+
+# True when the skin crops post heroes; image credits then say so.
+hero_cropped: false
