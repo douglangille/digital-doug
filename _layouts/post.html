@@ -27,7 +27,8 @@ layout: default
   </header>
 
   {% if thumb %}
-  <figure class="post__hero">{% include img.html src=thumb alt=page.image_alt eager=true sizes="(min-width: 64rem) 42vw, (min-width: 62rem) 62rem, 100vw" %}</figure>
+  {% assign hero_class = "" %}{% if page.image_license contains "-ND" %}{% assign hero_class = "whole" %}{% endif %}
+  <figure class="post__hero">{% include img.html src=thumb alt=page.image_alt class=hero_class eager=true sizes="(min-width: 64rem) 42vw, (min-width: 62rem) 62rem, 100vw" %}{% include credit.html post=page %}</figure>
   {% endif %}
   </div>
 

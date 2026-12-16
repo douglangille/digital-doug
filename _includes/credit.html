@@ -1,0 +1,11 @@
+{%- comment -%}
+  Credit line for a post's hero image, built from front matter. Renders nothing without image_type.
+  image_type: photo | art | ai | own. Title, creator, source, licence, then "cropped"
+  because the theme shows heroes at 3:2 (NoDerivatives images are shown whole, see post.html).
+{%- endcomment -%}
+{%- assign p = include.post -%}
+{%- if p.image_type == "ai" -%}
+<figcaption class="credit">AI-generated image{% if p.image_source %} ({{ p.image_source | escape }}){% endif %}</figcaption>
+{%- elsif p.image_creator or p.image_source -%}
+<figcaption class="credit">{% if p.image_type == "art" %}Art{% elsif p.image_type == "own" %}Photo{% else %}Image{% endif %}: {% if p.image_title %}&ldquo;{% if p.image_source_url %}<a href="{{ p.image_source_url | escape }}">{{ p.image_title | escape }}</a>{% else %}{{ p.image_title | escape }}{% endif %}&rdquo; {% endif %}{% if p.image_creator %}by {% if p.image_creator_url %}<a href="{{ p.image_creator_url | escape }}">{{ p.image_creator | escape }}</a>{% else %}{{ p.image_creator | escape }}{% endif %}{% endif %}{% if p.image_source %}{% if p.image_creator %}, {% endif %}{% if p.image_source_url and p.image_title == nil %}<a href="{{ p.image_source_url | escape }}">{{ p.image_source | escape }}</a>{% else %}{{ p.image_source | escape }}{% endif %}{% endif %}{% if p.image_license %}, {% if p.image_license_url %}<a rel="license" href="{{ p.image_license_url | escape }}">{{ p.image_license | escape }}</a>{% else %}{{ p.image_license | escape }}{% endif %}{% endif %}{% if p.image_license contains "CC BY" %}{% unless p.image_license contains "-ND" %} (cropped){% endunless %}{% endif %}</figcaption>
+{%- endif -%}
