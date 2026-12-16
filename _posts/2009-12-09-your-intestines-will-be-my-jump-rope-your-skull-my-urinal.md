@@ -9,6 +9,14 @@ tags:
   - institutional
   - diagnostic
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_creator: "Alexas_Fotos"
+image_creator_url: "https://pixabay.com/users/Alexas_Fotos-686414/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/telephone-vintage-monochrome-phone-3594206/"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Your intestines will be my jump rope…. Your skull–my urinal
 

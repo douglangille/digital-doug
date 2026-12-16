@@ -13,6 +13,9 @@ tags:
 entities: []
 meta: Doug tells second-year IT students that careers run on service and craftsmanship, not just skills, and offers to help anyone who reaches out.
 feature: /assets/images/how-can-i-help/feature.png
+image_type: "ai"
+image_status: "verified"
+image_source: "OpenAI"
 ---
 
 # How Can I Help?

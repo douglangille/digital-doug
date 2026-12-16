@@ -10,6 +10,9 @@ tags:
   - prescriptive
 entities: []
 meta: Do your year-end review in November, not December or January, and give it a month instead of a day.
+image_type: "ai"
+image_status: "verified"
+image_source: "OpenAI"
 ---
 # Do Your Year-End Review in November
 

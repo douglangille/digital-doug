@@ -9,6 +9,14 @@ tags:
   - interpersonal
   - diagnostic
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_creator: "AdinaVoicu"
+image_creator_url: "https://pixabay.com/users/AdinaVoicu-485024/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/bee-wild-burrow-hole-insect-earth-3323023/"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Down the Rabbit-hole at Easter
 

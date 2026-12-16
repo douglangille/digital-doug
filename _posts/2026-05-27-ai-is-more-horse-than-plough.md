@@ -11,6 +11,9 @@ tags:
 entities: []
 meta: Treating AI like a passive tool fails; the horse metaphor reframes what adoption, governance, and practitioner skill actually require.
 feature: /assets/images/ai-is-more-horse-than-plough/generated-image-1.png
+image_type: "ai"
+image_status: "verified"
+image_source: "OpenAI"
 ---
 # AI Is More Horse Than Plough
 

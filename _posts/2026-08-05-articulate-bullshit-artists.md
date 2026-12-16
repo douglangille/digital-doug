@@ -12,6 +12,9 @@ tags:
 entities: []
 meta: Three AI models gave confidently wrong instructions for bracing a goat fence; a stranger's old YouTube video got it right in one watch.
 feature: /assets/images/articulate-bullshit-artists/feature.png
+image_type: "ai"
+image_status: "verified"
+image_source: "OpenAI"
 ---
 # Articulate Bullshit Artists
 

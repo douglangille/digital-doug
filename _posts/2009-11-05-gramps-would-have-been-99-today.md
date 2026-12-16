@@ -8,6 +8,14 @@ excerpt: "When the long, long day is over, and the Big Boss gives me my pay, I h
 tags:
   - personal
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_creator: "Pexels"
+image_creator_url: "https://pixabay.com/users/Pexels-2286921/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/man-retro-fashion-bowtie-hat-1835599/"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Gramps would have been 99 today...
 

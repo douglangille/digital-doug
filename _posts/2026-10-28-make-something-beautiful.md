@@ -10,6 +10,9 @@ tags:
   - foundational
 entities: []
 meta: Doug tints his entire digital life Rosé Pine and argues that choosing a palette on purpose, not a default, is its own kind of craftsmanship.
+image_type: "ai"
+image_status: "verified"
+image_source: "OpenAI"
 ---
 # Make Something Beautiful
 

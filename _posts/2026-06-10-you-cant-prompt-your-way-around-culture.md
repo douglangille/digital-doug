@@ -11,6 +11,9 @@ header:
   overlay_image: /assets/images/you-cant-prompt-header/feature.png
 feature: /assets/images/you-cant-prompt-header/feature.png
 feature_y: 50.0%
+image_type: "ai"
+image_status: "verified"
+image_source: "OpenAI"
 ---
 # You Can't Prompt Your Way Around Culture
 

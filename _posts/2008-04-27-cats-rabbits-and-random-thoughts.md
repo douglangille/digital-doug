@@ -8,6 +8,14 @@ excerpt: "Strangely, everyone else in the room cringed, not at the mixed metapho
 tags:
   - personal
 entities: []
+image_type: "ai"
+image_status: "verified"
+image_creator: "GGovastki"
+image_creator_url: "https://pixabay.com/users/GGovastki-45967968/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/ai-generated-easter-rabbit-bunny-10209040/"
+image_license: "Pixabay Content License"
+image_license_url: "https://pixabay.com/service/license-summary/"
 ---
 # Cats, Rabbits and Random Thoughts
 
@@ -43,4 +51,3 @@ And that is how my mind works.
 
 The next time someone asks "what are you thinking?", I just might tell them.
 
-Photo by [TheBosque](http://www.flickr.com/photos/25118064@N08/6070789725)

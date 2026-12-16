@@ -15,6 +15,9 @@ entities:
   - Marc Prensky
 meta: The essay argues that digital fluency requires integrating literacy, functional tool mastery, and wellbeing to effectively create, communicate, and sustain digital work.
 feature: /assets/images/digital-fluency-in-2024/419caae1-ca6b-440b-8135-9477375cbf3c_1024x1024.jpeg
+image_type: "ai"
+image_status: "verified"
+image_source: "Microsoft"
 ---
 # Digital Fluency in 2024
 

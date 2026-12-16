@@ -8,6 +8,14 @@ excerpt: "So, it's not usually a surprise when I connect the dots between comple
 tags:
   - personal
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_creator: "stevepb"
+image_creator_url: "https://pixabay.com/users/stevepb-282134/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/kitchen-scale-weighing-baking-532651/"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # WeightWatchers, Measurement, and Motivation
 

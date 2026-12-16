@@ -11,6 +11,9 @@ tags:
 entities: []
 meta: The essay argues that platform-controlled publishing services, like Substack, act as restrictive landlords, urging creators to adopt independent technical infrastructure.
 feature: /assets/images/platforms-make-the-worst-landlords/feature.png
+image_type: "ai"
+image_status: "verified"
+image_source: "OpenAI"
 ---
 # Platforms Make the Worst Landlords
 

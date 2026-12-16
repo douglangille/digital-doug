@@ -12,6 +12,9 @@ header:
   overlay_image: /assets/images/the-storytellers-dilemma/feature.png
 meta: The essay argues that using AI blurs the line between writer, editor, and author, challenging personal ownership of authentic storytelling.
 feature: /assets/images/the-storytellers-dilemma/feature.png
+image_type: "ai"
+image_status: "verified"
+image_source: "OpenAI"
 ---
 # The Storyteller's Dilemma
 

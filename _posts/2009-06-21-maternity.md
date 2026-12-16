@@ -7,6 +7,14 @@ image_alt: "Two tiny figures walk past a huge concrete building with large round
 excerpt: "There once was a Square, such a square little Square, And he loved a trim Triangle; But she was a flirt and around her skirt Vainly she made him dangle."
 tags: []
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_creator: "wal_172619"
+image_creator_url: "https://pixabay.com/users/wal_172619-12138562/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/architecture-geometry-modern-circle-4978522/"
+image_license: "Pixabay Content License"
+image_license_url: "https://pixabay.com/service/license-summary/"
 ---
 # Maternity
 

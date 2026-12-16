@@ -12,6 +12,9 @@ tags:
 entities: []
 meta: The essay argues that embracing plain-text simplicity and disciplined structure is essential for authentic making and personal productivity in a noisy technological age.
 feature: /assets/images/a-philosophy-of-making/e15c0292-a0a2-480e-876a-0941691e81c3_1536x1024.png
+image_type: "ai"
+image_status: "verified"
+image_source: "OpenAI"
 ---
 # A Philosophy of Making
 

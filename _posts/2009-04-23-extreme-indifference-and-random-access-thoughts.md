@@ -9,6 +9,14 @@ tags:
   - institutional
   - diagnostic
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_creator: "klimkin"
+image_creator_url: "https://pixabay.com/users/klimkin-1298145/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/carrot-growth-vegetables-1565597/"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Extreme Indifference and Random Access Thoughts
 

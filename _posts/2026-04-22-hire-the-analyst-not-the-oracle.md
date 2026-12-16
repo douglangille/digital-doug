@@ -11,6 +11,9 @@ tags:
 entities: []
 meta: The essay argues organizations should hire practical AI analysts rather than self‑proclaimed experts, emphasizing realistic expertise over hype.
 feature: /assets/images/hire-the-analyst-not-the-oracle/IMG_0785.png
+image_type: "ai"
+image_status: "verified"
+image_source: "Google"
 ---
 # Hire the Analyst, Not the Oracle
 

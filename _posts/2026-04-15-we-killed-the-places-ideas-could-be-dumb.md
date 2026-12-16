@@ -11,6 +11,9 @@ tags:
 entities: []
 meta: The essay argues that modern institutional incentives erase the cognitive space for rough drafts, suppressing uncertain, half‑formed ideas.
 feature: /assets/images/we-killed-the-places-where-ideas-could-be-dumb/generated-image-5.png
+image_type: "ai"
+image_status: "verified"
+image_source: "Google"
 ---
 # We Killed the Places Where Ideas Could Be Dumb
 

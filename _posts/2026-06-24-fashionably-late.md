@@ -10,6 +10,9 @@ tags:
 entities: []
 meta: Governance-first AI policy is the official answer. Shadow AI proves it's not the real answer. The timing sequence is the whole argument — governance arriving before value looks like obstruction; arriving after looks like infrastructure.
 feature: /assets/images/fashionably-late/feature.png
+image_type: "ai"
+image_status: "verified"
+image_source: "Google"
 ---
 # Fashionably Late
 

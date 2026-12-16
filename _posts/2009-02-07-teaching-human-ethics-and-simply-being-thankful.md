@@ -9,6 +9,14 @@ tags:
   - interpersonal
   - diagnostic
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_creator: "089photoshootings"
+image_creator_url: "https://pixabay.com/users/089photoshootings-4258482/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/people-business-meeting-1979261/"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Teaching Human Ethics and Simply Being Thankful
 
@@ -38,4 +46,3 @@ I just said "kids today". Maybe I'm just getting old.
 
 Anyway, I think I'll take the time to be thankful more often. I'm glad to see a daycare at least try to teach the "missing lesson". It's a good example of how to be a better citizen of the wider human community.
 
-<small>Photo by <a href="http://www.flickr.com/photos/55497864@N00/5180726549" target="_blank">Brett Jordan</a> </small>

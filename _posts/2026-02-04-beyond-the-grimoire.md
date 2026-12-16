@@ -11,6 +11,9 @@ tags:
 entities: []
 meta: The essay argues that obsessively collecting AI prompts hinders genuine mastery, urging individuals to focus on thoughtful, purpose‑driven AI collaboration.
 feature: /assets/images/beyond-the-grimoire/feature.png
+image_type: "ai"
+image_status: "verified"
+image_source: "OpenAI"
 ---
 # Beyond the Grimoire
 

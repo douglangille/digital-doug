@@ -10,6 +10,9 @@ tags:
   - diagnostic
 entities: []
 meta: "Doug questions the federal promise of trusted AI agents for every post-secondary student: who provides them, what they teach, and how fast they commoditize."
+image_type: "ai"
+image_status: "verified"
+image_source: "OpenAI"
 ---
 # Is There Any There, There?
 

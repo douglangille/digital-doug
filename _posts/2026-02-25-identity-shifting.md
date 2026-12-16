@@ -11,6 +11,9 @@ tags:
 entities: []
 meta: The essay urges individuals to abandon waiting for external validation and adopt an authentic, work‑centered identity over rigid goal‑setting.
 feature: /assets/images/identity-shifting/Designer-2.png
+image_type: "ai"
+image_status: "verified"
+image_source: "OpenAI"
 ---
 # Identity Shifting > Goal Setting
 

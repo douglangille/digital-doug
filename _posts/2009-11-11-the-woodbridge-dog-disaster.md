@@ -8,6 +8,14 @@ excerpt: "There was an old woman in Woodbridge there was So proper and tidy and 
 tags:
   - personal
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_creator: "Donkeyzonk"
+image_creator_url: "https://pixabay.com/users/Donkeyzonk-5970073/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/dog-labrador-animal-ears-snout-5288071/"
+image_license: "Pixabay Content License"
+image_license_url: "https://pixabay.com/service/license-summary/"
 ---
 # The Woodbridge Dog Disaster
 

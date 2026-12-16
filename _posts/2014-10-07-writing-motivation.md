@@ -8,6 +8,15 @@ excerpt: "I don't want to write this post. I don't feel like it."
 tags:
   - personal
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_title: "Piano Cat I"
+image_creator: "charcoal soul"
+image_creator_url: "https://www.flickr.com/photos/65737797@N00/"
+image_source: "Flickr"
+image_source_url: "https://www.flickr.com/photos/65737797@N00/262375086"
+image_license: "CC BY-ND 2.0"
+image_license_url: "https://creativecommons.org/licenses/by-nd/2.0/"
 ---
 # Writing Motivation
 
@@ -36,7 +45,5 @@ But here's the real deal. Are you depressed? Give that some thought. It's way mo
 Seriously, take the time to reflect on why you're not writing.
 
 Oh, and drink some more water, will ya? Just about everyone is slightly dehydrated. That spongy brain of yours is thirsty.
-
-<small>Photo by <a href="http://www.flickr.com/photos/65737797@N00/262375086" target="_blank">Nina A.J.</a> </small>
 
 ***NOTE: This post also appears at <a href="http://wcwritingtips.wordpress.com/2014/10/09/writing-motivation/">Writer's Carnival</a>. ***

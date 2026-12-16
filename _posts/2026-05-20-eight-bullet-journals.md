@@ -13,6 +13,9 @@ header:
   overlay_image: /assets/images/eight-bullet-journals/generated-image-1.png
 meta: Note-taking systems fail when maintenance overhead exceeds output value; the only metric worth checking is shipped work, not accumulated notes.
 feature: /assets/images/eight-bullet-journals/generated-image-1.png
+image_type: "ai"
+image_status: "verified"
+image_source: "OpenAI"
 ---
 # Eight Bullet Journals
 

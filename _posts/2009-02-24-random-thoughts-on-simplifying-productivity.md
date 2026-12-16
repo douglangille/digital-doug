@@ -9,6 +9,14 @@ tags:
   - personal
   - diagnostic
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_creator: "Pexels"
+image_creator_url: "https://pixabay.com/users/Pexels-2286921/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/hand-write-pen-notebook-journal-1868015/"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Random Thoughts on Simplifying Productivity
 
@@ -38,4 +46,3 @@ I have good tools already. I have some good foundational bits to work with. I ca
 
 I'll let you know if I get this sorted out but in the meantime, any of your thoughts would be great.
 
-<small>Photo by <a href="http://www.flickr.com/photos/36169570@N08/10248755515" target="_blank">Wiertz SÃ©bastien</a> </small>

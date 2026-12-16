@@ -7,6 +7,14 @@ image_alt: "Raindrops on window glass with a dark blurred shape beyond."
 excerpt: "A curious fellow died one day and found himself waiting in the long line of Judgment."
 tags: []
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_creator: "Pexels"
+image_creator_url: "https://pixabay.com/users/Pexels-2286921/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/puddle-rain-raindrops-raining-wet-1853607/"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Tired of the rain?
 

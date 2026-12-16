@@ -9,6 +9,14 @@ tags:
   - personal
   - prescriptive
 entities: []
+image_type: "photo"
+image_status: "verified"
+image_title: "Stipula fountain pen"
+image_creator: "Antonio Litterio"
+image_source: "Wikimedia Commons"
+image_source_url: "https://commons.wikimedia.org/wiki/File:Stipula_fountain_pen.jpg"
+image_license: "CC BY-SA 3.0"
+image_license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
 ---
 # How Do You Respond to a Writing Challenge?
 
@@ -43,7 +51,5 @@ Do you have any tips or tricks on responding to a writing prompt or challenge? S
   <li><a href="http://en.wikipedia.org/wiki/Writing_process">http://en.wikipedia.org/wiki/Writing_process</a></li>
   <li><a href="http://coe.jmu.edu/learningtoolbox/power.html">http://coe.jmu.edu/learningtoolbox/power.html</a></li>
 </ul>
-
-<small>Photo by <a href="https://commons.wikimedia.org/wiki/File:Stipula_fountain_pen.jpg" target="_blank">Antonio Litterio</a></small>
 
 ***NOTE: This post also appears at <a href="http://www.writerscarnival.ca/respond-writing-challenge/">Writer's Carnival</a>.***

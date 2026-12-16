@@ -10,6 +10,9 @@ header:
   teaser: /assets/images/the-overhead-of-being-known/generated-image-1.png
   overlay_image: /assets/images/the-overhead-of-being-known/generated-image-1.png
 feature: /assets/images/the-overhead-of-being-known/generated-image-1.png
+image_type: "ai"
+image_status: "verified"
+image_source: "OpenAI"
 ---
 # The Overhead of Being Known
 

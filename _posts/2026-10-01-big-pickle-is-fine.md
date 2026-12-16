@@ -14,6 +14,9 @@ entities:
   - Tiago Forte
 meta: Doug argues a free OpenCode model pointed at an Obsidian vault gets most second-brain users most of the way there, no subscription needed.
 feature: /assets/images/free-agent-stack/feature.png
+image_type: "ai"
+image_status: "verified"
+image_source: "OpenAI"
 ---
 
 # Big Pickle Is Fine

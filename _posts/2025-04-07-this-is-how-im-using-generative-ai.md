@@ -17,6 +17,9 @@ entities:
 meta: The author argues that generative AI transforms personal information gathering into an interactive, productive partnership, replacing unfocused web browsing.
 excerpt: ""
 feature: /assets/images/this-is-how-im-using-generative-ai/26bcd0c3-9587-4c15-bb86-a53c8c5d5063_1024x1024.png
+image_type: "ai"
+image_status: "verified"
+image_source: "OpenAI"
 ---
 # This Is How I'm Using Generative AI
 

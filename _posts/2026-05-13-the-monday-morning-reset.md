@@ -11,6 +11,9 @@ header:
   overlay_image: /assets/images/the-monday-morning-reset/generated-image-7.png
 meta: Skipping a Monday review leads to chaotic inbox overload, while a consistent review restores focus and prevents burnout.
 feature: /assets/images/the-monday-morning-reset/generated-image-7.png
+image_type: "ai"
+image_status: "verified"
+image_source: "OpenAI"
 ---
 # The Monday Morning Reset
 
