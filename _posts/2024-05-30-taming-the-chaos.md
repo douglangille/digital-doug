@@ -126,7 +126,7 @@ Some tips to survive task overwhelm:
 
 Here’s how you make magic happen: every morning, you sip your coffee and open To Do. You pick your champions for the day and add them to My Day. Then, you hop over to Outlook and block time for these champions like they’re the main event at WrestleMania.
 
-![](/img/missing-image.png)
+![A Macho Man Randy Savage action figure with yellow fringed arms raised](/assets/images/taming-the-chaos/macho-man-figure.jpeg)
 
 Throughout the day, you work your way through your tasks, checking Outlook to see what’s up next. And as you complete each task, you get the satisfaction of ticking it off in To Do (the ~ding~ is beautiful music), feeling like a superhero who’s just saved the world.
 
@@ -167,7 +167,7 @@ So, go forth and strategize, my digital warriors. Use Outlook and To Do like the
 
 Using Microsoft Outlook and Microsoft To Do strategically isn’t rocket surgery (as epic as that sounds). It’s about building habits and systems that make these tools work for you. Remember, the goal isn’t to fill every minute with tasks but to manage your time, energy, and attention better.
 
-![](/img/missing-image.png)
+![A Lego surgeon holding a knife over a rocket on an operating table](/assets/images/taming-the-chaos/lego-rocket-surgery.jpeg)
 
 You’re not a slave to your calendar or task manager. They are there to serve you, to help you achieve a balanced and productive life. So, go forth and conquer your digital landscape. Your future self will thank you.
 
